@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 28 Nov 2026 17:31:15 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 18:02:48 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 12:36 pm</title>
+      <description>100 BLOCK CLARKE PL, MARYLAND SCHOOL FOR THE DEAF RADIO: 9C UNITS: E33, TT4</description>
+      <guid isPermaLink="false">2026-11-28 12:36:00</guid>
+      <pubDate>Sat, 28 Nov 2026 12:36:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>WIRES DOWN OR ARCING: 12:33 pm</title>
+      <description>5300 BLOCK SHOOKSTOWN RD RADIO: 9B UNITS: E11</description>
+      <guid isPermaLink="false">2026-11-28 12:33:00</guid>
+      <pubDate>Sat, 28 Nov 2026 12:33:00 -0500</pubDate>
+    </item>
     <item>
       <title>COMMERCIAL FIRE ALARM: 9:59 am</title>
       <description>900 BLOCK TOLL HOUSE AVE, FREDERICK PROFESSIONAL CENTER RADIO: 9C UNITS: E23, TT4</description>
@@ -294,18 +306,6 @@
       <description>RT340 / ROHRERSVILLE RD UNITS: R19</description>
       <guid isPermaLink="false">2026-11-26 15:10:00</guid>
       <pubDate>Thu, 26 Nov 2026 15:10:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>PEDESTRIAN STRUCK - ALS: 3:08 pm</title>
-      <description>I70WB / 48MM, I70WB / 48MM (near US 40, Exit 48) RADIO: 9D UNITS: A89, E82</description>
-      <guid isPermaLink="false">2026-11-26 15:08:00</guid>
-      <pubDate>Thu, 26 Nov 2026 15:08:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>PEDESTRIAN STRUCK - ALS: 3:05 pm</title>
-      <description>I70WB / 48MM, I70WB / 48MM (near US 40, Exit 48) RADIO: 9D UNITS: A129, ALS31, E121, EMS901</description>
-      <guid isPermaLink="false">2026-11-26 15:05:00</guid>
-      <pubDate>Thu, 26 Nov 2026 15:05:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
