@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 29 Nov 2026 02:03:23 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:32:42 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 9:25 pm</title>
+      <description>I70EB / 67MM, I70EB / 67MM RADIO: 9B UNITS: E152, E153, A159</description>
+      <guid isPermaLink="false">2026-11-28 21:25:00</guid>
+      <pubDate>Sat, 28 Nov 2026 21:25:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>GAS ODOR INSIDE: 9:14 pm</title>
+      <description>400 BLOCK W SEVENTH ST, FHH RADIO: 9C UNITS: E33, E501, R2</description>
+      <guid isPermaLink="false">2026-11-28 21:14:00</guid>
+      <pubDate>Sat, 28 Nov 2026 21:14:00 -0500</pubDate>
+    </item>
     <item>
       <title>SMALL FUEL SPILL (50-200 GAL): 8:49 pm</title>
       <description>NEW DESIGN RD / MANOR WOODS RD RADIO: 9C UNITS: E201, E281, HM33</description>
@@ -294,18 +306,6 @@
       <description>200 BLOCK W FIFTH ST RADIO: 9C UNITS: PE23</description>
       <guid isPermaLink="false">2026-11-26 22:05:00</guid>
       <pubDate>Thu, 26 Nov 2026 22:05:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>SERVICE CALL: 9:21 pm</title>
-      <description>10300 BLOCK REINDEER TRL RADIO: 9C UNITS: E153</description>
-      <guid isPermaLink="false">2026-11-26 21:21:00</guid>
-      <pubDate>Thu, 26 Nov 2026 21:21:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 9:01 pm</title>
-      <description>RT77 / RT550, RT77 / RT550 RADIO: 9B UNITS: A308, R10</description>
-      <guid isPermaLink="false">2026-11-26 21:01:00</guid>
-      <pubDate>Thu, 26 Nov 2026 21:01:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
