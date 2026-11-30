@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 08:35:22 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:03:39 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 4:01 am</title>
+      <description>100 BLOCK COPPER OAKS CT RADIO: 9B UNITS: ALS17</description>
+      <guid isPermaLink="false">2026-11-30 04:01:00</guid>
+      <pubDate>Mon, 30 Nov 2026 04:01:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 3:40 am</title>
+      <description>100 BLOCK COPPER OAKS CT RADIO: 9B UNITS: A169, E162</description>
+      <guid isPermaLink="false">2026-11-30 03:40:00</guid>
+      <pubDate>Mon, 30 Nov 2026 03:40:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - ALS: 12:48 am</title>
       <description>I70EB / RT85, I70EB / RT85 RADIO: 9B UNITS: ALS31, EMS901</description>
@@ -294,18 +306,6 @@
       <description>13200 BLOCK MOLASSES RD UNITS: E172, Q11</description>
       <guid isPermaLink="false">2026-11-27 21:54:00</guid>
       <pubDate>Fri, 27 Nov 2026 21:54:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>SHOOTING - ALS: 9:34 pm</title>
-      <description>6900 BLOCK FOX CHASE RD UNITS: A339, ALS17, E153, BC901, EMS902</description>
-      <guid isPermaLink="false">2026-11-27 21:34:00</guid>
-      <pubDate>Fri, 27 Nov 2026 21:34:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 9:09 pm</title>
-      <description>RAMP RT15NB TO MOTTER AVE RAMP / MOTTER AVE UNITS: A28, PE23</description>
-      <guid isPermaLink="false">2026-11-27 21:09:00</guid>
-      <pubDate>Fri, 27 Nov 2026 21:09:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
