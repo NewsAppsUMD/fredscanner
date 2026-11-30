@@ -6,7 +6,49 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 13:31:13 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:02:58 +0000</lastBuildDate>
+    <item>
+      <title>LIGHT SMOKE CONDITIONS: 8:57 am</title>
+      <description>12000 BLOCK LEGORE BRIDGE RD RADIO: 9C UNITS: E132</description>
+      <guid isPermaLink="false">2026-11-30 08:57:00</guid>
+      <pubDate>Mon, 30 Nov 2026 08:57:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>LIGHT SMOKE CONDITIONS: 8:51 am</title>
+      <description>12000 BLOCK LEGORE BRIDGE RD RADIO: 9C UNITS: E91, E162, Q11, K9</description>
+      <guid isPermaLink="false">2026-11-30 08:51:00</guid>
+      <pubDate>Mon, 30 Nov 2026 08:51:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 8:36 am</title>
+      <description>FIRST BLOCK OF W FREDERICK ST RADIO: 9C UNITS: Q11</description>
+      <guid isPermaLink="false">2026-11-30 08:36:00</guid>
+      <pubDate>Mon, 30 Nov 2026 08:36:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 8:35 am</title>
+      <description>FIRST BLOCK OF W FREDERICK ST RADIO: 9C UNITS: TT23</description>
+      <guid isPermaLink="false">2026-11-30 08:35:00</guid>
+      <pubDate>Mon, 30 Nov 2026 08:35:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>ELEVATOR MALFUNCTION: 8:32 am</title>
+      <description>900 BLOCK W PATRICK ST, MOTEL 6 RADIO: 9C UNITS: TW1</description>
+      <guid isPermaLink="false">2026-11-30 08:32:00</guid>
+      <pubDate>Mon, 30 Nov 2026 08:32:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 8:31 am</title>
+      <description>600 BLOCK W PATRICK ST RADIO: 9C UNITS: E33, TT4</description>
+      <guid isPermaLink="false">2026-11-30 08:31:00</guid>
+      <pubDate>Mon, 30 Nov 2026 08:31:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 8:31 am</title>
+      <description>FIRST BLOCK OF W FREDERICK ST RADIO: 9C UNITS: E111, Q11</description>
+      <guid isPermaLink="false">2026-11-30 08:31:00</guid>
+      <pubDate>Mon, 30 Nov 2026 08:31:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - ALS: 8:18 am</title>
       <description>7500 BLOCK HOLLOW RD RADIO: 9B UNITS: E121, RE74, A129, ALS8, EMS901</description>
@@ -264,48 +306,6 @@
       <description>6100 BLOCK FIELDCREST DR RADIO: 9C UNITS: E331, E33, TT4</description>
       <guid isPermaLink="false">2026-11-28 17:39:00</guid>
       <pubDate>Sat, 28 Nov 2026 17:39:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 4:20 pm</title>
-      <description>5200 BLOCK TUSCARORA RD RADIO: 9B UNITS: R14</description>
-      <guid isPermaLink="false">2026-11-28 16:20:00</guid>
-      <pubDate>Sat, 28 Nov 2026 16:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 4:13 pm</title>
-      <description>5200 BLOCK TUSCARORA RD RADIO: 9B UNITS: A149, E281</description>
-      <guid isPermaLink="false">2026-11-28 16:13:00</guid>
-      <pubDate>Sat, 28 Nov 2026 16:13:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 3:34 pm</title>
-      <description>I70EB / RT144 (FRED), I70EB / RT144 RADIO: 9B UNITS: PE311, R2, A38, A339</description>
-      <guid isPermaLink="false">2026-11-28 15:34:00</guid>
-      <pubDate>Sat, 28 Nov 2026 15:34:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE FIRE - STRUCTURE THREATENED: 3:33 pm</title>
-      <description>1000 BLOCK W PATRICK ST, ADVANCE AUTO PARTS - FREDERICK COUNTY SQUARE RADIO: 9C UNITS: E11, E33, PE23</description>
-      <guid isPermaLink="false">2026-11-28 15:33:00</guid>
-      <pubDate>Sat, 28 Nov 2026 15:33:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>INVESTIGATION: 2:38 pm</title>
-      <description>100 BLOCK WEST MANOR CT UNITS: TT23</description>
-      <guid isPermaLink="false">2026-11-28 14:38:00</guid>
-      <pubDate>Sat, 28 Nov 2026 14:38:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>INVESTIGATION: 2:34 pm</title>
-      <description>100 BLOCK GRIMES CT UNITS: E153</description>
-      <guid isPermaLink="false">2026-11-28 14:34:00</guid>
-      <pubDate>Sat, 28 Nov 2026 14:34:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>WIRES DOWN OR ARCING: 2:09 pm</title>
-      <description>WOLFSVILLE RD / WILDCAT RD UNITS: BR216</description>
-      <guid isPermaLink="false">2026-11-28 14:09:00</guid>
-      <pubDate>Sat, 28 Nov 2026 14:09:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
