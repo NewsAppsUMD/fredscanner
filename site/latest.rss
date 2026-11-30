@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 16:02:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:31:35 +0000</lastBuildDate>
+    <item>
+      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 11:19 am</title>
+      <description>3000 BLOCK HERB GARDEN DR RADIO: 9C UNITS: E231</description>
+      <guid isPermaLink="false">2026-11-30 11:19:00</guid>
+      <pubDate>Mon, 30 Nov 2026 11:19:00 -0500</pubDate>
+    </item>
     <item>
       <title>COMMERCIAL FIRE ALARM: 10:42 am</title>
       <description>FIRST BLOCK OF HAMILTON AVE, HAMILTON STATION APTS - FIRST BLOCK OF HAMILTON AVE RADIO: 9C UNITS: E331, TT4</description>
@@ -300,12 +306,6 @@
       <description>NEW DESIGN RD / MANOR WOODS RD RADIO: 9C UNITS: E201, E281, HM33</description>
       <guid isPermaLink="false">2026-11-28 20:49:00</guid>
       <pubDate>Sat, 28 Nov 2026 20:49:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>FUEL ODOR INSIDE: 8:45 pm</title>
-      <description>2000 BLOCK ROSEMONT AVE, CVS PHARMACY - ROSEMONT AVE - FREDERICK RADIO: 9C UNITS: E291, E111, Q11</description>
-      <guid isPermaLink="false">2026-11-28 20:45:00</guid>
-      <pubDate>Sat, 28 Nov 2026 20:45:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
