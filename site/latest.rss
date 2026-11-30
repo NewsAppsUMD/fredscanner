@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 30 Nov 2026 23:02:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:31:34 +0000</lastBuildDate>
+    <item>
+      <title>ELEVATOR MALFUNCTION: 6:23 pm</title>
+      <description>800 BLOCK MOTTER AVE, SHARPES SQUARE RADIO: 9C UNITS: R2</description>
+      <guid isPermaLink="false">2026-11-30 18:23:00</guid>
+      <pubDate>Mon, 30 Nov 2026 18:23:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>WIRES DOWN OR ARCING: 6:09 pm</title>
+      <description>14500 BLOCK BLACK ANKLE RD RADIO: 9C UNITS: BR175</description>
+      <guid isPermaLink="false">2026-11-30 18:09:00</guid>
+      <pubDate>Mon, 30 Nov 2026 18:09:00 -0500</pubDate>
+    </item>
     <item>
       <title>CHECK UP AFTER ACCIDENT - POLICE ON SCENE: 4:41 pm</title>
       <description>PURDUM DR / PENN SHOP RD RADIO: 9B UNITS: A259</description>
@@ -294,18 +306,6 @@
       <description>MARKER RD / MOUNTAIN CHURCH RD UNITS: E121, E73, E82, E201, E11, R20, T5, K7, EK204, A89, ALS8, BC903, BC901, SAF901</description>
       <guid isPermaLink="false">2026-11-29 14:34:00</guid>
       <pubDate>Sun, 29 Nov 2026 14:34:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>CHECK UP AFTER ACCIDENT - POLICE ON SCENE: 2:21 pm</title>
-      <description>OLD NATIONAL PIKE / MOUNT PHILLIP RD RADIO: 9B UNITS: A18, E11</description>
-      <guid isPermaLink="false">2026-11-29 14:21:00</guid>
-      <pubDate>Sun, 29 Nov 2026 14:21:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>SERVICE CALL: 2:20 pm</title>
-      <description>5600 BLOCK AVONSHIRE PL RADIO: 9C UNITS: PE311</description>
-      <guid isPermaLink="false">2026-11-29 14:20:00</guid>
-      <pubDate>Sun, 29 Nov 2026 14:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
