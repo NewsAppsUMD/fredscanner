@@ -6,7 +6,31 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 14:38:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:03:21 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 10:02 am</title>
+      <description>5200 BLOCK WESTVIEW DR, RESIDENCE INN RADIO: 9C UNITS: PE311, TT4</description>
+      <guid isPermaLink="false">2026-12-03 10:02:00</guid>
+      <pubDate>Thu, 03 Dec 2026 10:02:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>GAS ODOR INSIDE: 10:00 am</title>
+      <description>7800 BLOCK WORMANS MILL RD, BLDG:I, CLEMSON CORNER RADIO: 9C UNITS: Q11</description>
+      <guid isPermaLink="false">2026-12-03 10:00:00</guid>
+      <pubDate>Thu, 03 Dec 2026 10:00:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>GAS ODOR INSIDE: 10:00 am</title>
+      <description>7800 BLOCK WORMANS MILL RD, BLDG:I, CLEMSON CORNER RADIO: 9C UNITS: R2</description>
+      <guid isPermaLink="false">2026-12-03 10:00:00</guid>
+      <pubDate>Thu, 03 Dec 2026 10:00:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>GAS ODOR INSIDE: 9:53 am</title>
+      <description>7800 BLOCK WORMANS MILL RD, BLDG:I, CLEMSON CORNER RADIO: 9C UNITS: E23, E11, Q11</description>
+      <guid isPermaLink="false">2026-12-03 09:53:00</guid>
+      <pubDate>Thu, 03 Dec 2026 09:53:00 -0500</pubDate>
+    </item>
     <item>
       <title>COMMERCIAL FIRE ALARM: 9:14 am</title>
       <description>5000 BLOCK SMALL GAINS WAY RADIO: 9C UNITS: PE311, TW1</description>
@@ -282,30 +306,6 @@
       <description>20000 BLOCK N270 X18 TO X22 HWY N270U RT121 - RT109 RADIO: 7A1 UNITS: A318</description>
       <guid isPermaLink="false">2026-12-01 11:31:00</guid>
       <pubDate>Tue, 01 Dec 2026 11:31:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>UNIT TRANSFER TO OTHER STATION: 10:45 am</title>
-      <description>FIRST BLOCK OF W FREDERICK ST, STATION 24 UNITS: ALS17</description>
-      <guid isPermaLink="false">2026-12-01 10:45:00</guid>
-      <pubDate>Tue, 01 Dec 2026 10:45:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 10:00 am</title>
-      <description>300 BLOCK MONTEVUE LN, PH2 RADIO: 9B UNITS: A19, E11</description>
-      <guid isPermaLink="false">2026-12-01 10:00:00</guid>
-      <pubDate>Tue, 01 Dec 2026 10:00:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - ALS: 9:00 am</title>
-      <description>RT15 @ MOUNTVILLE RD HWY / MOUNTVILLE RD RADIO: 9D UNITS: A149</description>
-      <guid isPermaLink="false">2026-12-01 09:00:00</guid>
-      <pubDate>Tue, 01 Dec 2026 09:00:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - ALS: 8:55 am</title>
-      <description>RT15 @ MOUNTVILLE RD HWY / MOUNTVILLE RD RADIO: 9D UNITS: E141</description>
-      <guid isPermaLink="false">2026-12-01 08:55:00</guid>
-      <pubDate>Tue, 01 Dec 2026 08:55:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
