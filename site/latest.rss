@@ -6,7 +6,25 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 15:36:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:03:33 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 10:51 am</title>
+      <description>I70WB / 61MM, I70WB / 61MM RADIO: 9B UNITS: E152</description>
+      <guid isPermaLink="false">2026-12-03 10:51:00</guid>
+      <pubDate>Thu, 03 Dec 2026 10:51:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 10:51 am</title>
+      <description>I70WB / 61MM, I70WB / 61MM RADIO: 9B UNITS: PE251</description>
+      <guid isPermaLink="false">2026-12-03 10:51:00</guid>
+      <pubDate>Thu, 03 Dec 2026 10:51:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 10:45 am</title>
+      <description>I70WB / 61MM, I70WB / 61MM RADIO: 9B UNITS: E152, E331, T15, RE171, A159, A339</description>
+      <guid isPermaLink="false">2026-12-03 10:45:00</guid>
+      <pubDate>Thu, 03 Dec 2026 10:45:00 -0500</pubDate>
+    </item>
     <item>
       <title>UNIT TRANSFER TO OTHER STATION: 10:22 am</title>
       <description>FIRST BLOCK OF W FREDERICK ST, STATION 24 UNITS: ALS17</description>
@@ -288,24 +306,6 @@
       <description>7300 BLOCK PICNIC WOODS RD UNITS: E73, E121, E82, EK204, E11, R20, TW7, T5, K7, K5, A79, ALS8, BC903, BC901, SAF901</description>
       <guid isPermaLink="false">2026-12-01 13:05:00</guid>
       <pubDate>Tue, 01 Dec 2026 13:05:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 12:48 pm</title>
-      <description>400 BLOCK WOOD ST, NCI - BLDG 434 RADIO: 9C UNITS: E501, TW1</description>
-      <guid isPermaLink="false">2026-12-01 12:48:00</guid>
-      <pubDate>Tue, 01 Dec 2026 12:48:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 12:09 pm</title>
-      <description>1000 BLOCK CAPISTRANO CT, PROSPECT HALL APARTMENTS - 1000 BLOCK CAPISTRANO CT RADIO: 9B UNITS: A19, E11</description>
-      <guid isPermaLink="false">2026-12-01 12:09:00</guid>
-      <pubDate>Tue, 01 Dec 2026 12:09:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 11:58 am</title>
-      <description>W PATRICK ST / RAMP RT40 TO RT15NB RAMP RADIO: 9B UNITS: A37, TT4</description>
-      <guid isPermaLink="false">2026-12-01 11:58:00</guid>
-      <pubDate>Tue, 01 Dec 2026 11:58:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
