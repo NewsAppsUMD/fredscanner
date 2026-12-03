@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 17:03:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:35:23 +0000</lastBuildDate>
+    <item>
+      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 12:04 pm</title>
+      <description>5200 BLOCK MAITLAND TER UNITS: E121</description>
+      <guid isPermaLink="false">2026-12-03 12:04:00</guid>
+      <pubDate>Thu, 03 Dec 2026 12:04:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - BLS: 10:51 am</title>
       <description>I70WB / 61MM, I70WB / 61MM RADIO: 9B UNITS: E152</description>
@@ -300,12 +306,6 @@
       <description>7300 BLOCK PICNIC WOODS RD RADIO: 9D UNITS: E33, K1, K21</description>
       <guid isPermaLink="false">2026-12-01 13:12:00</guid>
       <pubDate>Tue, 01 Dec 2026 13:12:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>HOUSE FIRE: 1:05 pm</title>
-      <description>7300 BLOCK PICNIC WOODS RD UNITS: E73, E121, E82, EK204, E11, R20, TW7, T5, K7, K5, A79, ALS8, BC903, BC901, SAF901</description>
-      <guid isPermaLink="false">2026-12-01 13:05:00</guid>
-      <pubDate>Tue, 01 Dec 2026 13:05:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
