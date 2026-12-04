@@ -6,7 +6,31 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 20:02:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:31:27 +0000</lastBuildDate>
+    <item>
+      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 3:22 pm</title>
+      <description>8500 BLOCK APPLES CHURCH RD RADIO: 9C UNITS: E132</description>
+      <guid isPermaLink="false">2026-12-04 15:22:00</guid>
+      <pubDate>Fri, 04 Dec 2026 15:22:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - ENTRAPMENT: 3:15 pm</title>
+      <description>RT15NB / S JEFFERSON ST, RT15NB / S JEFFERSON ST RADIO: 9D UNITS: PE311, E11, R20, A37, A319, BC901, EMS901, A248</description>
+      <guid isPermaLink="false">2026-12-04 15:15:00</guid>
+      <pubDate>Fri, 04 Dec 2026 15:15:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 3:14 pm</title>
+      <description>11300 BLOCK PLEASANT WALK RD RADIO: 9C UNITS: E82, E212</description>
+      <guid isPermaLink="false">2026-12-04 15:14:00</guid>
+      <pubDate>Fri, 04 Dec 2026 15:14:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 3:13 pm</title>
+      <description>WORMANS MILL RD / RT26WB, WORMANS MILL RD / RT26WB RADIO: 9B UNITS: A18, E111, A249</description>
+      <guid isPermaLink="false">2026-12-04 15:13:00</guid>
+      <pubDate>Fri, 04 Dec 2026 15:13:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - ALS: 2:21 pm</title>
       <description>1000 BLOCK W PATRICK ST, WAWA - GOLDEN MILE RADIO: 9B UNITS: R24, ALS4, EMS901</description>
@@ -282,30 +306,6 @@
       <description>8900 BLOCK BRADFORD WAY, TRO UNITS: E331</description>
       <guid isPermaLink="false">2026-12-02 14:57:00</guid>
       <pubDate>Wed, 02 Dec 2026 14:57:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 2:52 pm</title>
-      <description>700 BLOCK W POTOMAC ST RADIO: 9C UNITS: PE52</description>
-      <guid isPermaLink="false">2026-12-02 14:52:00</guid>
-      <pubDate>Wed, 02 Dec 2026 14:52:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>ELECTRICAL HAZARD - INVESTIGATION: 2:47 pm</title>
-      <description>300 BLOCK N MARKET ST UNITS: E33</description>
-      <guid isPermaLink="false">2026-12-02 14:47:00</guid>
-      <pubDate>Wed, 02 Dec 2026 14:47:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>WIRES DOWN OR ARCING: 2:18 pm</title>
-      <description>300 BLOCK E THIRD ST UNITS: PE23</description>
-      <guid isPermaLink="false">2026-12-02 14:18:00</guid>
-      <pubDate>Wed, 02 Dec 2026 14:18:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>GAS ODOR OUTSIDE: 1:31 pm</title>
-      <description>11100 BLOCK POND FOUNTAIN CT RADIO: 9C UNITS: E152</description>
-      <guid isPermaLink="false">2026-12-02 13:31:00</guid>
-      <pubDate>Wed, 02 Dec 2026 13:31:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
