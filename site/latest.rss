@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 00:44:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 01:02:35 +0000</lastBuildDate>
+    <item>
+      <title>BRUSH FIRE: 7:45 pm</title>
+      <description>GLISSANS MILL RD / DOLLYHYDE RD UNITS: BR175</description>
+      <guid isPermaLink="false">2026-12-04 19:45:00</guid>
+      <pubDate>Fri, 04 Dec 2026 19:45:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - ENTRAPMENT: 7:07 pm</title>
       <description>NEW DESIGN RD / S MARKET ST UNITS: A28</description>
@@ -300,12 +306,6 @@
       <description>7800 BLOCK WORMANS MILL RD, BLDG:I, CLEMSON CORNER RADIO: 9C UNITS: E23, E11, Q11</description>
       <guid isPermaLink="false">2026-12-03 09:53:00</guid>
       <pubDate>Thu, 03 Dec 2026 09:53:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 9:14 am</title>
-      <description>5000 BLOCK SMALL GAINS WAY RADIO: 9C UNITS: PE311, TW1</description>
-      <guid isPermaLink="false">2026-12-03 09:14:00</guid>
-      <pubDate>Thu, 03 Dec 2026 09:14:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
