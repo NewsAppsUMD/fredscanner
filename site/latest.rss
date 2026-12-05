@@ -6,7 +6,49 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 14:31:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:02:29 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - ALS: 10:00 am</title>
+      <description>8700 BLOCK FINGERBOARD RD, CULTA RADIO: 9B UNITS: ALS23, EMS901</description>
+      <guid isPermaLink="false">2026-12-05 10:00:00</guid>
+      <pubDate>Sat, 05 Dec 2026 10:00:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 9:57 am</title>
+      <description>8700 BLOCK FINGERBOARD RD, CULTA RADIO: 9B UNITS: A319</description>
+      <guid isPermaLink="false">2026-12-05 09:57:00</guid>
+      <pubDate>Sat, 05 Dec 2026 09:57:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 9:57 am</title>
+      <description>2800 BLOCK CAMOMILE DR E RADIO: 9C UNITS: PE311</description>
+      <guid isPermaLink="false">2026-12-05 09:57:00</guid>
+      <pubDate>Sat, 05 Dec 2026 09:57:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 9:52 am</title>
+      <description>I270NB / DOCTOR PERRY RD, I270NB / DOCTOR PERRY RD RADIO: 9B UNITS: E231, R2, A259</description>
+      <guid isPermaLink="false">2026-12-05 09:52:00</guid>
+      <pubDate>Sat, 05 Dec 2026 09:52:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 9:49 am</title>
+      <description>8700 BLOCK FINGERBOARD RD, CULTA RADIO: 9B UNITS: A239, E231</description>
+      <guid isPermaLink="false">2026-12-05 09:49:00</guid>
+      <pubDate>Sat, 05 Dec 2026 09:49:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>GAS LEAK OUTSIDE: 9:41 am</title>
+      <description>400 BLOCK CARROLLTON DR RADIO: 9C UNITS: E33</description>
+      <guid isPermaLink="false">2026-12-05 09:41:00</guid>
+      <pubDate>Sat, 05 Dec 2026 09:41:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 9:32 am</title>
+      <description>2800 BLOCK CAMOMILE DR E RADIO: 9C UNITS: E231, TT23</description>
+      <guid isPermaLink="false">2026-12-05 09:32:00</guid>
+      <pubDate>Sat, 05 Dec 2026 09:32:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - ROLLOVER: 9:00 am</title>
       <description>I270NB / BENNETT CREEK, I270NB / BENNETT CREEK RADIO: 9D UNITS: E231, R2, A239, A259, ALS23, BC901, EMS901, TT23</description>
@@ -264,48 +306,6 @@
       <description>RT340WB / JEFFERSON TECHNOLOGY BLVD, RT340WB / JEFFERSON TECHNOLOGY BLVD RADIO: 9D UNITS: E11, EK204, R2, A18, A209, ALS4, BC903, EMS901</description>
       <guid isPermaLink="false">2026-12-03 23:54:00</guid>
       <pubDate>Thu, 03 Dec 2026 23:54:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 8:30 pm</title>
-      <description>FINGERBOARD RD / WORTHINGTON BLVD RADIO: 9B UNITS: A259</description>
-      <guid isPermaLink="false">2026-12-03 20:30:00</guid>
-      <pubDate>Thu, 03 Dec 2026 20:30:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 8:22 pm</title>
-      <description>FINGERBOARD RD / WORTHINGTON BLVD RADIO: 9B UNITS: E231</description>
-      <guid isPermaLink="false">2026-12-03 20:22:00</guid>
-      <pubDate>Thu, 03 Dec 2026 20:22:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 8:20 pm</title>
-      <description>FINGERBOARD RD / WORTHINGTON BLVD RADIO: 9B UNITS: A238, A259, TT23</description>
-      <guid isPermaLink="false">2026-12-03 20:20:00</guid>
-      <pubDate>Thu, 03 Dec 2026 20:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>INVESTIGATION: 6:55 pm</title>
-      <description>6000 BLOCK BURKITTSVILLE RD RADIO: 9C UNITS: PE52</description>
-      <guid isPermaLink="false">2026-12-03 18:55:00</guid>
-      <pubDate>Thu, 03 Dec 2026 18:55:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 6:35 pm</title>
-      <description>RT15SB / 4.1MM UNITS: A68, E61, TW6</description>
-      <guid isPermaLink="false">2026-12-03 18:35:00</guid>
-      <pubDate>Thu, 03 Dec 2026 18:35:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>BUILDING FIRE: 6:19 pm</title>
-      <description>5900 BLOCK RAMSEUR CIR, CAMDEN CLEARBROOK APTS - 5900 BLOCK RAMSEUR CIR RADIO: 9D UNITS: PE311, E33, PE23, E501, E291, R2, TW1, TT4, A19, ALS31, BC903, BC902, SAF901</description>
-      <guid isPermaLink="false">2026-12-03 18:19:00</guid>
-      <pubDate>Thu, 03 Dec 2026 18:19:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 5:16 pm</title>
-      <description>400 BLOCK MAIN ST, MYERSVILLE ELEMENTARY SCHOOL UNITS: E82, TW7</description>
-      <guid isPermaLink="false">2026-12-03 17:16:00</guid>
-      <pubDate>Thu, 03 Dec 2026 17:16:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
