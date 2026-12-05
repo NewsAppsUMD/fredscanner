@@ -6,7 +6,25 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 03:31:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:02:42 +0000</lastBuildDate>
+    <item>
+      <title>WIRES DOWN OR ARCING: 10:55 pm</title>
+      <description>8200 BLOCK REICHS FORD RD, MONOCACY FARMS UNITS: E331</description>
+      <guid isPermaLink="false">2026-12-04 22:55:00</guid>
+      <pubDate>Fri, 04 Dec 2026 22:55:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - ALS: 10:53 pm</title>
+      <description>WHISKEY SPRINGS RD / RENNER RD, IAO UNITS: ALS17, EMS902</description>
+      <guid isPermaLink="false">2026-12-04 22:53:00</guid>
+      <pubDate>Fri, 04 Dec 2026 22:53:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 10:42 pm</title>
+      <description>WHISKEY SPRINGS RD / RENNER RD, IAO UNITS: A179, E172</description>
+      <guid isPermaLink="false">2026-12-04 22:42:00</guid>
+      <pubDate>Fri, 04 Dec 2026 22:42:00 -0500</pubDate>
+    </item>
     <item>
       <title>HOUSE FIRE: 9:44 pm</title>
       <description>9500 BLOCK KLAMATH CT, NEW CONSTRUCTION UNITS: TT23</description>
@@ -288,24 +306,6 @@
       <description>5200 BLOCK MAITLAND TER UNITS: E121</description>
       <guid isPermaLink="false">2026-12-03 12:04:00</guid>
       <pubDate>Thu, 03 Dec 2026 12:04:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 10:51 am</title>
-      <description>I70WB / 61MM, I70WB / 61MM RADIO: 9B UNITS: E152</description>
-      <guid isPermaLink="false">2026-12-03 10:51:00</guid>
-      <pubDate>Thu, 03 Dec 2026 10:51:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 10:51 am</title>
-      <description>I70WB / 61MM, I70WB / 61MM RADIO: 9B UNITS: PE251</description>
-      <guid isPermaLink="false">2026-12-03 10:51:00</guid>
-      <pubDate>Thu, 03 Dec 2026 10:51:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 10:45 am</title>
-      <description>I70WB / 61MM, I70WB / 61MM RADIO: 9B UNITS: E152, E331, T15, RE171, A159, A339</description>
-      <guid isPermaLink="false">2026-12-03 10:45:00</guid>
-      <pubDate>Thu, 03 Dec 2026 10:45:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
