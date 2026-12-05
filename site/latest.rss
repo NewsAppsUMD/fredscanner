@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 05:31:15 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:04:20 +0000</lastBuildDate>
+    <item>
+      <title>SERVICE CALL: 12:56 am</title>
+      <description>WHISKEY SPRINGS RD / RENNER RD, IAO RADIO: 9C UNITS: E172</description>
+      <guid isPermaLink="false">2026-12-05 00:56:00</guid>
+      <pubDate>Sat, 05 Dec 2026 00:56:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 12:46 am</title>
+      <description>LINGANORE RD / PLANT RD RADIO: 9B UNITS: A339, E331</description>
+      <guid isPermaLink="false">2026-12-05 00:46:00</guid>
+      <pubDate>Sat, 05 Dec 2026 00:46:00 -0500</pubDate>
+    </item>
     <item>
       <title>WIRES DOWN OR ARCING: 10:55 pm</title>
       <description>8200 BLOCK REICHS FORD RD, MONOCACY FARMS UNITS: E331</description>
@@ -294,18 +306,6 @@
       <description>3500 BLOCK WORTHINGTON BLVD UNITS: E231, TT23</description>
       <guid isPermaLink="false">2026-12-03 13:05:00</guid>
       <pubDate>Thu, 03 Dec 2026 13:05:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 12:45 pm</title>
-      <description>MOTTER AVE / PINEWOOD DR UNITS: A28, R2</description>
-      <guid isPermaLink="false">2026-12-03 12:45:00</guid>
-      <pubDate>Thu, 03 Dec 2026 12:45:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 12:04 pm</title>
-      <description>5200 BLOCK MAITLAND TER UNITS: E121</description>
-      <guid isPermaLink="false">2026-12-03 12:04:00</guid>
-      <pubDate>Thu, 03 Dec 2026 12:04:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
