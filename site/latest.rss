@@ -6,7 +6,25 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 02:31:47 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:02:36 +0000</lastBuildDate>
+    <item>
+      <title>HOUSE FIRE: 9:44 pm</title>
+      <description>9500 BLOCK KLAMATH CT, NEW CONSTRUCTION UNITS: TT23</description>
+      <guid isPermaLink="false">2026-12-04 21:44:00</guid>
+      <pubDate>Fri, 04 Dec 2026 21:44:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>HOUSE FIRE: 9:40 pm</title>
+      <description>9500 BLOCK KLAMATH CT, NEW CONSTRUCTION UNITS: E23</description>
+      <guid isPermaLink="false">2026-12-04 21:40:00</guid>
+      <pubDate>Fri, 04 Dec 2026 21:40:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>HOUSE FIRE: 9:38 pm</title>
+      <description>9500 BLOCK KLAMATH CT, NEW CONSTRUCTION UNITS: E331, E33, E111, E291, E11, E172, R2, Q11, R24, K1, K17, K9, A339, ALS2, BC901, BC902, SAF900</description>
+      <guid isPermaLink="false">2026-12-04 21:38:00</guid>
+      <pubDate>Fri, 04 Dec 2026 21:38:00 -0500</pubDate>
+    </item>
     <item>
       <title>ODOR OF SMOKE INSIDE: 9:01 pm</title>
       <description>1800 BLOCK RIVERMIST CT RADIO: 9C UNITS: E111, E291, Q11</description>
@@ -288,24 +306,6 @@
       <description>I70WB / 61MM, I70WB / 61MM RADIO: 9B UNITS: E152, E331, T15, RE171, A159, A339</description>
       <guid isPermaLink="false">2026-12-03 10:45:00</guid>
       <pubDate>Thu, 03 Dec 2026 10:45:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>UNIT TRANSFER TO OTHER STATION: 10:22 am</title>
-      <description>FIRST BLOCK OF W FREDERICK ST, STATION 24 UNITS: ALS17</description>
-      <guid isPermaLink="false">2026-12-03 10:22:00</guid>
-      <pubDate>Thu, 03 Dec 2026 10:22:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 10:02 am</title>
-      <description>5200 BLOCK WESTVIEW DR, RESIDENCE INN RADIO: 9C UNITS: PE311, TT4</description>
-      <guid isPermaLink="false">2026-12-03 10:02:00</guid>
-      <pubDate>Thu, 03 Dec 2026 10:02:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>GAS ODOR INSIDE: 10:00 am</title>
-      <description>7800 BLOCK WORMANS MILL RD, BLDG:I, CLEMSON CORNER RADIO: 9C UNITS: Q11</description>
-      <guid isPermaLink="false">2026-12-03 10:00:00</guid>
-      <pubDate>Thu, 03 Dec 2026 10:00:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
