@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 18:31:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 19:02:06 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 1:36 pm</title>
+      <description>9900 BLOCK LIBERTY RD, WAYMAN AME CHURCH RADIO: 9C UNITS: E111, Q11</description>
+      <guid isPermaLink="false">2026-12-05 13:36:00</guid>
+      <pubDate>Sat, 05 Dec 2026 13:36:00 -0500</pubDate>
+    </item>
     <item>
       <title>COMMERCIAL FIRE ALARM: 12:45 pm</title>
       <description>700 BLOCK E PATRICK ST RADIO: 9C UNITS: E33, TW4</description>
@@ -298,12 +304,6 @@
     <item>
       <title>VEHICLE ACCIDENT - ALS: 2:21 pm</title>
       <description>1000 BLOCK W PATRICK ST, WAWA - GOLDEN MILE RADIO: 9B UNITS: R24, ALS4, EMS901</description>
-      <guid isPermaLink="false">2026-12-04 14:21:00</guid>
-      <pubDate>Fri, 04 Dec 2026 14:21:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 2:21 pm</title>
-      <description>1000 BLOCK W PATRICK ST, WAWA - GOLDEN MILE RADIO: 9B UNITS: A18, E11</description>
       <guid isPermaLink="false">2026-12-04 14:21:00</guid>
       <pubDate>Fri, 04 Dec 2026 14:21:00 -0500</pubDate>
     </item>
