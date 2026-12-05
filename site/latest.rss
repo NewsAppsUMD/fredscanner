@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 19:02:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 19:31:31 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 2:16 pm</title>
+      <description>5200 BLOCK BLACK LOCUST DR, ORCHARD PARK AT BALLENGER RUN - 5200 BLOCK BLACK LOCUST DR RADIO: 9C UNITS: E11, TW4</description>
+      <guid isPermaLink="false">2026-12-05 14:16:00</guid>
+      <pubDate>Sat, 05 Dec 2026 14:16:00 -0500</pubDate>
+    </item>
     <item>
       <title>COMMERCIAL FIRE ALARM: 1:36 pm</title>
       <description>9900 BLOCK LIBERTY RD, WAYMAN AME CHURCH RADIO: 9C UNITS: E111, Q11</description>
@@ -300,12 +306,6 @@
       <description>WORMANS MILL RD / RT26WB, WORMANS MILL RD / RT26WB RADIO: 9B UNITS: A18, E111, A249</description>
       <guid isPermaLink="false">2026-12-04 15:13:00</guid>
       <pubDate>Fri, 04 Dec 2026 15:13:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - ALS: 2:21 pm</title>
-      <description>1000 BLOCK W PATRICK ST, WAWA - GOLDEN MILE RADIO: 9B UNITS: R24, ALS4, EMS901</description>
-      <guid isPermaLink="false">2026-12-04 14:21:00</guid>
-      <pubDate>Fri, 04 Dec 2026 14:21:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
