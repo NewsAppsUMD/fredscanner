@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 10:02:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:31:12 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - ALS: 5:07 am</title>
+      <description>2600 BLOCK BUCKEYSTOWN PIKE, IAO RADIO: 9B UNITS: E231, R14, A319, ALS31, EMS901</description>
+      <guid isPermaLink="false">2026-12-05 05:07:00</guid>
+      <pubDate>Sat, 05 Dec 2026 05:07:00 -0500</pubDate>
+    </item>
     <item>
       <title>SERVICE CALL: 12:56 am</title>
       <description>WHISKEY SPRINGS RD / RENNER RD, IAO RADIO: 9C UNITS: E172</description>
@@ -300,12 +306,6 @@
       <description>MILITARY RD / ROSEMONT AVE UNITS: A18, E11</description>
       <guid isPermaLink="false">2026-12-03 13:38:00</guid>
       <pubDate>Thu, 03 Dec 2026 13:38:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 1:05 pm</title>
-      <description>3500 BLOCK WORTHINGTON BLVD UNITS: E231, TT23</description>
-      <guid isPermaLink="false">2026-12-03 13:05:00</guid>
-      <pubDate>Thu, 03 Dec 2026 13:05:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
