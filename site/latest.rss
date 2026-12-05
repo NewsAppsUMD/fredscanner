@@ -6,7 +6,37 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 15:31:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:02:34 +0000</lastBuildDate>
+    <item>
+      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 10:56 am</title>
+      <description>10000 BLOCK PRESTWICH TER RADIO: 9C UNITS: E152</description>
+      <guid isPermaLink="false">2026-12-05 10:56:00</guid>
+      <pubDate>Sat, 05 Dec 2026 10:56:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>EXPLOSION - STRUCTURE: 10:50 am</title>
+      <description>FIRST BLOCK OF MACINTOSH DR RADIO: 9D UNITS: E132, R24, E221</description>
+      <guid isPermaLink="false">2026-12-05 10:50:00</guid>
+      <pubDate>Sat, 05 Dec 2026 10:50:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>EXPLOSION - STRUCTURE: 10:50 am</title>
+      <description>FIRST BLOCK OF MACINTOSH DR RADIO: 9D UNITS: E111</description>
+      <guid isPermaLink="false">2026-12-05 10:50:00</guid>
+      <pubDate>Sat, 05 Dec 2026 10:50:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>EXPLOSION - STRUCTURE: 10:44 am</title>
+      <description>FIRST BLOCK OF MACINTOSH DR RADIO: 9D UNITS: PE102, E61, E132, E162, E291, R24, TW6, Q11, HM33, A309, ALS30, E221, BC902, BC903, SAF901, EMS902</description>
+      <guid isPermaLink="false">2026-12-05 10:44:00</guid>
+      <pubDate>Sat, 05 Dec 2026 10:44:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 10:38 am</title>
+      <description>10100 BLOCK FINGERBOARD RD RADIO: 9B UNITS: A259, PE251</description>
+      <guid isPermaLink="false">2026-12-05 10:38:00</guid>
+      <pubDate>Sat, 05 Dec 2026 10:38:00 -0500</pubDate>
+    </item>
     <item>
       <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 10:21 am</title>
       <description>9800 BLOCK BIG WOODS CT RADIO: 9C UNITS: E231</description>
@@ -276,36 +306,6 @@
       <description>12600 BLOCK GLISSANS MILL RD, IAO RADIO: 9C UNITS: BR176</description>
       <guid isPermaLink="false">2026-12-04 12:52:00</guid>
       <pubDate>Fri, 04 Dec 2026 12:52:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 12:45 pm</title>
-      <description>4800 BLOCK SHOOKSTOWN RD RADIO: 9C UNITS: E121</description>
-      <guid isPermaLink="false">2026-12-04 12:45:00</guid>
-      <pubDate>Fri, 04 Dec 2026 12:45:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 11:41 am</title>
-      <description>BALLENGER CREEK PIKE / MOUNTVILLE RD, IAO RADIO: 9B UNITS: A149, R14</description>
-      <guid isPermaLink="false">2026-12-04 11:41:00</guid>
-      <pubDate>Fri, 04 Dec 2026 11:41:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>INVESTIGATION: 10:06 am</title>
-      <description>FRANCIS SCOTT KEY HWY / MIDDLEBURG RD UNITS: E91</description>
-      <guid isPermaLink="false">2026-12-04 10:06:00</guid>
-      <pubDate>Fri, 04 Dec 2026 10:06:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>APPLIANCE FIRE CONTAINED: 7:48 am</title>
-      <description>6200 BLOCK RITTER DR RADIO: 9C UNITS: E11, PE311, TT4</description>
-      <guid isPermaLink="false">2026-12-04 07:48:00</guid>
-      <pubDate>Fri, 04 Dec 2026 07:48:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>INVESTIGATION: 12:05 am</title>
-      <description>10500 BLOCK STULL RD RADIO: 9C UNITS: BR226</description>
-      <guid isPermaLink="false">2026-12-04 00:05:00</guid>
-      <pubDate>Fri, 04 Dec 2026 00:05:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
