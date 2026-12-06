@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 11:02:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:31:19 +0000</lastBuildDate>
+    <item>
+      <title>UNIT TRANSFER TO OTHER STATION: 6:16 am</title>
+      <description>21400 BLOCK LEITER ST, STATION WC009 - LEITERSBURG VFC. INC. UNITS: K21</description>
+      <guid isPermaLink="false">2026-12-06 06:16:00</guid>
+      <pubDate>Sun, 06 Dec 2026 06:16:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>UNIT TRANSFER TO OTHER STATION: 6:05 am</title>
+      <description>FIRST BLOCK OF S WESTSIDE AVE, STATION WC010 - FUNKSTOWN VFC UNITS: E73</description>
+      <guid isPermaLink="false">2026-12-06 06:05:00</guid>
+      <pubDate>Sun, 06 Dec 2026 06:05:00 -0500</pubDate>
+    </item>
     <item>
       <title>APPLIANCE MALFUNCTION: 5:52 am</title>
       <description>4000 BLOCK BELGRAVE CIR RADIO: 9C UNITS: E231, PE251, TT23</description>
@@ -294,18 +306,6 @@
       <description>WHISKEY SPRINGS RD / RENNER RD, IAO RADIO: 9C UNITS: E172</description>
       <guid isPermaLink="false">2026-12-05 00:56:00</guid>
       <pubDate>Sat, 05 Dec 2026 00:56:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 12:46 am</title>
-      <description>LINGANORE RD / PLANT RD RADIO: 9B UNITS: A339, E331</description>
-      <guid isPermaLink="false">2026-12-05 00:46:00</guid>
-      <pubDate>Sat, 05 Dec 2026 00:46:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>WIRES DOWN OR ARCING: 10:55 pm</title>
-      <description>8200 BLOCK REICHS FORD RD, MONOCACY FARMS UNITS: E331</description>
-      <guid isPermaLink="false">2026-12-04 22:55:00</guid>
-      <pubDate>Fri, 04 Dec 2026 22:55:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
