@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 19:31:16 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:02:37 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 2:51 pm</title>
+      <description>5600 BLOCK BUCKEYSTOWN PIKE, DESI DISTRICT RADIO: 9B UNITS: A319, PE311</description>
+      <guid isPermaLink="false">2026-12-06 14:51:00</guid>
+      <pubDate>Sun, 06 Dec 2026 14:51:00 -0500</pubDate>
+    </item>
     <item>
       <title>INVESTIGATION: 2:17 pm</title>
       <description>500 BLOCK S MARKET ST, MOUNT OLIVET CEMETERY RADIO: 9C UNITS: TW4</description>
@@ -300,12 +306,6 @@
       <description>8700 BLOCK FINGERBOARD RD, CULTA RADIO: 9B UNITS: A239, E231</description>
       <guid isPermaLink="false">2026-12-05 09:49:00</guid>
       <pubDate>Sat, 05 Dec 2026 09:49:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>GAS LEAK OUTSIDE: 9:41 am</title>
-      <description>400 BLOCK CARROLLTON DR RADIO: 9C UNITS: E33</description>
-      <guid isPermaLink="false">2026-12-05 09:41:00</guid>
-      <pubDate>Sat, 05 Dec 2026 09:41:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
