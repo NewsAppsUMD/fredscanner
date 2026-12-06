@@ -6,7 +6,25 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 19:01:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 19:31:16 +0000</lastBuildDate>
+    <item>
+      <title>INVESTIGATION: 2:17 pm</title>
+      <description>500 BLOCK S MARKET ST, MOUNT OLIVET CEMETERY RADIO: 9C UNITS: TW4</description>
+      <guid isPermaLink="false">2026-12-06 14:17:00</guid>
+      <pubDate>Sun, 06 Dec 2026 14:17:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>INVESTIGATION: 2:16 pm</title>
+      <description>500 BLOCK S MARKET ST, MOUNT OLIVET CEMETERY RADIO: 9C UNITS: E33</description>
+      <guid isPermaLink="false">2026-12-06 14:16:00</guid>
+      <pubDate>Sun, 06 Dec 2026 14:16:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 2:12 pm</title>
+      <description>N FRANKLINVILLE RD / FRANKLINVILLE RD RADIO: 9B UNITS: A309, PE102</description>
+      <guid isPermaLink="false">2026-12-06 14:12:00</guid>
+      <pubDate>Sun, 06 Dec 2026 14:12:00 -0500</pubDate>
+    </item>
     <item>
       <title>UNIT TRANSFER TO OTHER STATION: 11:33 am</title>
       <description>6700 BLOCK JEFFERSON BLVD, STATION 12 UNITS: ALS8</description>
@@ -288,24 +306,6 @@
       <description>400 BLOCK CARROLLTON DR RADIO: 9C UNITS: E33</description>
       <guid isPermaLink="false">2026-12-05 09:41:00</guid>
       <pubDate>Sat, 05 Dec 2026 09:41:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 9:32 am</title>
-      <description>2800 BLOCK CAMOMILE DR E RADIO: 9C UNITS: E231, TT23</description>
-      <guid isPermaLink="false">2026-12-05 09:32:00</guid>
-      <pubDate>Sat, 05 Dec 2026 09:32:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - ROLLOVER: 9:00 am</title>
-      <description>I270NB / BENNETT CREEK, I270NB / BENNETT CREEK RADIO: 9D UNITS: E231, R2, A239, A259, ALS23, BC901, EMS901, TT23</description>
-      <guid isPermaLink="false">2026-12-05 09:00:00</guid>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 8:22 am</title>
-      <description>400 BLOCK W SEVENTH ST RADIO: 9C UNITS: PE23, TW4</description>
-      <guid isPermaLink="false">2026-12-05 08:22:00</guid>
-      <pubDate>Sat, 05 Dec 2026 08:22:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
