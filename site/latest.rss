@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 13:02:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:31:07 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 8:24 am</title>
+      <description>1700 BLOCK MONOCACY BLVD, BAKERY DE FRANCE - RIVERSIDE CORPORATE PARK RADIO: 9C UNITS: E291, Q11</description>
+      <guid isPermaLink="false">2026-12-07 08:24:00</guid>
+      <pubDate>Mon, 07 Dec 2026 08:24:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 8:23 am</title>
+      <description>BALLENGER CREEK PIKE / BALLENGER CENTER DR RADIO: 9B UNITS: A318, PE311</description>
+      <guid isPermaLink="false">2026-12-07 08:23:00</guid>
+      <pubDate>Mon, 07 Dec 2026 08:23:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - ALS: 8:00 am</title>
       <description>8800 BLOCK BIGGS FORD RD, LONZA BIOSCIENCE RADIO: 9D UNITS: E111, R24, A169, ALS29, EMS902, A249</description>
@@ -294,18 +306,6 @@
       <description>700 BLOCK E PATRICK ST RADIO: 9C UNITS: E33, TW4</description>
       <guid isPermaLink="false">2026-12-05 12:45:00</guid>
       <pubDate>Sat, 05 Dec 2026 12:45:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>SERVICE CALL: 12:24 pm</title>
-      <description>2500 BLOCK COACH HOUSE WAY, ECHO GLEN CONDOS - 2500 BLOCK COACH HOUSE WAY RADIO: 9C UNITS: TW1</description>
-      <guid isPermaLink="false">2026-12-05 12:24:00</guid>
-      <pubDate>Sat, 05 Dec 2026 12:24:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 11:11 am</title>
-      <description>RT15NB / W PATRICK ST, RT15NB / W PATRICK ST RADIO: 9B UNITS: E33, E11, R2, A37, A18</description>
-      <guid isPermaLink="false">2026-12-05 11:11:00</guid>
-      <pubDate>Sat, 05 Dec 2026 11:11:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
