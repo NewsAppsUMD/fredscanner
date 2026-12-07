@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 02:04:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 02:33:43 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - ALS: 9:05 pm</title>
+      <description>LIBERTY RD / LATHAM DR RADIO: 9B UNITS: ALS29, EMS902</description>
+      <guid isPermaLink="false">2026-12-06 21:05:00</guid>
+      <pubDate>Sun, 06 Dec 2026 21:05:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE FIRE: 9:04 pm</title>
+      <description>FIRST BLOCK OF S PENDLETON CT RADIO: 9C UNITS: E11</description>
+      <guid isPermaLink="false">2026-12-06 21:04:00</guid>
+      <pubDate>Sun, 06 Dec 2026 21:04:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - BLS: 8:49 pm</title>
       <description>LIBERTY RD / LATHAM DR RADIO: 9B UNITS: A247, E111</description>
@@ -294,18 +306,6 @@
       <description>10100 BLOCK FINGERBOARD RD RADIO: 9B UNITS: A259, PE251</description>
       <guid isPermaLink="false">2026-12-05 10:38:00</guid>
       <pubDate>Sat, 05 Dec 2026 10:38:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 10:21 am</title>
-      <description>9800 BLOCK BIG WOODS CT RADIO: 9C UNITS: E231</description>
-      <guid isPermaLink="false">2026-12-05 10:21:00</guid>
-      <pubDate>Sat, 05 Dec 2026 10:21:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - ALS: 10:00 am</title>
-      <description>8700 BLOCK FINGERBOARD RD, CULTA RADIO: 9B UNITS: ALS23, EMS901</description>
-      <guid isPermaLink="false">2026-12-05 10:00:00</guid>
-      <pubDate>Sat, 05 Dec 2026 10:00:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
