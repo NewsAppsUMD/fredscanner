@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 07 Dec 2026 06:06:42 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:49:16 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 1:27 am</title>
+      <description>16800 BLOCK S SETON AVE, BLDG:A, NATIONAL FIRE ACADEMY - BLDG A RADIO: 9C UNITS: E61, TW6</description>
+      <guid isPermaLink="false">2026-12-07 01:27:00</guid>
+      <pubDate>Mon, 07 Dec 2026 01:27:00 -0500</pubDate>
+    </item>
     <item>
       <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 12:44 am</title>
       <description>6800 BLOCK OAKRISE CT RADIO: 9C UNITS: E152</description>
@@ -300,12 +306,6 @@
       <description>10000 BLOCK PRESTWICH TER RADIO: 9C UNITS: E152</description>
       <guid isPermaLink="false">2026-12-05 10:56:00</guid>
       <pubDate>Sat, 05 Dec 2026 10:56:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>EXPLOSION - STRUCTURE: 10:50 am</title>
-      <description>FIRST BLOCK OF MACINTOSH DR RADIO: 9D UNITS: E132, R24, E221</description>
-      <guid isPermaLink="false">2026-12-05 10:50:00</guid>
-      <pubDate>Sat, 05 Dec 2026 10:50:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
