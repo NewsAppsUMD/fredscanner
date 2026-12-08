@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 07:02:30 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:31:14 +0000</lastBuildDate>
+    <item>
+      <title>GAS ODOR INSIDE: 2:25 am</title>
+      <description>2400 BLOCK HIGHPOINT VIEW CT, VISTA VIEW CONDOS - 2400 BLOCK HIGHPOINT VIEW CT RADIO: 9C UNITS: E11, E291</description>
+      <guid isPermaLink="false">2026-12-08 02:25:00</guid>
+      <pubDate>Tue, 08 Dec 2026 02:25:00 -0500</pubDate>
+    </item>
     <item>
       <title>HAZARDOUS MATERIALS INCIDENT: 10:45 pm</title>
       <description>40100 BLOCK QUARTER BRANCH RD RADIO: 6B UNITS: A196</description>
@@ -300,12 +306,6 @@
       <description>FIRST BLOCK OF S WESTSIDE AVE, STATION WC010 - FUNKSTOWN VFC UNITS: E73</description>
       <guid isPermaLink="false">2026-12-06 06:05:00</guid>
       <pubDate>Sun, 06 Dec 2026 06:05:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>APPLIANCE MALFUNCTION: 5:52 am</title>
-      <description>4000 BLOCK BELGRAVE CIR RADIO: 9C UNITS: E231, PE251, TT23</description>
-      <guid isPermaLink="false">2026-12-06 05:52:00</guid>
-      <pubDate>Sun, 06 Dec 2026 05:52:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
