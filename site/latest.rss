@@ -6,7 +6,25 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 19:02:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 19:31:12 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - HAZMAT: 2:24 pm</title>
+      <description>5400 BLOCK MUSSETTER RD RADIO: 9D UNITS: HMSU33</description>
+      <guid isPermaLink="false">2026-12-08 14:24:00</guid>
+      <pubDate>Tue, 08 Dec 2026 14:24:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - HAZMAT: 2:21 pm</title>
+      <description>5400 BLOCK MUSSETTER RD RADIO: 9D UNITS: HM33</description>
+      <guid isPermaLink="false">2026-12-08 14:21:00</guid>
+      <pubDate>Tue, 08 Dec 2026 14:21:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - ROLLOVER: 2:12 pm</title>
+      <description>5400 BLOCK MUSSETTER RD RADIO: 9D UNITS: E152, T15, R2, A158, ALS23, BC901, EMS902</description>
+      <guid isPermaLink="false">2026-12-08 14:12:00</guid>
+      <pubDate>Tue, 08 Dec 2026 14:12:00 -0500</pubDate>
+    </item>
     <item>
       <title>GAS ODOR OUTSIDE: 1:10 pm</title>
       <description>5700 BLOCK HANNOVER CT RADIO: 9C UNITS: PE311</description>
@@ -288,24 +306,6 @@
       <description>2500 BLOCK CARRINGTON WAY RADIO: 9C UNITS: E11, E501</description>
       <guid isPermaLink="false">2026-12-06 20:35:00</guid>
       <pubDate>Sun, 06 Dec 2026 20:35:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>GAS ODOR INSIDE: 6:13 pm</title>
-      <description>400 BLOCK W SOUTH ST RADIO: 9C UNITS: E33, PE23, TW4</description>
-      <guid isPermaLink="false">2026-12-06 18:13:00</guid>
-      <pubDate>Sun, 06 Dec 2026 18:13:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>PEDESTRIAN STRUCK - ALS: 3:41 pm</title>
-      <description>FIRST BLOCK OF S MARKET ST, TONIQ RADIO: 9D UNITS: A37, ALS2, E33, EMS901</description>
-      <guid isPermaLink="false">2026-12-06 15:41:00</guid>
-      <pubDate>Sun, 06 Dec 2026 15:41:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 2:51 pm</title>
-      <description>5600 BLOCK BUCKEYSTOWN PIKE, DESI DISTRICT RADIO: 9B UNITS: A319, PE311</description>
-      <guid isPermaLink="false">2026-12-06 14:51:00</guid>
-      <pubDate>Sun, 06 Dec 2026 14:51:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
