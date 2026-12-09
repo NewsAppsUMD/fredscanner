@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 21:31:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 22:03:09 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 4:57 pm</title>
+      <description>10200 BLOCK BETHEL RD RADIO: 9B UNITS: A309, E291, E221</description>
+      <guid isPermaLink="false">2026-12-09 16:57:00</guid>
+      <pubDate>Wed, 09 Dec 2026 16:57:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>HOUSE FIRE: 4:31 pm</title>
+      <description>400 BLOCK POPLAR SPRINGS UNITS: EK64</description>
+      <guid isPermaLink="false">2026-12-09 16:31:00</guid>
+      <pubDate>Wed, 09 Dec 2026 16:31:00 -0500</pubDate>
+    </item>
     <item>
       <title>CHECK UP AFTER ACCIDENT - POLICE ON SCENE: 4:25 pm</title>
       <description>CULLEN DR / OLD SABILLASVILLE RD RADIO: 9B UNITS: A309, PE102</description>
@@ -294,18 +306,6 @@
       <description>1800 BLOCK LATHAM DR, HEARTFIELDS OF FREDERICK RADIO: 9C UNITS: Q11</description>
       <guid isPermaLink="false">2026-12-07 20:23:00</guid>
       <pubDate>Mon, 07 Dec 2026 20:23:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 8:23 pm</title>
-      <description>1800 BLOCK LATHAM DR, HEARTFIELDS OF FREDERICK RADIO: 9C UNITS: E111</description>
-      <guid isPermaLink="false">2026-12-07 20:23:00</guid>
-      <pubDate>Mon, 07 Dec 2026 20:23:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>HOUSE FIRE: 6:15 pm</title>
-      <description>26200 BLOCK JOHNSON DR AMANDAS PLACE ASSISTED LIVING RADIO: 7A4 UNITS: E251, E152</description>
-      <guid isPermaLink="false">2026-12-07 18:15:00</guid>
-      <pubDate>Mon, 07 Dec 2026 18:15:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
