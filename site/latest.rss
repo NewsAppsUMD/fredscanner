@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 16:35:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:31:23 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 11:58 am</title>
+      <description>LIBERTY RD / N MARKET ST, WALMART - MONOCACY BLVD RADIO: 9B UNITS: A247, Q11</description>
+      <guid isPermaLink="false">2026-12-09 11:58:00</guid>
+      <pubDate>Wed, 09 Dec 2026 11:58:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE FIRE: 11:53 am</title>
+      <description>W FREDERICK ST / W CRUM RD RADIO: 9C UNITS: EK114</description>
+      <guid isPermaLink="false">2026-12-09 11:53:00</guid>
+      <pubDate>Wed, 09 Dec 2026 11:53:00 -0500</pubDate>
+    </item>
     <item>
       <title>COMMERCIAL FIRE ALARM: 10:11 am</title>
       <description>400 BLOCK W SEVENTH ST, FHH RADIO: 9C UNITS: PE23, TW4</description>
@@ -294,18 +306,6 @@
       <description>OLD FREDERICK RD / MOTTERS STATION RD RADIO: 9C UNITS: BR65</description>
       <guid isPermaLink="false">2026-12-07 15:44:00</guid>
       <pubDate>Mon, 07 Dec 2026 15:44:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>WIRES DOWN OR ARCING: 3:43 pm</title>
-      <description>13700 BLOCK TOWER RD RADIO: 9C UNITS: BR216</description>
-      <guid isPermaLink="false">2026-12-07 15:43:00</guid>
-      <pubDate>Mon, 07 Dec 2026 15:43:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>UNIT TRANSFER TO OTHER STATION: 1:27 pm</title>
-      <description>FIRST BLOCK OF W FREDERICK ST, STATION 24 UNITS: ALS17</description>
-      <guid isPermaLink="false">2026-12-07 13:27:00</guid>
-      <pubDate>Mon, 07 Dec 2026 13:27:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
