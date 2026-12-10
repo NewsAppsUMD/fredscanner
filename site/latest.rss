@@ -6,7 +6,25 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 16:03:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:33:15 +0000</lastBuildDate>
+    <item>
+      <title>SERVICE CALL: 11:31 am</title>
+      <description>STATION 24, STATION 24 UNITS: R24</description>
+      <guid isPermaLink="false">2026-12-10 11:31:00</guid>
+      <pubDate>Thu, 10 Dec 2026 11:31:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>SERVICE CALL: 11:09 am</title>
+      <description>STATION 11, STATION 11 UNITS: R24</description>
+      <guid isPermaLink="false">2026-12-10 11:09:00</guid>
+      <pubDate>Thu, 10 Dec 2026 11:09:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>SERVICE CALL: 11:06 am</title>
+      <description>STATION 24, STATION 24 UNITS: R24</description>
+      <guid isPermaLink="false">2026-12-10 11:06:00</guid>
+      <pubDate>Thu, 10 Dec 2026 11:06:00 -0500</pubDate>
+    </item>
     <item>
       <title>BUILDING FIRE: 10:58 am</title>
       <description>5300 BLOCK SPECTRUM DR, SOCIAL SECURITY ADMINISTRATION - SPECTRUM CENTER UNITS: PE311, E33, E231, PE23, E11, R2, TW4, A318, ALS4, BC903, BC901, SAF900, TT23</description>
@@ -288,24 +306,6 @@
       <description>HAMBURG RD / FISHING CREEK RD UNITS: E82</description>
       <guid isPermaLink="false">2026-12-08 16:48:00</guid>
       <pubDate>Tue, 08 Dec 2026 16:48:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 3:29 pm</title>
-      <description>5900 BLOCK JEFFERSON STATION CT RADIO: 9C UNITS: E11, TW4</description>
-      <guid isPermaLink="false">2026-12-08 15:29:00</guid>
-      <pubDate>Tue, 08 Dec 2026 15:29:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - HAZMAT: 2:24 pm</title>
-      <description>5400 BLOCK MUSSETTER RD RADIO: 9D UNITS: HMSU33</description>
-      <guid isPermaLink="false">2026-12-08 14:24:00</guid>
-      <pubDate>Tue, 08 Dec 2026 14:24:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - HAZMAT: 2:21 pm</title>
-      <description>5400 BLOCK MUSSETTER RD RADIO: 9D UNITS: HM33</description>
-      <guid isPermaLink="false">2026-12-08 14:21:00</guid>
-      <pubDate>Tue, 08 Dec 2026 14:21:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
