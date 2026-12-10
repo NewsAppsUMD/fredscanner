@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 19:02:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:31:14 +0000</lastBuildDate>
+    <item>
+      <title>WIRES DOWN OR ARCING: 2:23 pm</title>
+      <description>WOODVILLE RD / UNIONVILLE RD UNITS: BR176</description>
+      <guid isPermaLink="false">2026-12-10 14:23:00</guid>
+      <pubDate>Thu, 10 Dec 2026 14:23:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - BLS: 1:50 pm</title>
       <description>RT340WB / RT17, RT340WB / RT17 UNITS: EK204, R20, A209, A197, PE52</description>
@@ -300,12 +306,6 @@
       <description>8100 BLOCK HUNTER TRAIL CT RADIO: 9C UNITS: E11</description>
       <guid isPermaLink="false">2026-12-08 18:07:00</guid>
       <pubDate>Tue, 08 Dec 2026 18:07:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 5:29 pm</title>
-      <description>I70WB / NEW DESIGN RD, I70WB / NEW DESIGN RD RADIO: 9B UNITS: PE311, E231, R2, A37, A319</description>
-      <guid isPermaLink="false">2026-12-08 17:29:00</guid>
-      <pubDate>Tue, 08 Dec 2026 17:29:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
