@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 10:03:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:34:06 +0000</lastBuildDate>
+    <item>
+      <title>ELEVATOR MALFUNCTION: 5:32 am</title>
+      <description>400 BLOCK W SEVENTH ST, FHH RADIO: 9C UNITS: R2</description>
+      <guid isPermaLink="false">2026-12-10 05:32:00</guid>
+      <pubDate>Thu, 10 Dec 2026 05:32:00 -0500</pubDate>
+    </item>
     <item>
       <title>ILLEGAL OPEN BURNING - NON EMERGENCY RESPONSE: 4:08 am</title>
       <description>FIRST BLOCK OF S MARKET ST, BAKEHOUSE RADIO: 9C UNITS: BR35</description>
@@ -300,12 +306,6 @@
       <description>FIRST BLOCK OF E CHURCH ST RADIO: 9C UNITS: E33, E11, TW4</description>
       <guid isPermaLink="false">2026-12-08 08:19:00</guid>
       <pubDate>Tue, 08 Dec 2026 08:19:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 7:52 am</title>
-      <description>2000 BLOCK WOOD HOLLOW PL, THE PARK AT WALNUT RIDGE COMMUNITY POOL RADIO: 9C UNITS: E11</description>
-      <guid isPermaLink="false">2026-12-08 07:52:00</guid>
-      <pubDate>Tue, 08 Dec 2026 07:52:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
