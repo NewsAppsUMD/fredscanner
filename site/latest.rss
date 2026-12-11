@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 19:31:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:02:59 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 2:55 pm</title>
+      <description>FIRST BLOCK OF HILL ST UNITS: TW4</description>
+      <guid isPermaLink="false">2026-12-11 14:55:00</guid>
+      <pubDate>Fri, 11 Dec 2026 14:55:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 2:53 pm</title>
+      <description>FIRST BLOCK OF HILL ST UNITS: E11</description>
+      <guid isPermaLink="false">2026-12-11 14:53:00</guid>
+      <pubDate>Fri, 11 Dec 2026 14:53:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - BLS: 2:24 pm</title>
       <description>RT15NB / W PATRICK ST, RT15NB / W PATRICK ST RADIO: 9B UNITS: E33, E11, RE74, A37, A18</description>
@@ -294,18 +306,6 @@
       <description>400 BLOCK POPLAR SPRINGS UNITS: EK64</description>
       <guid isPermaLink="false">2026-12-09 16:31:00</guid>
       <pubDate>Wed, 09 Dec 2026 16:31:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>CHECK UP AFTER ACCIDENT - POLICE ON SCENE: 4:25 pm</title>
-      <description>CULLEN DR / OLD SABILLASVILLE RD RADIO: 9B UNITS: A309, PE102</description>
-      <guid isPermaLink="false">2026-12-09 16:25:00</guid>
-      <pubDate>Wed, 09 Dec 2026 16:25:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 4:12 pm</title>
-      <description>9000 BLOCK GAS HOUSE PIKE RADIO: 9C UNITS: PE23, Q11</description>
-      <guid isPermaLink="false">2026-12-09 16:12:00</guid>
-      <pubDate>Wed, 09 Dec 2026 16:12:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
