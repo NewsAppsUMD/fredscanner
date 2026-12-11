@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 13:03:16 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:34:01 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 8:21 am</title>
+      <description>5800 BLOCK MARY LOU LN RADIO: 9C UNITS: E33</description>
+      <guid isPermaLink="false">2026-12-11 08:21:00</guid>
+      <pubDate>Fri, 11 Dec 2026 08:21:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 8:18 am</title>
+      <description>5800 BLOCK WHITE LAKE LN RADIO: 9C UNITS: E11, TW4</description>
+      <guid isPermaLink="false">2026-12-11 08:18:00</guid>
+      <pubDate>Fri, 11 Dec 2026 08:18:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - BLS: 6:13 am</title>
       <description>8000 BLOCK RAY SMITH RD RADIO: 9B UNITS: A339, E331</description>
@@ -294,18 +306,6 @@
       <description>REICHS FORD RD / RAY SMITH RD UNITS: A38, E11</description>
       <guid isPermaLink="false">2026-12-09 08:53:00</guid>
       <pubDate>Wed, 09 Dec 2026 08:53:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>GAS ODOR INSIDE: 8:21 am</title>
-      <description>1400 BLOCK CAMPUS DR RADIO: 9C UNITS: E11, E291</description>
-      <guid isPermaLink="false">2026-12-09 08:21:00</guid>
-      <pubDate>Wed, 09 Dec 2026 08:21:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 4:38 am</title>
-      <description>300 BLOCK BALLENGER CENTER DR RADIO: 9C UNITS: PE311, TW1</description>
-      <guid isPermaLink="false">2026-12-09 04:38:00</guid>
-      <pubDate>Wed, 09 Dec 2026 04:38:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
