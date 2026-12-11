@@ -6,7 +6,31 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 13:34:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:03:10 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 9:02 am</title>
+      <description>6000 BLOCK JEFFERSON STATION CT RADIO: 9C UNITS: PE311, TW4</description>
+      <guid isPermaLink="false">2026-12-11 09:02:00</guid>
+      <pubDate>Fri, 11 Dec 2026 09:02:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE FIRE: 8:50 am</title>
+      <description>RT15NB / ROSEMONT AVE, RT15NB / ROSEMONT AVE UNITS: HM33</description>
+      <guid isPermaLink="false">2026-12-11 08:50:00</guid>
+      <pubDate>Fri, 11 Dec 2026 08:50:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE FIRE: 8:44 am</title>
+      <description>RT15NB / ROSEMONT AVE, RT15NB / ROSEMONT AVE UNITS: K1</description>
+      <guid isPermaLink="false">2026-12-11 08:44:00</guid>
+      <pubDate>Fri, 11 Dec 2026 08:44:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE FIRE: 8:42 am</title>
+      <description>RT15NB / ROSEMONT AVE, RT15NB / ROSEMONT AVE UNITS: E11, E291</description>
+      <guid isPermaLink="false">2026-12-11 08:42:00</guid>
+      <pubDate>Fri, 11 Dec 2026 08:42:00 -0500</pubDate>
+    </item>
     <item>
       <title>COMMERCIAL FIRE ALARM: 8:21 am</title>
       <description>5800 BLOCK MARY LOU LN RADIO: 9C UNITS: E33</description>
@@ -282,30 +306,6 @@
       <description>10200 BLOCK DAYSVILLE RD RADIO: 9C UNITS: K17</description>
       <guid isPermaLink="false">2026-12-09 09:59:00</guid>
       <pubDate>Wed, 09 Dec 2026 09:59:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>GAS ODOR INSIDE: 9:59 am</title>
-      <description>10200 BLOCK DAYSVILLE RD RADIO: 9C UNITS: K9</description>
-      <guid isPermaLink="false">2026-12-09 09:59:00</guid>
-      <pubDate>Wed, 09 Dec 2026 09:59:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>GAS ODOR INSIDE: 9:54 am</title>
-      <description>10200 BLOCK DAYSVILLE RD RADIO: 9C UNITS: EK114, E172, Q11, K17</description>
-      <guid isPermaLink="false">2026-12-09 09:54:00</guid>
-      <pubDate>Wed, 09 Dec 2026 09:54:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>FIRE UNIT ASSISTING OTHER AGENCY: 9:51 am</title>
-      <description>HAMBURG RD / FISHING CREEK RD RADIO: 9B UNITS: CAN1</description>
-      <guid isPermaLink="false">2026-12-09 09:51:00</guid>
-      <pubDate>Wed, 09 Dec 2026 09:51:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 8:53 am</title>
-      <description>REICHS FORD RD / RAY SMITH RD UNITS: A38, E11</description>
-      <guid isPermaLink="false">2026-12-09 08:53:00</guid>
-      <pubDate>Wed, 09 Dec 2026 08:53:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
