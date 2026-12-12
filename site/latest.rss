@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 15:31:23 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 16:02:54 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 10:31 am</title>
+      <description>400 BLOCK S JEFFERSON ST, CVS PHARMACY - S JEFFERSON ST - FREDERICK RADIO: 9B UNITS: A18, E11</description>
+      <guid isPermaLink="false">2026-12-12 10:31:00</guid>
+      <pubDate>Sat, 12 Dec 2026 10:31:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - ALS: 10:20 am</title>
       <description>BOYERS MILL RD / NIGHTINGALE PL RADIO: 9D UNITS: E152, T15, RE171, A158, ALS17, EMS902</description>
@@ -300,12 +306,6 @@
       <description>STATION 11, STATION 11 UNITS: R24</description>
       <guid isPermaLink="false">2026-12-10 11:09:00</guid>
       <pubDate>Thu, 10 Dec 2026 11:09:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>SERVICE CALL: 11:06 am</title>
-      <description>STATION 24, STATION 24 UNITS: R24</description>
-      <guid isPermaLink="false">2026-12-10 11:06:00</guid>
-      <pubDate>Thu, 10 Dec 2026 11:06:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
