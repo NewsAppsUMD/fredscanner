@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 01:35:03 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:03:41 +0000</lastBuildDate>
+    <item>
+      <title>UNIT TRANSFER TO OTHER STATION: 8:37 pm</title>
+      <description>FIRST BLOCK OF S WESTSIDE AVE, STATION WC010 - FUNKSTOWN VFC UNITS: E82</description>
+      <guid isPermaLink="false">2026-12-11 20:37:00</guid>
+      <pubDate>Fri, 11 Dec 2026 20:37:00 -0500</pubDate>
+    </item>
     <item>
       <title>COMMERCIAL FIRE ALARM: 7:37 pm</title>
       <description>100 BLOCK W NORTH AVE, ELIAS LUTHERAN CHURCH UNITS: E61, TW6</description>
@@ -300,12 +306,6 @@
       <description>400 BLOCK W SEVENTH ST, FHH RADIO: 9C UNITS: R2</description>
       <guid isPermaLink="false">2026-12-10 05:32:00</guid>
       <pubDate>Thu, 10 Dec 2026 05:32:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>ILLEGAL OPEN BURNING - NON EMERGENCY RESPONSE: 4:08 am</title>
-      <description>FIRST BLOCK OF S MARKET ST, BAKEHOUSE RADIO: 9C UNITS: BR35</description>
-      <guid isPermaLink="false">2026-12-10 04:08:00</guid>
-      <pubDate>Thu, 10 Dec 2026 04:08:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
