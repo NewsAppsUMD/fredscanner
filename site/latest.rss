@@ -6,7 +6,31 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 21:31:29 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 22:02:51 +0000</lastBuildDate>
+    <item>
+      <title>CHECK UP AFTER ACCIDENT - POLICE ON SCENE: 4:52 pm</title>
+      <description>RT15SB / W SEVENTH ST, RT15SB / W SEVENTH ST RADIO: 9B UNITS: ALS2, EMS902</description>
+      <guid isPermaLink="false">2026-12-12 16:52:00</guid>
+      <pubDate>Sat, 12 Dec 2026 16:52:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>CHECK UP AFTER ACCIDENT - POLICE ON SCENE: 4:51 pm</title>
+      <description>RT15SB / W SEVENTH ST, RT15SB / W SEVENTH ST RADIO: 9B UNITS: A28, PE23</description>
+      <guid isPermaLink="false">2026-12-12 16:51:00</guid>
+      <pubDate>Sat, 12 Dec 2026 16:51:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>GAS ODOR OUTSIDE: 4:41 pm</title>
+      <description>MEADE AVE / WILSON PL RADIO: 9C UNITS: E11</description>
+      <guid isPermaLink="false">2026-12-12 16:41:00</guid>
+      <pubDate>Sat, 12 Dec 2026 16:41:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>ELECTRICAL HAZARD INSIDE: 4:31 pm</title>
+      <description>200 BLOCK HERITAGE CT RADIO: 9C UNITS: E111, E162, Q11</description>
+      <guid isPermaLink="false">2026-12-12 16:31:00</guid>
+      <pubDate>Sat, 12 Dec 2026 16:31:00 -0500</pubDate>
+    </item>
     <item>
       <title>COMMERCIAL FIRE ALARM: 3:50 pm</title>
       <description>400 BLOCK FRANKLIN ST, MIDDLETOWN PRIMARY SCHOOL RADIO: 9C UNITS: E73, TW7</description>
@@ -282,30 +306,6 @@
       <description>6000 BLOCK JEFFERSON STATION CT RADIO: 9C UNITS: PE311, TW4</description>
       <guid isPermaLink="false">2026-12-11 09:02:00</guid>
       <pubDate>Fri, 11 Dec 2026 09:02:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE FIRE: 8:50 am</title>
-      <description>RT15NB / ROSEMONT AVE, RT15NB / ROSEMONT AVE UNITS: HM33</description>
-      <guid isPermaLink="false">2026-12-11 08:50:00</guid>
-      <pubDate>Fri, 11 Dec 2026 08:50:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE FIRE: 8:44 am</title>
-      <description>RT15NB / ROSEMONT AVE, RT15NB / ROSEMONT AVE UNITS: K1</description>
-      <guid isPermaLink="false">2026-12-11 08:44:00</guid>
-      <pubDate>Fri, 11 Dec 2026 08:44:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE FIRE: 8:42 am</title>
-      <description>RT15NB / ROSEMONT AVE, RT15NB / ROSEMONT AVE UNITS: E11, E291</description>
-      <guid isPermaLink="false">2026-12-11 08:42:00</guid>
-      <pubDate>Fri, 11 Dec 2026 08:42:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 8:21 am</title>
-      <description>5800 BLOCK MARY LOU LN RADIO: 9C UNITS: E33</description>
-      <guid isPermaLink="false">2026-12-11 08:21:00</guid>
-      <pubDate>Fri, 11 Dec 2026 08:21:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
