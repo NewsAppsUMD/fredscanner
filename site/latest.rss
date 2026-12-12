@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 10:02:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:31:22 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 5:25 am</title>
+      <description>3800 BLOCK BURKITTSVILLE RD, SHEETZ - BRUNSWICK RADIO: 9C UNITS: PE52, TW7</description>
+      <guid isPermaLink="false">2026-12-12 05:25:00</guid>
+      <pubDate>Sat, 12 Dec 2026 05:25:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - ROLLOVER: 5:19 am</title>
+      <description>I70EB / RT17(RT17), I70EB / RT17 RADIO: 9D UNITS: E73, E121, R8, A89, A78, ALS4, BC903, EMS901</description>
+      <guid isPermaLink="false">2026-12-12 05:19:00</guid>
+      <pubDate>Sat, 12 Dec 2026 05:19:00 -0500</pubDate>
+    </item>
     <item>
       <title>ELEVATOR MALFUNCTION: 2:54 am</title>
       <description>400 BLOCK W SEVENTH ST, FHH RADIO: 9C UNITS: R2, PE23</description>
@@ -294,18 +306,6 @@
       <description>6000 BLOCK CALLA PL RADIO: 9C UNITS: E11, TW4</description>
       <guid isPermaLink="false">2026-12-10 10:41:00</guid>
       <pubDate>Thu, 10 Dec 2026 10:41:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>ELEVATOR MALFUNCTION: 9:57 am</title>
-      <description>400 BLOCK W SEVENTH ST, FHH RADIO: 9C UNITS: R2, PE23</description>
-      <guid isPermaLink="false">2026-12-10 09:57:00</guid>
-      <pubDate>Thu, 10 Dec 2026 09:57:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 9:54 am</title>
-      <description>4100 BLOCK BARTHOLOWS RD RADIO: 9C UNITS: PE251</description>
-      <guid isPermaLink="false">2026-12-10 09:54:00</guid>
-      <pubDate>Thu, 10 Dec 2026 09:54:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
