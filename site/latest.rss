@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 02:36:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:36:56 +0000</lastBuildDate>
+    <item>
+      <title>CHECK UP AFTER ACCIDENT - POLICE ON SCENE: 10:06 pm</title>
+      <description>TANEY AVE / W ELEVENTH ST UNITS: A28</description>
+      <guid isPermaLink="false">2026-12-11 22:06:00</guid>
+      <pubDate>Fri, 11 Dec 2026 22:06:00 -0500</pubDate>
+    </item>
     <item>
       <title>UNIT TRANSFER TO OTHER STATION: 8:37 pm</title>
       <description>FIRST BLOCK OF S WESTSIDE AVE, STATION WC010 - FUNKSTOWN VFC UNITS: E82</description>
@@ -300,12 +306,6 @@
       <description>14100 BLOCK DUNLIN ST CABIN BRANCH ES MCPS RADIO: 7A1 UNITS: E231</description>
       <guid isPermaLink="false">2026-12-10 08:59:00</guid>
       <pubDate>Thu, 10 Dec 2026 08:59:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>ELEVATOR MALFUNCTION: 5:32 am</title>
-      <description>400 BLOCK W SEVENTH ST, FHH RADIO: 9C UNITS: R2</description>
-      <guid isPermaLink="false">2026-12-10 05:32:00</guid>
-      <pubDate>Thu, 10 Dec 2026 05:32:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
