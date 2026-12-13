@@ -6,7 +6,43 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 09:33:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:02:56 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - ROLLOVER: 5:00 am</title>
+      <description>BUCKEYSTOWN PIKE / GREENFIELD RD RADIO: 9D UNITS: A38, A37, A18, A19, ALS4, E231, TT23</description>
+      <guid isPermaLink="false">2026-12-13 05:00:00</guid>
+      <pubDate>Sun, 13 Dec 2026 05:00:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - ROLLOVER: 4:51 am</title>
+      <description>BUCKEYSTOWN PIKE / GREENFIELD RD RADIO: 9D UNITS: A209, PE311, ALS20</description>
+      <guid isPermaLink="false">2026-12-13 04:51:00</guid>
+      <pubDate>Sun, 13 Dec 2026 04:51:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - ROLLOVER: 4:45 am</title>
+      <description>BUCKEYSTOWN PIKE / GREENFIELD RD RADIO: 9D UNITS: EMS902</description>
+      <guid isPermaLink="false">2026-12-13 04:45:00</guid>
+      <pubDate>Sun, 13 Dec 2026 04:45:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - ROLLOVER: 4:44 am</title>
+      <description>BUCKEYSTOWN PIKE / GREENFIELD RD RADIO: 9D UNITS: A239, A319, ALS31</description>
+      <guid isPermaLink="false">2026-12-13 04:44:00</guid>
+      <pubDate>Sun, 13 Dec 2026 04:44:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - ROLLOVER: 4:42 am</title>
+      <description>BUCKEYSTOWN PIKE / GREENFIELD RD RADIO: 9D UNITS: BC901</description>
+      <guid isPermaLink="false">2026-12-13 04:42:00</guid>
+      <pubDate>Sun, 13 Dec 2026 04:42:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - ALS: 4:41 am</title>
+      <description>BUCKEYSTOWN PIKE / GREENFIELD RD RADIO: 9D UNITS: E281, R14, A149, ALS23, EMS901</description>
+      <guid isPermaLink="false">2026-12-13 04:41:00</guid>
+      <pubDate>Sun, 13 Dec 2026 04:41:00 -0500</pubDate>
+    </item>
     <item>
       <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 1:54 am</title>
       <description>4600 BLOCK BASSET PL RADIO: 9C UNITS: E121</description>
@@ -270,42 +306,6 @@
       <description>7000 BLOCK BURKITTSVILLE RD UNITS: E73, RE74, A78, ALS8, EMS901</description>
       <guid isPermaLink="false">2026-12-11 17:37:00</guid>
       <pubDate>Fri, 11 Dec 2026 17:37:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 5:33 pm</title>
-      <description>6200 BLOCK WALLEYE PL UNITS: E331, T15</description>
-      <guid isPermaLink="false">2026-12-11 17:33:00</guid>
-      <pubDate>Fri, 11 Dec 2026 17:33:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>FUEL SPILL: 5:29 pm</title>
-      <description>I70WB / EXIT 52 (RT340), I70WB / EXIT 52 UNITS: E33, E121</description>
-      <guid isPermaLink="false">2026-12-11 17:29:00</guid>
-      <pubDate>Fri, 11 Dec 2026 17:29:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>ELECTRICAL HAZARD - INVESTIGATION: 5:17 pm</title>
-      <description>1000 BLOCK W PATRICK ST, BLDG:C, PARKING LOT UNITS: E11</description>
-      <guid isPermaLink="false">2026-12-11 17:17:00</guid>
-      <pubDate>Fri, 11 Dec 2026 17:17:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>SERVICE CALL: 4:20 pm</title>
-      <description>3000 BLOCK LOCKWOOD DR UNITS: E82</description>
-      <guid isPermaLink="false">2026-12-11 16:20:00</guid>
-      <pubDate>Fri, 11 Dec 2026 16:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 2:55 pm</title>
-      <description>FIRST BLOCK OF HILL ST UNITS: TW4</description>
-      <guid isPermaLink="false">2026-12-11 14:55:00</guid>
-      <pubDate>Fri, 11 Dec 2026 14:55:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 2:53 pm</title>
-      <description>FIRST BLOCK OF HILL ST UNITS: E11</description>
-      <guid isPermaLink="false">2026-12-11 14:53:00</guid>
-      <pubDate>Fri, 11 Dec 2026 14:53:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
