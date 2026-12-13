@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 21:31:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 22:02:44 +0000</lastBuildDate>
+    <item>
+      <title>OUTSIDE FIRE: 4:53 pm</title>
+      <description>6500 BLOCK CARRIE LYNN CT UNITS: BR175</description>
+      <guid isPermaLink="false">2026-12-13 16:53:00</guid>
+      <pubDate>Sun, 13 Dec 2026 16:53:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 4:52 pm</title>
+      <description>5100 BLOCK OLD NATIONAL PIKE, GRACE BRETHREN RADIO: 9C UNITS: E121, TW7</description>
+      <guid isPermaLink="false">2026-12-13 16:52:00</guid>
+      <pubDate>Sun, 13 Dec 2026 16:52:00 -0500</pubDate>
+    </item>
     <item>
       <title>ELECTRICAL HAZARD INSIDE: 4:16 pm</title>
       <description>1600 BLOCK MISTY MEADOW CIR, THE FRED APARTMENTS - 1600 BLOCK MISTY MEADOW CIR RADIO: 9C UNITS: E501, E121, R2</description>
@@ -294,18 +306,6 @@
       <description>4400 BLOCK MAIN ST UNITS: T5, R8</description>
       <guid isPermaLink="false">2026-12-12 11:26:00</guid>
       <pubDate>Sat, 12 Dec 2026 11:26:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 10:31 am</title>
-      <description>400 BLOCK S JEFFERSON ST, CVS PHARMACY - S JEFFERSON ST - FREDERICK RADIO: 9B UNITS: A18, E11</description>
-      <guid isPermaLink="false">2026-12-12 10:31:00</guid>
-      <pubDate>Sat, 12 Dec 2026 10:31:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - ALS: 10:20 am</title>
-      <description>BOYERS MILL RD / NIGHTINGALE PL RADIO: 9D UNITS: E152, T15, RE171, A158, ALS17, EMS902</description>
-      <guid isPermaLink="false">2026-12-12 10:20:00</guid>
-      <pubDate>Sat, 12 Dec 2026 10:20:00 -0500</pubDate>
     </item>
   </channel>
 </rss>

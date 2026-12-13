@@ -6,7 +6,7 @@
     <description>Large responses, working fires, and rare incident types from Frederick County Fire &amp; Rescue.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 21:31:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 22:02:44 +0000</lastBuildDate>
     <item>
       <title>APPLIANCE MALFUNCTION: 5:52 am</title>
       <description>4000 BLOCK BELGRAVE CIR — units: </description>
@@ -18,12 +18,6 @@
       <description>5700 BLOCK INDUSTRY LN, INSULTECH — units: </description>
       <guid isPermaLink="false">2026-12-05 11:09:00|5700 BLOCK INDUSTRY LN, INSULTECH</guid>
       <pubDate>Sat, 05 Dec 2026 11:09:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>EXPLOSION - STRUCTURE: 10:44 am (0 units, 3 updates)</title>
-      <description>FIRST BLOCK OF MACINTOSH DR — units:  (first reported 10:44 am)</description>
-      <guid isPermaLink="false">2026-12-05 10:44:00|FIRST BLOCK OF MACINTOSH DR</guid>
-      <pubDate>Sat, 05 Dec 2026 10:50:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
