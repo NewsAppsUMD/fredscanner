@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 17:31:53 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:03:15 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 12:40 pm</title>
+      <description>SECOND AVE / SOUDER RD RADIO: 9B UNITS: A196, E33</description>
+      <guid isPermaLink="false">2026-12-14 12:40:00</guid>
+      <pubDate>Mon, 14 Dec 2026 12:40:00 -0500</pubDate>
+    </item>
     <item>
       <title>CHECK UP AFTER ACCIDENT - POLICE ON SCENE: 11:41 am</title>
       <description>I70EB / 52MM, I70EB / 52MM (near US 15 / Jefferson National Pike, Exit 52) RADIO: 9B UNITS: A18, E121</description>
@@ -300,12 +306,6 @@
       <description>JAMES I HARRIS MEM DR / BOWERS RD RADIO: 9B UNITS: A19, PE23</description>
       <guid isPermaLink="false">2026-12-12 20:07:00</guid>
       <pubDate>Sat, 12 Dec 2026 20:07:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>CHECK UP AFTER ACCIDENT - POLICE ON SCENE: 8:05 pm</title>
-      <description>JAMES I HARRIS MEM DR / BOWERS RD RADIO: 9B UNITS: A129, E121</description>
-      <guid isPermaLink="false">2026-12-12 20:05:00</guid>
-      <pubDate>Sat, 12 Dec 2026 20:05:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
