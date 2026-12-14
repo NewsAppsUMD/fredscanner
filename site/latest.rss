@@ -6,7 +6,25 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 19:02:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 19:32:15 +0000</lastBuildDate>
+    <item>
+      <title>CHECK UP AFTER ACCIDENT - POLICE ON SCENE: 2:29 pm</title>
+      <description>RT194 / GLADE RD, RT194 / GLADE RD RADIO: 9B UNITS: A247</description>
+      <guid isPermaLink="false">2026-12-14 14:29:00</guid>
+      <pubDate>Mon, 14 Dec 2026 14:29:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>CHECK UP AFTER ACCIDENT - POLICE ON SCENE: 2:21 pm</title>
+      <description>RT194 / GLADE RD, RT194 / GLADE RD RADIO: 9B UNITS: A169, E162</description>
+      <guid isPermaLink="false">2026-12-14 14:21:00</guid>
+      <pubDate>Mon, 14 Dec 2026 14:21:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 2:11 pm</title>
+      <description>9700 BLOCK WOODSBORO PIKE RADIO: 9B UNITS: A247, E111</description>
+      <guid isPermaLink="false">2026-12-14 14:11:00</guid>
+      <pubDate>Mon, 14 Dec 2026 14:11:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - BLS: 1:47 pm</title>
       <description>BRODBECK DR / PARK AVE RADIO: 9B UNITS: A28, PE23</description>
@@ -288,24 +306,6 @@
       <description>BUCKEYSTOWN PIKE / GREENFIELD RD RADIO: 9D UNITS: E281, R14, A149, ALS23, EMS901</description>
       <guid isPermaLink="false">2026-12-13 04:41:00</guid>
       <pubDate>Sun, 13 Dec 2026 04:41:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 1:54 am</title>
-      <description>4600 BLOCK BASSET PL RADIO: 9C UNITS: E121</description>
-      <guid isPermaLink="false">2026-12-13 01:54:00</guid>
-      <pubDate>Sun, 13 Dec 2026 01:54:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 10:03 pm</title>
-      <description>RT40 / BRETHREN CHURCH RD, RT40 / BRETHREN CHURCH RD RADIO: 9B UNITS: A89, E82</description>
-      <guid isPermaLink="false">2026-12-12 22:03:00</guid>
-      <pubDate>Sat, 12 Dec 2026 22:03:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>MUTUAL AID: 9:28 pm</title>
-      <description>9900 BLOCK MOXLEY RD RADIO: 7A1 UNITS: PE251, A259</description>
-      <guid isPermaLink="false">2026-12-12 21:28:00</guid>
-      <pubDate>Sat, 12 Dec 2026 21:28:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
