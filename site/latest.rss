@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 14:03:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:36:23 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 9:27 am</title>
+      <description>7100 BLOCK JASPER DR RADIO: 9C UNITS: E121, TW1</description>
+      <guid isPermaLink="false">2026-12-14 09:27:00</guid>
+      <pubDate>Mon, 14 Dec 2026 09:27:00 -0500</pubDate>
+    </item>
     <item>
       <title>BRUSH FIRE: 7:48 am</title>
       <description>TAYLORSTOWN RD / LOVETTSVILLE RD RADIO: 6B UNITS: BR285</description>
@@ -300,12 +306,6 @@
       <description>400 BLOCK FRANKLIN ST, MIDDLETOWN PRIMARY SCHOOL RADIO: 9C UNITS: E73, TW7</description>
       <guid isPermaLink="false">2026-12-12 15:50:00</guid>
       <pubDate>Sat, 12 Dec 2026 15:50:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>GAS ODOR INSIDE: 3:38 pm</title>
-      <description>5900 BLOCK PECKING STONE ST RADIO: 9C UNITS: E331, E152, T15</description>
-      <guid isPermaLink="false">2026-12-12 15:38:00</guid>
-      <pubDate>Sat, 12 Dec 2026 15:38:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
