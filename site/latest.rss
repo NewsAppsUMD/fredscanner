@@ -6,7 +6,25 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 00:08:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:56:59 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 7:39 pm</title>
+      <description>600 BLOCK TIVOLI RD RADIO: 9C UNITS: PE311, TW1</description>
+      <guid isPermaLink="false">2026-12-13 19:39:00</guid>
+      <pubDate>Sun, 13 Dec 2026 19:39:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 7:19 pm</title>
+      <description>URBANA PIKE / LOWES LN RADIO: 9B UNITS: A37</description>
+      <guid isPermaLink="false">2026-12-13 19:19:00</guid>
+      <pubDate>Sun, 13 Dec 2026 19:19:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 7:10 pm</title>
+      <description>URBANA PIKE / LOWES LN RADIO: 9B UNITS: A38, E33</description>
+      <guid isPermaLink="false">2026-12-13 19:10:00</guid>
+      <pubDate>Sun, 13 Dec 2026 19:10:00 -0500</pubDate>
+    </item>
     <item>
       <title>MOTORCYCLE ACCIDENT: 7:06 pm</title>
       <description>NEW DESIGN RD / ENGLISH MUFFIN WAY RADIO: 9D UNITS: PE311, R2, A319, ALS31, EMS901</description>
@@ -288,24 +306,6 @@
       <description>I70EB / 45MM, I70EB / 45MM UNITS: ALS31</description>
       <guid isPermaLink="false">2026-12-12 12:02:00</guid>
       <pubDate>Sat, 12 Dec 2026 12:02:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 12:01 pm</title>
-      <description>I70EB / 45MM, I70EB / 45MM UNITS: A37</description>
-      <guid isPermaLink="false">2026-12-12 12:01:00</guid>
-      <pubDate>Sat, 12 Dec 2026 12:01:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 11:56 am</title>
-      <description>I70EB / 45MM, I70EB / 45MM UNITS: ALS8</description>
-      <guid isPermaLink="false">2026-12-12 11:56:00</guid>
-      <pubDate>Sat, 12 Dec 2026 11:56:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 11:39 am</title>
-      <description>I70WB / 45MM, I70WB / 45MM UNITS: E11</description>
-      <guid isPermaLink="false">2026-12-12 11:39:00</guid>
-      <pubDate>Sat, 12 Dec 2026 11:39:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
