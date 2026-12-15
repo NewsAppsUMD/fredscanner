@@ -6,7 +6,37 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 17:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:03:19 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - ENTRAPMENT: 12:41 pm</title>
+      <description>URBANA PIKE / SHIELDS DR RADIO: 9B UNITS: W3</description>
+      <guid isPermaLink="false">2026-12-15 12:41:00</guid>
+      <pubDate>Tue, 15 Dec 2026 12:41:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>UNIT TRANSFER TO OTHER STATION: 12:38 pm</title>
+      <description>FIRST BLOCK OF W FREDERICK ST, STATION 24 UNITS: ALS17</description>
+      <guid isPermaLink="false">2026-12-15 12:38:00</guid>
+      <pubDate>Tue, 15 Dec 2026 12:38:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - ENTRAPMENT: 12:38 pm</title>
+      <description>URBANA PIKE / SHIELDS DR RADIO: 9B UNITS: A339</description>
+      <guid isPermaLink="false">2026-12-15 12:38:00</guid>
+      <pubDate>Tue, 15 Dec 2026 12:38:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>UNIT TRANSFER TO OTHER STATION: 12:34 pm</title>
+      <description>6700 BLOCK JEFFERSON BLVD, STATION 12 UNITS: ALS8</description>
+      <guid isPermaLink="false">2026-12-15 12:34:00</guid>
+      <pubDate>Tue, 15 Dec 2026 12:34:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - ENTRAPMENT: 12:31 pm</title>
+      <description>URBANA PIKE / SHIELDS DR RADIO: 9B UNITS: A37, A28, ALS2, ALS33, ALS23</description>
+      <guid isPermaLink="false">2026-12-15 12:31:00</guid>
+      <pubDate>Tue, 15 Dec 2026 12:31:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - ENTRAPMENT: 12:24 pm</title>
       <description>URBANA PIKE / SHIELDS DR RADIO: 9B UNITS: A37</description>
@@ -276,36 +306,6 @@
       <description>600 BLOCK TIVOLI RD RADIO: 9C UNITS: PE311, TW1</description>
       <guid isPermaLink="false">2026-12-13 19:39:00</guid>
       <pubDate>Sun, 13 Dec 2026 19:39:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 7:19 pm</title>
-      <description>URBANA PIKE / LOWES LN RADIO: 9B UNITS: A37</description>
-      <guid isPermaLink="false">2026-12-13 19:19:00</guid>
-      <pubDate>Sun, 13 Dec 2026 19:19:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 7:10 pm</title>
-      <description>URBANA PIKE / LOWES LN RADIO: 9B UNITS: A38, E33</description>
-      <guid isPermaLink="false">2026-12-13 19:10:00</guid>
-      <pubDate>Sun, 13 Dec 2026 19:10:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>MOTORCYCLE ACCIDENT: 7:06 pm</title>
-      <description>NEW DESIGN RD / ENGLISH MUFFIN WAY RADIO: 9D UNITS: PE311, R2, A319, ALS31, EMS901</description>
-      <guid isPermaLink="false">2026-12-13 19:06:00</guid>
-      <pubDate>Sun, 13 Dec 2026 19:06:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 7:00 pm</title>
-      <description>1800 BLOCK SEBASTIAN BLVD RADIO: 9B UNITS: A247, E111</description>
-      <guid isPermaLink="false">2026-12-13 19:00:00</guid>
-      <pubDate>Sun, 13 Dec 2026 19:00:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>GAS ODOR INSIDE: 6:06 pm</title>
-      <description>1200 BLOCK BISHOP CT RADIO: 9C UNITS: E501, E33, R2</description>
-      <guid isPermaLink="false">2026-12-13 18:06:00</guid>
-      <pubDate>Sun, 13 Dec 2026 18:06:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
