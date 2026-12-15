@@ -6,7 +6,31 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 17:01:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:31:43 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - ENTRAPMENT: 12:24 pm</title>
+      <description>URBANA PIKE / SHIELDS DR RADIO: 9B UNITS: A37</description>
+      <guid isPermaLink="false">2026-12-15 12:24:00</guid>
+      <pubDate>Tue, 15 Dec 2026 12:24:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - ENTRAPMENT: 12:22 pm</title>
+      <description>URBANA PIKE / SHIELDS DR RADIO: 9B UNITS: PE23, R2, ALS31, BC901, EMS901, A318</description>
+      <guid isPermaLink="false">2026-12-15 12:22:00</guid>
+      <pubDate>Tue, 15 Dec 2026 12:22:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 12:19 pm</title>
+      <description>URBANA PIKE / SHIELDS DR RADIO: 9B UNITS: A318, E311</description>
+      <guid isPermaLink="false">2026-12-15 12:19:00</guid>
+      <pubDate>Tue, 15 Dec 2026 12:19:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>GAS ODOR INSIDE: 12:08 pm</title>
+      <description>2400 BLOCK PRENTICE CT RADIO: 9C UNITS: E291, E501, TW1</description>
+      <guid isPermaLink="false">2026-12-15 12:08:00</guid>
+      <pubDate>Tue, 15 Dec 2026 12:08:00 -0500</pubDate>
+    </item>
     <item>
       <title>INVESTIGATION: 11:09 am</title>
       <description>FIRST BLOCK OF TOCATI ST RADIO: 9C UNITS: PE102</description>
@@ -282,30 +306,6 @@
       <description>1200 BLOCK BISHOP CT RADIO: 9C UNITS: E501, E33, R2</description>
       <guid isPermaLink="false">2026-12-13 18:06:00</guid>
       <pubDate>Sun, 13 Dec 2026 18:06:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>MUTUAL AID: 5:39 pm</title>
-      <description>13200 BLOCK WHITECHURCH CIR RADIO: 7A4 UNITS: TT23</description>
-      <guid isPermaLink="false">2026-12-13 17:39:00</guid>
-      <pubDate>Sun, 13 Dec 2026 17:39:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>OUTSIDE FIRE: 4:53 pm</title>
-      <description>6500 BLOCK CARRIE LYNN CT UNITS: BR175</description>
-      <guid isPermaLink="false">2026-12-13 16:53:00</guid>
-      <pubDate>Sun, 13 Dec 2026 16:53:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 4:52 pm</title>
-      <description>5100 BLOCK OLD NATIONAL PIKE, GRACE BRETHREN RADIO: 9C UNITS: E121, TW7</description>
-      <guid isPermaLink="false">2026-12-13 16:52:00</guid>
-      <pubDate>Sun, 13 Dec 2026 16:52:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>ELECTRICAL HAZARD INSIDE: 4:16 pm</title>
-      <description>1600 BLOCK MISTY MEADOW CIR, THE FRED APARTMENTS - 1600 BLOCK MISTY MEADOW CIR RADIO: 9C UNITS: E501, E121, R2</description>
-      <guid isPermaLink="false">2026-12-13 16:16:00</guid>
-      <pubDate>Sun, 13 Dec 2026 16:16:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
