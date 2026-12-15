@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 22:32:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 23:02:43 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - ALS: 5:53 pm</title>
+      <description>1300 BLOCK W SEVENTH ST, MCDONALDS - SEVENTH STREET SHOPPING CENTER UNITS: E501, R2, A28, A18, ALS2, EMS902</description>
+      <guid isPermaLink="false">2026-12-15 17:53:00</guid>
+      <pubDate>Tue, 15 Dec 2026 17:53:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 5:51 pm</title>
+      <description>RT340EB / RT180 (PETERSVILLE) RADIO: 9B UNITS: PE52, E201, R20, A196, A209</description>
+      <guid isPermaLink="false">2026-12-15 17:51:00</guid>
+      <pubDate>Tue, 15 Dec 2026 17:51:00 -0500</pubDate>
+    </item>
     <item>
       <title>GAS ODOR OUTSIDE: 4:48 pm</title>
       <description>BROWNINGSVILLE RD / GLADHILL BROTHERS RD RADIO: 9C UNITS: E153</description>
@@ -294,18 +306,6 @@
       <description>RT77 / CATOCTIN HOLLOW RD, RT77 / CATOCTIN HOLLOW RD RADIO: 9B UNITS: A309, PE102</description>
       <guid isPermaLink="false">2026-12-14 10:09:00</guid>
       <pubDate>Mon, 14 Dec 2026 10:09:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 9:59 am</title>
-      <description>OLD NATIONAL PIKE / EDGEMONT RD RADIO: 9B UNITS: A78, E121</description>
-      <guid isPermaLink="false">2026-12-14 09:59:00</guid>
-      <pubDate>Mon, 14 Dec 2026 09:59:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 9:27 am</title>
-      <description>7100 BLOCK JASPER DR RADIO: 9C UNITS: E121, TW1</description>
-      <guid isPermaLink="false">2026-12-14 09:27:00</guid>
-      <pubDate>Mon, 14 Dec 2026 09:27:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
