@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 20:03:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 20:33:49 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 3:25 pm</title>
+      <description>7900 BLOCK ROCKY RIDGE RD, THURMONT PRIMARY SCHOOL RADIO: 9C UNITS: E102, TW6</description>
+      <guid isPermaLink="false">2026-12-15 15:25:00</guid>
+      <pubDate>Tue, 15 Dec 2026 15:25:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 3:11 pm</title>
+      <description>MOUNTVILLE RD / BALLENGER CREEK PIKE RADIO: 9B UNITS: A149, R14</description>
+      <guid isPermaLink="false">2026-12-15 15:11:00</guid>
+      <pubDate>Tue, 15 Dec 2026 15:11:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - ENTRAPMENT: 2:28 pm</title>
       <description>RT15SB / AUBURN RD (CATOCTIN FURNACE), RT15SB / AUBURN RD RADIO: 9B UNITS: ALS29, BC901, EMS902</description>
@@ -294,18 +306,6 @@
       <description>TAYLORSTOWN RD / LOVETTSVILLE RD RADIO: 6B UNITS: BR285</description>
       <guid isPermaLink="false">2026-12-14 07:48:00</guid>
       <pubDate>Mon, 14 Dec 2026 07:48:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>INJ PERSON FROM VEH ACCIDENT INVOLVING BUS POLICE ON SCENE: 7:43 am</title>
-      <description>I70EB / I270(I270), I70EB / I270 RADIO: 9B UNITS: PE311</description>
-      <guid isPermaLink="false">2026-12-14 07:43:00</guid>
-      <pubDate>Mon, 14 Dec 2026 07:43:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>INJ PERSON FROM VEH ACCIDENT INVOLVING BUS POLICE ON SCENE: 7:28 am</title>
-      <description>I70EB / I270(I270), I70EB / I270 RADIO: 9B UNITS: ALS31</description>
-      <guid isPermaLink="false">2026-12-14 07:28:00</guid>
-      <pubDate>Mon, 14 Dec 2026 07:28:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
