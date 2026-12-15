@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 19:02:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:31:16 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - ENTRAPMENT: 2:28 pm</title>
+      <description>RT15SB / AUBURN RD (CATOCTIN FURNACE), RT15SB / AUBURN RD RADIO: 9B UNITS: ALS29, BC901, EMS902</description>
+      <guid isPermaLink="false">2026-12-15 14:28:00</guid>
+      <pubDate>Tue, 15 Dec 2026 14:28:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 2:26 pm</title>
+      <description>RT15SB / AUBURN RD (CATOCTIN FURNACE), RT15SB / AUBURN RD RADIO: 9B UNITS: E61, E291, R10, A229, A247, E221, A308</description>
+      <guid isPermaLink="false">2026-12-15 14:26:00</guid>
+      <pubDate>Tue, 15 Dec 2026 14:26:00 -0500</pubDate>
+    </item>
     <item>
       <title>UNIT TRANSFER TO OTHER STATION: 1:13 pm</title>
       <description>3400 BLOCK ROHRERSVILLE RD, STATION WC008 - SUBSTATION 8 - BOONSBORO UNITS: A197</description>
@@ -294,18 +306,6 @@
       <description>I70EB / I270(I270), I70EB / I270 RADIO: 9B UNITS: ALS31</description>
       <guid isPermaLink="false">2026-12-14 07:28:00</guid>
       <pubDate>Mon, 14 Dec 2026 07:28:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>INJ PERSON FROM VEH ACCIDENT INVOLVING BUS POLICE ON SCENE: 7:20 am</title>
-      <description>I70EB / I270(I270), I70EB / I270 RADIO: 9B UNITS: A18, E11, BC903</description>
-      <guid isPermaLink="false">2026-12-14 07:20:00</guid>
-      <pubDate>Mon, 14 Dec 2026 07:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>UNKNOWN ODOR INSIDE: 6:31 am</title>
-      <description>8200 BLOCK LOOKOUT LN RADIO: 9C UNITS: E291, E501, R2</description>
-      <guid isPermaLink="false">2026-12-14 06:31:00</guid>
-      <pubDate>Mon, 14 Dec 2026 06:31:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
