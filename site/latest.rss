@@ -6,7 +6,25 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 17:31:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:02:44 +0000</lastBuildDate>
+    <item>
+      <title>HAZMAT - INVESTIGATION OR SMALL SPILL: 12:57 pm</title>
+      <description>RT26 / OLD ANNAPOLIS RD, RT26 / OLD ANNAPOLIS RD RADIO: 9C UNITS: E111, HM33</description>
+      <guid isPermaLink="false">2026-12-16 12:57:00</guid>
+      <pubDate>Wed, 16 Dec 2026 12:57:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>STABBING - ALS: 12:51 pm</title>
+      <description>BAUGHMANS LN / ROCK CREEK DR RADIO: 9B UNITS: A18, ALS4, E501, BC903, EMS901</description>
+      <guid isPermaLink="false">2026-12-16 12:51:00</guid>
+      <pubDate>Wed, 16 Dec 2026 12:51:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 12:38 pm</title>
+      <description>7400 BLOCK MARCIES CHOICE LN, FREDERICK MEMBRANE RADIO: 9C UNITS: PE311, T4</description>
+      <guid isPermaLink="false">2026-12-16 12:38:00</guid>
+      <pubDate>Wed, 16 Dec 2026 12:38:00 -0500</pubDate>
+    </item>
     <item>
       <title>WIRES DOWN OR ARCING: 12:16 pm</title>
       <description>9100 BLOCK HAMBURG RD RADIO: 9C UNITS: E11</description>
@@ -288,24 +306,6 @@
       <description>W PATRICK ST / NORVA AVE RADIO: 9B UNITS: A18, TW4</description>
       <guid isPermaLink="false">2026-12-14 17:28:00</guid>
       <pubDate>Mon, 14 Dec 2026 17:28:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>BUILDING FIRE: 5:20 pm</title>
-      <description>MAIN RD / UNION BRIDGE RD UNITS: E91, E132, EK134</description>
-      <guid isPermaLink="false">2026-12-14 17:20:00</guid>
-      <pubDate>Mon, 14 Dec 2026 17:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 4:22 pm</title>
-      <description>STADIUM DR / S MARKET ST UNITS: A37, R2</description>
-      <guid isPermaLink="false">2026-12-14 16:22:00</guid>
-      <pubDate>Mon, 14 Dec 2026 16:22:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 3:59 pm</title>
-      <description>300 BLOCK FALLSWORTH CT RADIO: 9C UNITS: E111</description>
-      <guid isPermaLink="false">2026-12-14 15:59:00</guid>
-      <pubDate>Mon, 14 Dec 2026 15:59:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
