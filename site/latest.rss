@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 02:31:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:02:33 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 9:58 pm</title>
+      <description>OLD NATIONAL PIKE / FOX GAP RD UNITS: E73</description>
+      <guid isPermaLink="false">2026-12-16 21:58:00</guid>
+      <pubDate>Wed, 16 Dec 2026 21:58:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 9:52 pm</title>
+      <description>OLD NATIONAL PIKE / FOX GAP RD UNITS: A78</description>
+      <guid isPermaLink="false">2026-12-16 21:52:00</guid>
+      <pubDate>Wed, 16 Dec 2026 21:52:00 -0500</pubDate>
+    </item>
     <item>
       <title>COMMERCIAL FIRE ALARM: 7:37 pm</title>
       <description>500 BLOCK COFFMAN CHAPEL DR, HOOD COLLEGE - MEMORIAL HALL UNITS: E31, T4</description>
@@ -294,18 +306,6 @@
       <description>8500 BLOCK PROGRESS DR, CARMAX AUCTION FACILITY RADIO: 9C UNITS: E111, Q11</description>
       <guid isPermaLink="false">2026-12-15 09:13:00</guid>
       <pubDate>Tue, 15 Dec 2026 09:13:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 6:25 am</title>
-      <description>W ADAMS CIR / WEINBERG CT UNITS: E162, Q11</description>
-      <guid isPermaLink="false">2026-12-15 06:25:00</guid>
-      <pubDate>Tue, 15 Dec 2026 06:25:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 11:14 pm</title>
-      <description>RAMP FROM RT15-340WB TO RT180 RADIO: 9B UNITS: A18, E11</description>
-      <guid isPermaLink="false">2026-12-14 23:14:00</guid>
-      <pubDate>Mon, 14 Dec 2026 23:14:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
