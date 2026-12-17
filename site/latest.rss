@@ -6,7 +6,25 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 22:02:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:31:22 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - ENTRAPMENT: 5:20 pm</title>
+      <description>RT15NB / ANGLEBERGER RD, RT15NB / ANGLEBERGER RD RADIO: 9D UNITS: W22</description>
+      <guid isPermaLink="false">2026-12-17 17:20:00</guid>
+      <pubDate>Thu, 17 Dec 2026 17:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - ENTRAPMENT: 5:09 pm</title>
+      <description>RT15NB / ANGLEBERGER RD, RT15NB / ANGLEBERGER RD RADIO: 9D UNITS: E291, PE102, R10, A299, A247, A309, ALS30, E221, BC902, EMS902, EMS901</description>
+      <guid isPermaLink="false">2026-12-17 17:09:00</guid>
+      <pubDate>Thu, 17 Dec 2026 17:09:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>TRANSFORMER FIRE: 5:01 pm</title>
+      <description>ROSEMONT AVE / MONTEVUE LN RADIO: 9C UNITS: T4</description>
+      <guid isPermaLink="false">2026-12-17 17:01:00</guid>
+      <pubDate>Thu, 17 Dec 2026 17:01:00 -0500</pubDate>
+    </item>
     <item>
       <title>COMMERCIAL FIRE ALARM: 4:54 pm</title>
       <description>1200 BLOCK W PATRICK ST, GIANT EAGLE - FREDERICK SHOPPERS WORLD RADIO: 9C UNITS: E11, T4</description>
@@ -288,24 +306,6 @@
       <description>BROWNINGSVILLE RD / GLADHILL BROTHERS RD RADIO: 9C UNITS: E153</description>
       <guid isPermaLink="false">2026-12-15 16:48:00</guid>
       <pubDate>Tue, 15 Dec 2026 16:48:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 3:25 pm</title>
-      <description>7900 BLOCK ROCKY RIDGE RD, THURMONT PRIMARY SCHOOL RADIO: 9C UNITS: E102, TW6</description>
-      <guid isPermaLink="false">2026-12-15 15:25:00</guid>
-      <pubDate>Tue, 15 Dec 2026 15:25:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 3:11 pm</title>
-      <description>MOUNTVILLE RD / BALLENGER CREEK PIKE RADIO: 9B UNITS: A149, R14</description>
-      <guid isPermaLink="false">2026-12-15 15:11:00</guid>
-      <pubDate>Tue, 15 Dec 2026 15:11:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - ENTRAPMENT: 2:28 pm</title>
-      <description>RT15SB / AUBURN RD (CATOCTIN FURNACE), RT15SB / AUBURN RD RADIO: 9B UNITS: ALS29, BC901, EMS902</description>
-      <guid isPermaLink="false">2026-12-15 14:28:00</guid>
-      <pubDate>Tue, 15 Dec 2026 14:28:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
