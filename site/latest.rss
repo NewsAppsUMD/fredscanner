@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 05:31:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:03:52 +0000</lastBuildDate>
+    <item>
+      <title>ODOR OF SMOKE INSIDE: 12:50 am</title>
+      <description>10200 BLOCK SCULPIN ST RADIO: 9C UNITS: E153, E331, T4</description>
+      <guid isPermaLink="false">2026-12-17 00:50:00</guid>
+      <pubDate>Thu, 17 Dec 2026 00:50:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - BLS: 9:58 pm</title>
       <description>OLD NATIONAL PIKE / FOX GAP RD UNITS: E73</description>
@@ -300,12 +306,6 @@
       <description>8500 BLOCK PROGRESS DR, CARMAX AUCTION FACILITY RADIO: 9C UNITS: TW4</description>
       <guid isPermaLink="false">2026-12-15 09:19:00</guid>
       <pubDate>Tue, 15 Dec 2026 09:19:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 9:13 am</title>
-      <description>8500 BLOCK PROGRESS DR, CARMAX AUCTION FACILITY RADIO: 9C UNITS: E111, Q11</description>
-      <guid isPermaLink="false">2026-12-15 09:13:00</guid>
-      <pubDate>Tue, 15 Dec 2026 09:13:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
