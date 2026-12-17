@@ -6,7 +6,31 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 10:31:40 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:02:14 +0000</lastBuildDate>
+    <item>
+      <title>UNIT TRANSFER TO OTHER STATION: 6:01 am</title>
+      <description>FIRST BLOCK OF S MARKET ST, STATION 3 UNITS: RE74</description>
+      <guid isPermaLink="false">2026-12-17 06:01:00</guid>
+      <pubDate>Thu, 17 Dec 2026 06:01:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>UNIT TRANSFER TO OTHER STATION: 5:58 am</title>
+      <description>FIRST BLOCK OF S COURT ST, STATION 4 UNITS: T5</description>
+      <guid isPermaLink="false">2026-12-17 05:58:00</guid>
+      <pubDate>Thu, 17 Dec 2026 05:58:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>HOUSE 6128 FIELDCREST DR: 5:54 am</title>
+      <description>RADIO: 9D UNITS: RID, PE251, A38, EMS901, TT23</description>
+      <guid isPermaLink="false">2026-12-17 05:54:00</guid>
+      <pubDate>Thu, 17 Dec 2026 05:54:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>HOUSE FIRE: 5:49 am</title>
+      <description>6100 BLOCK FIELDCREST CT RADIO: 9D UNITS: E331, E31, E153, PE23, PE311, R2, T4, TW1, A339, ALS4, BC901, BC902, SAF901</description>
+      <guid isPermaLink="false">2026-12-17 05:49:00</guid>
+      <pubDate>Thu, 17 Dec 2026 05:49:00 -0500</pubDate>
+    </item>
     <item>
       <title>UNKNOWN ODOR INSIDE: 5:30 am</title>
       <description>200 BLOCK W MAIN ST, EMMITSBURG LAUNDRY RADIO: 9C UNITS: E61, PE102, TW6</description>
@@ -282,30 +306,6 @@
       <description>2400 BLOCK PRENTICE CT RADIO: 9C UNITS: E291, E501, TW1</description>
       <guid isPermaLink="false">2026-12-15 12:08:00</guid>
       <pubDate>Tue, 15 Dec 2026 12:08:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>INVESTIGATION: 11:09 am</title>
-      <description>FIRST BLOCK OF TOCATI ST RADIO: 9C UNITS: PE102</description>
-      <guid isPermaLink="false">2026-12-15 11:09:00</guid>
-      <pubDate>Tue, 15 Dec 2026 11:09:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>UNIT TRANSFER TO OTHER STATION: 10:59 am</title>
-      <description>5500 BLOCK NEW DESIGN RD, STATION 31 UNITS: ALS23</description>
-      <guid isPermaLink="false">2026-12-15 10:59:00</guid>
-      <pubDate>Tue, 15 Dec 2026 10:59:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 10:29 am</title>
-      <description>400 BLOCK MAIN ST, MYERSVILLE ELEMENTARY SCHOOL UNITS: E311</description>
-      <guid isPermaLink="false">2026-12-15 10:29:00</guid>
-      <pubDate>Tue, 15 Dec 2026 10:29:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 9:19 am</title>
-      <description>8500 BLOCK PROGRESS DR, CARMAX AUCTION FACILITY RADIO: 9C UNITS: Q11</description>
-      <guid isPermaLink="false">2026-12-15 09:19:00</guid>
-      <pubDate>Tue, 15 Dec 2026 09:19:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
