@@ -6,7 +6,25 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 21:02:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:31:26 +0000</lastBuildDate>
+    <item>
+      <title>GAS ODOR INSIDE: 4:26 pm</title>
+      <description>5300 BLOCK CRAPE MYRTLE DR RADIO: 9C UNITS: PE311, E31, TW1</description>
+      <guid isPermaLink="false">2026-12-18 16:26:00</guid>
+      <pubDate>Fri, 18 Dec 2026 16:26:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 4:03 pm</title>
+      <description>8700 BLOCK TREASURE AVE RADIO: 9C UNITS: Q11</description>
+      <guid isPermaLink="false">2026-12-18 16:03:00</guid>
+      <pubDate>Fri, 18 Dec 2026 16:03:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 4:02 pm</title>
+      <description>8700 BLOCK TREASURE AVE RADIO: 9C UNITS: E111</description>
+      <guid isPermaLink="false">2026-12-18 16:02:00</guid>
+      <pubDate>Fri, 18 Dec 2026 16:02:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - HAZMAT: 3:41 pm</title>
       <description>11700 BLOCK OLD NATIONAL PIKE, NEW MARKET SHELL RADIO: 9D UNITS: E152, E153, RE171, HM33, HM50, E121, HCM45, A259, ALS17, CCM149, BC901, SAF900, EMS902</description>
@@ -288,24 +306,6 @@
       <description>500 BLOCK COFFMAN CHAPEL DR, HOOD COLLEGE - MEMORIAL HALL UNITS: E31, T4</description>
       <guid isPermaLink="false">2026-12-16 19:37:00</guid>
       <pubDate>Wed, 16 Dec 2026 19:37:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 6:11 pm</title>
-      <description>12500 BLOCK LEE HILL DR RADIO: 9C UNITS: E153</description>
-      <guid isPermaLink="false">2026-12-16 18:11:00</guid>
-      <pubDate>Wed, 16 Dec 2026 18:11:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - ALS: 1:23 pm</title>
-      <description>MOUNT PHILLIP RD / OLD NATIONAL PIKE RADIO: 9B UNITS: E121, R2, A38, PE23, EMS902</description>
-      <guid isPermaLink="false">2026-12-16 13:23:00</guid>
-      <pubDate>Wed, 16 Dec 2026 13:23:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 1:10 pm</title>
-      <description>FIRST BLOCK OF N WISNER ST RADIO: 9C UNITS: PE23</description>
-      <guid isPermaLink="false">2026-12-16 13:10:00</guid>
-      <pubDate>Wed, 16 Dec 2026 13:10:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
