@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 18 Dec 2026 19:31:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 20:02:43 +0000</lastBuildDate>
+    <item>
+      <title>UNIT TRANSFER TO OTHER STATION: 2:38 pm</title>
+      <description>500 BLOCK N MARKET ST, STATION 2 UNITS: A196</description>
+      <guid isPermaLink="false">2026-12-18 14:38:00</guid>
+      <pubDate>Fri, 18 Dec 2026 14:38:00 -0500</pubDate>
+    </item>
     <item>
       <title>SERVICE CALL: 2:22 pm</title>
       <description>5800 BLOCK GOLDENWOOD PL RADIO: 9C UNITS: R14</description>
@@ -300,12 +306,6 @@
       <description>RT26 / OLD ANNAPOLIS RD, RT26 / OLD ANNAPOLIS RD RADIO: 9C UNITS: E111, HM33</description>
       <guid isPermaLink="false">2026-12-16 12:57:00</guid>
       <pubDate>Wed, 16 Dec 2026 12:57:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>STABBING - ALS: 12:51 pm</title>
-      <description>BAUGHMANS LN / ROCK CREEK DR RADIO: 9B UNITS: A18, ALS4, E501, BC903, EMS901</description>
-      <guid isPermaLink="false">2026-12-16 12:51:00</guid>
-      <pubDate>Wed, 16 Dec 2026 12:51:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
