@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 12:31:14 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 13:02:22 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 7:46 am</title>
+      <description>5600 BLOCK BUCKEYSTOWN PIKE, SAMS CLUB RADIO: 9C UNITS: PE311, T4</description>
+      <guid isPermaLink="false">2026-12-19 07:46:00</guid>
+      <pubDate>Sat, 19 Dec 2026 07:46:00 -0500</pubDate>
+    </item>
     <item>
       <title>INVESTIGATION: 4:52 am</title>
       <description>400 BLOCK HARLAN WAY, THE FRED APARTMENTS - 400 BLOCK HARLAN WAY RADIO: 9B UNITS: E11</description>
@@ -300,12 +306,6 @@
       <description>FIRST BLOCK OF S MARKET ST, STATION 3 UNITS: RE74</description>
       <guid isPermaLink="false">2026-12-17 06:01:00</guid>
       <pubDate>Thu, 17 Dec 2026 06:01:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>UNIT TRANSFER TO OTHER STATION: 5:58 am</title>
-      <description>FIRST BLOCK OF S COURT ST, STATION 4 UNITS: T5</description>
-      <guid isPermaLink="false">2026-12-17 05:58:00</guid>
-      <pubDate>Thu, 17 Dec 2026 05:58:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
