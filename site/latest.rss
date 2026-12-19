@@ -6,7 +6,37 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 19 Dec 2026 22:31:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 23:01:59 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE FIRE - STRUCTURE THREATENED: 5:46 pm</title>
+      <description>10900 BLOCK WOLFSVILLE RD RADIO: 9D UNITS: TW1</description>
+      <guid isPermaLink="false">2026-12-19 17:46:00</guid>
+      <pubDate>Sat, 19 Dec 2026 17:46:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE FIRE - STRUCTURE THREATENED: 5:46 pm</title>
+      <description>10900 BLOCK WOLFSVILLE RD RADIO: 9D UNITS: E212, K21</description>
+      <guid isPermaLink="false">2026-12-19 17:46:00</guid>
+      <pubDate>Sat, 19 Dec 2026 17:46:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 5:42 pm</title>
+      <description>W SEVENTH ST / MILITARY RD RADIO: 9B UNITS: A19, E501</description>
+      <guid isPermaLink="false">2026-12-19 17:42:00</guid>
+      <pubDate>Sat, 19 Dec 2026 17:42:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE FIRE - STRUCTURE THREATENED: 5:41 pm</title>
+      <description>10900 BLOCK WOLFSVILLE RD RADIO: 9D UNITS: E82, E73, E121, K21, A89, E212, BC903, SAF901</description>
+      <guid isPermaLink="false">2026-12-19 17:41:00</guid>
+      <pubDate>Sat, 19 Dec 2026 17:41:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>MUTUAL AID: 5:33 pm</title>
+      <description>20000 BLOCK N270 X18 TO X22 HWY N270U RT121 - RT109 RADIO: 7A1 UNITS: E231</description>
+      <guid isPermaLink="false">2026-12-19 17:33:00</guid>
+      <pubDate>Sat, 19 Dec 2026 17:33:00 -0500</pubDate>
+    </item>
     <item>
       <title>TRANSFORMER FIRE: 5:09 pm</title>
       <description>6700 BLOCK MALLARD CT RADIO: 9C UNITS: PE311</description>
@@ -276,36 +306,6 @@
       <description>RT85 / I70, RT85 / I70 RADIO: 9B UNITS: A158</description>
       <guid isPermaLink="false">2026-12-17 19:16:00</guid>
       <pubDate>Thu, 17 Dec 2026 19:16:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 7:15 pm</title>
-      <description>RT85 / I70, RT85 / I70 RADIO: 9B UNITS: A339, T4</description>
-      <guid isPermaLink="false">2026-12-17 19:15:00</guid>
-      <pubDate>Thu, 17 Dec 2026 19:15:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - ENTRAPMENT: 5:20 pm</title>
-      <description>RT15NB / ANGLEBERGER RD, RT15NB / ANGLEBERGER RD RADIO: 9D UNITS: W22</description>
-      <guid isPermaLink="false">2026-12-17 17:20:00</guid>
-      <pubDate>Thu, 17 Dec 2026 17:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - ENTRAPMENT: 5:09 pm</title>
-      <description>RT15NB / ANGLEBERGER RD, RT15NB / ANGLEBERGER RD RADIO: 9D UNITS: E291, PE102, R10, A299, A247, A309, ALS30, E221, BC902, EMS902, EMS901</description>
-      <guid isPermaLink="false">2026-12-17 17:09:00</guid>
-      <pubDate>Thu, 17 Dec 2026 17:09:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>TRANSFORMER FIRE: 5:01 pm</title>
-      <description>ROSEMONT AVE / MONTEVUE LN RADIO: 9C UNITS: T4</description>
-      <guid isPermaLink="false">2026-12-17 17:01:00</guid>
-      <pubDate>Thu, 17 Dec 2026 17:01:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 4:54 pm</title>
-      <description>1200 BLOCK W PATRICK ST, GIANT EAGLE - FREDERICK SHOPPERS WORLD RADIO: 9C UNITS: E11, T4</description>
-      <guid isPermaLink="false">2026-12-17 16:54:00</guid>
-      <pubDate>Thu, 17 Dec 2026 16:54:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
