@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 16:34:41 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 17:02:01 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 11:48 am</title>
+      <description>700 BLOCK E PATRICK ST RADIO: 9C UNITS: E31, T4</description>
+      <guid isPermaLink="false">2026-12-20 11:48:00</guid>
+      <pubDate>Sun, 20 Dec 2026 11:48:00 -0500</pubDate>
+    </item>
     <item>
       <title>BRUSH FIRE: 11:17 am</title>
       <description>RT15SB / W SEVENTH ST, RT15SB / W SEVENTH ST RADIO: 9C UNITS: PE23, BR16</description>
@@ -300,12 +306,6 @@
       <description>THOMAS JOHNSON DR / OPOSSUMTOWN PIKE RADIO: 9B UNITS: A18, E291</description>
       <guid isPermaLink="false">2026-12-18 13:32:00</guid>
       <pubDate>Fri, 18 Dec 2026 13:32:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>WOODS FIRE: 12:00 pm</title>
-      <description>LIBERTY RD / DANCE HALL RD RADIO: 9C UNITS: E111, EK114, BR176</description>
-      <guid isPermaLink="false">2026-12-18 12:00:00</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
