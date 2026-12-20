@@ -6,7 +6,31 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 20 Dec 2026 16:02:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 16:34:41 +0000</lastBuildDate>
+    <item>
+      <title>BRUSH FIRE: 11:17 am</title>
+      <description>RT15SB / W SEVENTH ST, RT15SB / W SEVENTH ST RADIO: 9C UNITS: PE23, BR16</description>
+      <guid isPermaLink="false">2026-12-20 11:17:00</guid>
+      <pubDate>Sun, 20 Dec 2026 11:17:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>SERVICE CALL: 11:16 am</title>
+      <description>5800 BLOCK WINTER OAKS PL RADIO: 9C UNITS: HMSU33</description>
+      <guid isPermaLink="false">2026-12-20 11:16:00</guid>
+      <pubDate>Sun, 20 Dec 2026 11:16:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>SERVICE CALL: 11:12 am</title>
+      <description>5800 BLOCK WINTER OAKS PL RADIO: 9C UNITS: E331</description>
+      <guid isPermaLink="false">2026-12-20 11:12:00</guid>
+      <pubDate>Sun, 20 Dec 2026 11:12:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 11:06 am</title>
+      <description>GREEN VALLEY RD / LAWSON RD, IAO RADIO: 9B UNITS: A259, E251</description>
+      <guid isPermaLink="false">2026-12-20 11:06:00</guid>
+      <pubDate>Sun, 20 Dec 2026 11:06:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - BLS: 5:12 am</title>
       <description>1200 BLOCK WILSON PL RADIO: 9B UNITS: A18, E501</description>
@@ -282,30 +306,6 @@
       <description>LIBERTY RD / DANCE HALL RD RADIO: 9C UNITS: E111, EK114, BR176</description>
       <guid isPermaLink="false">2026-12-18 12:00:00</guid>
       <pubDate>Fri, 18 Dec 2026 12:00:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 11:47 am</title>
-      <description>8500 BLOCK PROGRESS DR, CARMAX AUCTION FACILITY RADIO: 9C UNITS: T4</description>
-      <guid isPermaLink="false">2026-12-18 11:47:00</guid>
-      <pubDate>Fri, 18 Dec 2026 11:47:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 11:42 am</title>
-      <description>8500 BLOCK PROGRESS DR, CARMAX AUCTION FACILITY RADIO: 9C UNITS: E111, Q11</description>
-      <guid isPermaLink="false">2026-12-18 11:42:00</guid>
-      <pubDate>Fri, 18 Dec 2026 11:42:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>HOUSE FIRE: 8:10 am</title>
-      <description>1800 BLOCK MEADOWGROVE LN RADIO: 9D UNITS: E291, E501, PE23, E11, E31, R2, T4, A299, ALS29, BC902, BC901, SAF901</description>
-      <guid isPermaLink="false">2026-12-18 08:10:00</guid>
-      <pubDate>Fri, 18 Dec 2026 08:10:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>WOODS FIRE: 7:30 am</title>
-      <description>13500 BLOCK CATOCTIN HOLLOW RD RADIO: 9C UNITS: PE102, K21, BR106</description>
-      <guid isPermaLink="false">2026-12-18 07:30:00</guid>
-      <pubDate>Fri, 18 Dec 2026 07:30:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
