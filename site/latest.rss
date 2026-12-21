@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 00:06:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:49:46 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 7:12 pm</title>
+      <description>100 BLOCK OVERCREEK CT, OVERLOOK EAST APTS - 100 BLOCK OVERCREEK CT RADIO: 9C UNITS: E31, T4</description>
+      <guid isPermaLink="false">2026-12-20 19:12:00</guid>
+      <pubDate>Sun, 20 Dec 2026 19:12:00 -0500</pubDate>
+    </item>
     <item>
       <title>COMMERCIAL FIRE ALARM: 1:15 pm</title>
       <description>5900 BLOCK OLD NATIONAL PIKE RADIO: 9C UNITS: E11, T4</description>
@@ -300,12 +306,6 @@
       <description>8700 BLOCK TREASURE AVE RADIO: 9C UNITS: Q11</description>
       <guid isPermaLink="false">2026-12-18 16:03:00</guid>
       <pubDate>Fri, 18 Dec 2026 16:03:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 4:02 pm</title>
-      <description>8700 BLOCK TREASURE AVE RADIO: 9C UNITS: E111</description>
-      <guid isPermaLink="false">2026-12-18 16:02:00</guid>
-      <pubDate>Fri, 18 Dec 2026 16:02:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
