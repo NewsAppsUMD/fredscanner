@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 21:02:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:31:30 +0000</lastBuildDate>
+    <item>
+      <title>MOTORCYCLE ACCIDENT: 4:23 pm</title>
+      <description>BUCKEYSTOWN PIKE / SPECTRUM DR RADIO: 9D UNITS: PE311, R2, A318, ALS31, EMS901</description>
+      <guid isPermaLink="false">2026-12-21 16:23:00</guid>
+      <pubDate>Mon, 21 Dec 2026 16:23:00 -0500</pubDate>
+    </item>
     <item>
       <title>COMMERCIAL FIRE ALARM: 2:39 pm</title>
       <description>100 BLOCK RECORD ST, RECORD STREET HOME RADIO: 9C UNITS: E31, TW1</description>
@@ -300,12 +306,6 @@
       <description>RT340EB / MOUNT ZION RD, RT340EB / MOUNT ZION RD RADIO: 9I UNITS: E201, E11, R20, A209, A18, ALS20, BC903, EMS901</description>
       <guid isPermaLink="false">2026-12-19 14:58:00</guid>
       <pubDate>Sat, 19 Dec 2026 14:58:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - EJECTION: 2:56 pm</title>
-      <description>RT15NB / OLD FREDERICK RD (EMMITSBURG), RT15NB / OLD FREDERICK RD RADIO: 9D UNITS: A309</description>
-      <guid isPermaLink="false">2026-12-19 14:56:00</guid>
-      <pubDate>Sat, 19 Dec 2026 14:56:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
