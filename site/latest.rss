@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 19:31:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:02:12 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 2:39 pm</title>
+      <description>100 BLOCK RECORD ST, RECORD STREET HOME RADIO: 9C UNITS: E31, TW1</description>
+      <guid isPermaLink="false">2026-12-21 14:39:00</guid>
+      <pubDate>Mon, 21 Dec 2026 14:39:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>ELEVATOR MALFUNCTION: 2:38 pm</title>
+      <description>FIRST BLOCK OF E MAIN ST RADIO: 9C UNITS: RE74</description>
+      <guid isPermaLink="false">2026-12-21 14:38:00</guid>
+      <pubDate>Mon, 21 Dec 2026 14:38:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - BLS: 1:52 pm</title>
       <description>9800 BLOCK BARTGIS RD RADIO: 9B UNITS: A299, E111, E221</description>
@@ -294,18 +306,6 @@
       <description>RT15NB / OLD FREDERICK RD (EMMITSBURG), RT15NB / OLD FREDERICK RD RADIO: 9D UNITS: A309</description>
       <guid isPermaLink="false">2026-12-19 14:56:00</guid>
       <pubDate>Sat, 19 Dec 2026 14:56:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>HELICOPTER LANDING ZONE: 2:54 pm</title>
-      <description>16800 BLOCK S SETON AVE, NATIONAL EMERGENCY TRAINING CENTER RADIO: 9D UNITS: PE102</description>
-      <guid isPermaLink="false">2026-12-19 14:54:00</guid>
-      <pubDate>Sat, 19 Dec 2026 14:54:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>HELICOPTER LANDING ZONE: 2:49 pm</title>
-      <description>16800 BLOCK S SETON AVE, NATIONAL EMERGENCY TRAINING CENTER RADIO: 9D UNITS: EK64</description>
-      <guid isPermaLink="false">2026-12-19 14:49:00</guid>
-      <pubDate>Sat, 19 Dec 2026 14:49:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
