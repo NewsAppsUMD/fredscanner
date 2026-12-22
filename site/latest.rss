@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 00:06:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:41:48 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 7:19 pm</title>
+      <description>RT26 / BUFFALO RD, RT26 / BUFFALO RD RADIO: 9B UNITS: RE171</description>
+      <guid isPermaLink="false">2026-12-21 19:19:00</guid>
+      <pubDate>Mon, 21 Dec 2026 19:19:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>BUILDING FIRE: 7:07 pm</title>
+      <description>600 BLOCK N MARKET ST RADIO: 9C UNITS: E11, E501, PE311, E291, R2, A28, ALS2, BC901, BC903, SAF900</description>
+      <guid isPermaLink="false">2026-12-21 19:07:00</guid>
+      <pubDate>Mon, 21 Dec 2026 19:07:00 -0500</pubDate>
+    </item>
     <item>
       <title>LIGHT SMOKE CONDITIONS: 7:02 pm</title>
       <description>600 BLOCK N MARKET ST RADIO: 9C UNITS: E31, T4</description>
@@ -294,18 +306,6 @@
       <description>10900 BLOCK WOLFSVILLE RD RADIO: 9D UNITS: E82, E73, E121, K21, A89, E212, BC903, SAF901</description>
       <guid isPermaLink="false">2026-12-19 17:41:00</guid>
       <pubDate>Sat, 19 Dec 2026 17:41:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>MUTUAL AID: 5:33 pm</title>
-      <description>20000 BLOCK N270 X18 TO X22 HWY N270U RT121 - RT109 RADIO: 7A1 UNITS: E231</description>
-      <guid isPermaLink="false">2026-12-19 17:33:00</guid>
-      <pubDate>Sat, 19 Dec 2026 17:33:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>TRANSFORMER FIRE: 5:09 pm</title>
-      <description>6700 BLOCK MALLARD CT RADIO: 9C UNITS: PE311</description>
-      <guid isPermaLink="false">2026-12-19 17:09:00</guid>
-      <pubDate>Sat, 19 Dec 2026 17:09:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
