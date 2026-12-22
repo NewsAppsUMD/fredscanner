@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 22:31:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 23:31:33 +0000</lastBuildDate>
+    <item>
+      <title>PEDESTRIAN STRUCK - ALS: 6:14 pm</title>
+      <description>2400 BLOCK MONOCACY BLVD, WALMART - MONOCACY BLVD RADIO: 9D UNITS: ALS2</description>
+      <guid isPermaLink="false">2026-12-22 18:14:00</guid>
+      <pubDate>Tue, 22 Dec 2026 18:14:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>PEDESTRIAN STRUCK - ALS: 6:13 pm</title>
+      <description>2400 BLOCK MONOCACY BLVD, WALMART - MONOCACY BLVD RADIO: 9D UNITS: A28, ALS29, E111, EMS902, A249</description>
+      <guid isPermaLink="false">2026-12-22 18:13:00</guid>
+      <pubDate>Tue, 22 Dec 2026 18:13:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - ALS: 4:09 pm</title>
       <description>I70WB / 40MM, I70WB / 40MM RADIO: 9B UNITS: E82, RE74, A89, ALS8, EMS902</description>
@@ -294,18 +306,6 @@
       <description>5800 BLOCK WINTER OAKS PL RADIO: 9C UNITS: E331</description>
       <guid isPermaLink="false">2026-12-20 11:12:00</guid>
       <pubDate>Sun, 20 Dec 2026 11:12:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 11:06 am</title>
-      <description>GREEN VALLEY RD / LAWSON RD, IAO RADIO: 9B UNITS: A259, E251</description>
-      <guid isPermaLink="false">2026-12-20 11:06:00</guid>
-      <pubDate>Sun, 20 Dec 2026 11:06:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 5:12 am</title>
-      <description>1200 BLOCK WILSON PL RADIO: 9B UNITS: A18, E501</description>
-      <guid isPermaLink="false">2026-12-20 05:12:00</guid>
-      <pubDate>Sun, 20 Dec 2026 05:12:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
