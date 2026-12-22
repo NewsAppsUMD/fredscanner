@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 19:31:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:02:30 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 2:42 pm</title>
+      <description>5300 BLOCK SPECTRUM DR, GARNER HOTEL FREDERICK SOUTHEAST BY IHG RADIO: 9B UNITS: PE311, T4</description>
+      <guid isPermaLink="false">2026-12-22 14:42:00</guid>
+      <pubDate>Tue, 22 Dec 2026 14:42:00 -0500</pubDate>
+    </item>
     <item>
       <title>CHECK UP AFTER ACCIDENT - POLICE ON SCENE: 1:45 pm</title>
       <description>RT15SB / 14MM, RT15SB / 14MM RADIO: 9B UNITS: A28, PE23</description>
@@ -300,12 +306,6 @@
       <description>I70EB / RT144 (FRED), I70EB / RT144 RADIO: 9B UNITS: A38, E31</description>
       <guid isPermaLink="false">2026-12-20 05:03:00</guid>
       <pubDate>Sun, 20 Dec 2026 05:03:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - HAZMAT: 3:48 am</title>
-      <description>I270SB / DOCTOR PERRY RD, I270SB / DOCTOR PERRY RD RADIO: 9D UNITS: K23</description>
-      <guid isPermaLink="false">2026-12-20 03:48:00</guid>
-      <pubDate>Sun, 20 Dec 2026 03:48:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
