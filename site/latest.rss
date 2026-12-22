@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 18:32:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:02:07 +0000</lastBuildDate>
+    <item>
+      <title>CHECK UP AFTER ACCIDENT - POLICE ON SCENE: 1:45 pm</title>
+      <description>RT15SB / 14MM, RT15SB / 14MM RADIO: 9B UNITS: A28, PE23</description>
+      <guid isPermaLink="false">2026-12-22 13:45:00</guid>
+      <pubDate>Tue, 22 Dec 2026 13:45:00 -0500</pubDate>
+    </item>
     <item>
       <title>CHECK UP AFTER ACCIDENT - POLICE ON SCENE: 1:27 pm</title>
       <description>5400 BLOCK URBANA PIKE, WAWA - URBANA PIKE RADIO: 9B UNITS: A239, R2</description>
@@ -300,12 +306,6 @@
       <description>I270SB / DOCTOR PERRY RD, I270SB / DOCTOR PERRY RD RADIO: 9D UNITS: K23</description>
       <guid isPermaLink="false">2026-12-20 03:48:00</guid>
       <pubDate>Sun, 20 Dec 2026 03:48:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE FIRE: 3:47 am</title>
-      <description>9400 BLOCK DOCTOR PERRY RD RADIO: 9D UNITS: PE251</description>
-      <guid isPermaLink="false">2026-12-20 03:47:00</guid>
-      <pubDate>Sun, 20 Dec 2026 03:47:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
