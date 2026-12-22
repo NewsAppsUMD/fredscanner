@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 23:31:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:06:24 +0000</lastBuildDate>
+    <item>
+      <title>LIGHT SMOKE CONDITIONS: 7:02 pm</title>
+      <description>600 BLOCK N MARKET ST RADIO: 9C UNITS: E31, T4</description>
+      <guid isPermaLink="false">2026-12-21 19:02:00</guid>
+      <pubDate>Mon, 21 Dec 2026 19:02:00 -0500</pubDate>
+    </item>
     <item>
       <title>INVESTIGATION: 5:52 pm</title>
       <description>3100 BLOCK DAYS CT RADIO: 9C UNITS: PE251</description>
@@ -300,12 +306,6 @@
       <description>6700 BLOCK MALLARD CT RADIO: 9C UNITS: PE311</description>
       <guid isPermaLink="false">2026-12-19 17:09:00</guid>
       <pubDate>Sat, 19 Dec 2026 17:09:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - FIRE: 4:52 pm</title>
-      <description>RT340WB / S MOUNTAIN RD, RT340WB / S MOUNTAIN RD RADIO: 9B UNITS: PE52, A197</description>
-      <guid isPermaLink="false">2026-12-19 16:52:00</guid>
-      <pubDate>Sat, 19 Dec 2026 16:52:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
