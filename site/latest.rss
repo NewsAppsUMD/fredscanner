@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 19:02:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:31:15 +0000</lastBuildDate>
+    <item>
+      <title>UNIT TRANSFER TO OTHER STATION: 2:26 pm</title>
+      <description>FIRST BLOCK OF N CHURCH ST, STATION 30 UNITS: A37</description>
+      <guid isPermaLink="false">2026-12-23 14:26:00</guid>
+      <pubDate>Wed, 23 Dec 2026 14:26:00 -0500</pubDate>
+    </item>
     <item>
       <title>BUILDING FIRE: 1:59 pm</title>
       <description>100 BLOCK W SOUTH ST UNITS: E31, PE23, PE311, E501, E331, R20, T4, TW1, A37, ALS31, BC902, BC901, SAF900</description>
@@ -300,12 +306,6 @@
       <description>600 BLOCK W ADAMS CIR, BELLE COURT APTS - 600 BLOCK W ADAMS CIR RADIO: 9C UNITS: E162, Q11</description>
       <guid isPermaLink="false">2026-12-20 12:19:00</guid>
       <pubDate>Sun, 20 Dec 2026 12:19:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 12:10 pm</title>
-      <description>BUCKEYSTOWN PIKE / URBANA PIKE RADIO: 9B UNITS: A38, E31</description>
-      <guid isPermaLink="false">2026-12-20 12:10:00</guid>
-      <pubDate>Sun, 20 Dec 2026 12:10:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
