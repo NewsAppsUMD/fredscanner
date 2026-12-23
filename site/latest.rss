@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 02:02:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:31:27 +0000</lastBuildDate>
+    <item>
+      <title>SERVICE CALL: 9:05 pm</title>
+      <description>100 BLOCK ORCHARD DR RADIO: 9B UNITS: PE102</description>
+      <guid isPermaLink="false">2026-12-22 21:05:00</guid>
+      <pubDate>Tue, 22 Dec 2026 21:05:00 -0500</pubDate>
+    </item>
     <item>
       <title>PEDESTRIAN STRUCK - ALS: 6:14 pm</title>
       <description>2400 BLOCK MONOCACY BLVD, WALMART - MONOCACY BLVD RADIO: 9D UNITS: ALS2</description>
@@ -300,12 +306,6 @@
       <description>5800 BLOCK WINTER OAKS PL RADIO: 9C UNITS: HMSU33</description>
       <guid isPermaLink="false">2026-12-20 11:16:00</guid>
       <pubDate>Sun, 20 Dec 2026 11:16:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>SERVICE CALL: 11:12 am</title>
-      <description>5800 BLOCK WINTER OAKS PL RADIO: 9C UNITS: E331</description>
-      <guid isPermaLink="false">2026-12-20 11:12:00</guid>
-      <pubDate>Sun, 20 Dec 2026 11:12:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
