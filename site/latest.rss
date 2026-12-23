@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 04:31:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:02:50 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 11:58 pm</title>
+      <description>BALTIMORE NATIONAL PIKE / PLEASANT WALK RD RADIO: 9B UNITS: A89, E82</description>
+      <guid isPermaLink="false">2026-12-22 23:58:00</guid>
+      <pubDate>Tue, 22 Dec 2026 23:58:00 -0500</pubDate>
+    </item>
     <item>
       <title>SERVICE CALL: 9:05 pm</title>
       <description>100 BLOCK ORCHARD DR RADIO: 9B UNITS: PE102</description>
@@ -300,12 +306,6 @@
       <description>RT15SB / W SEVENTH ST, RT15SB / W SEVENTH ST RADIO: 9C UNITS: PE23, BR16</description>
       <guid isPermaLink="false">2026-12-20 11:17:00</guid>
       <pubDate>Sun, 20 Dec 2026 11:17:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>SERVICE CALL: 11:16 am</title>
-      <description>5800 BLOCK WINTER OAKS PL RADIO: 9C UNITS: HMSU33</description>
-      <guid isPermaLink="false">2026-12-20 11:16:00</guid>
-      <pubDate>Sun, 20 Dec 2026 11:16:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
