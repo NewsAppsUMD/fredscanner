@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 23:02:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 23:31:19 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 6:28 pm</title>
+      <description>BURKITTSVILLE RD / PICNIC WOODS RD RADIO: 9B UNITS: A78, E73</description>
+      <guid isPermaLink="false">2026-12-23 18:28:00</guid>
+      <pubDate>Wed, 23 Dec 2026 18:28:00 -0500</pubDate>
+    </item>
     <item>
       <title>CHECK UP AFTER ACCIDENT - POLICE ON SCENE: 4:11 pm</title>
       <description>RT77 / STOTTLEMEYER RD, RT77 / STOTTLEMEYER RD RADIO: 9B UNITS: A309</description>
@@ -300,12 +306,6 @@
       <description>5900 BLOCK OLD NATIONAL PIKE RADIO: 9C UNITS: E11, T4</description>
       <guid isPermaLink="false">2026-12-20 13:15:00</guid>
       <pubDate>Sun, 20 Dec 2026 13:15:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 1:14 pm</title>
-      <description>ENGLISH MUFFIN WAY / NEW DESIGN RD RADIO: 9B UNITS: A38, PE311</description>
-      <guid isPermaLink="false">2026-12-20 13:14:00</guid>
-      <pubDate>Sun, 20 Dec 2026 13:14:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
