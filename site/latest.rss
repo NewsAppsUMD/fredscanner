@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 21:02:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:31:23 +0000</lastBuildDate>
+    <item>
+      <title>CHECK UP AFTER ACCIDENT - POLICE ON SCENE: 4:11 pm</title>
+      <description>RT77 / STOTTLEMEYER RD, RT77 / STOTTLEMEYER RD RADIO: 9B UNITS: A309</description>
+      <guid isPermaLink="false">2026-12-23 16:11:00</guid>
+      <pubDate>Wed, 23 Dec 2026 16:11:00 -0500</pubDate>
+    </item>
     <item>
       <title>UNIT TRANSFER TO OTHER STATION: 2:26 pm</title>
       <description>FIRST BLOCK OF N CHURCH ST, STATION 30 UNITS: A37</description>
@@ -300,12 +306,6 @@
       <description>ENGLISH MUFFIN WAY / NEW DESIGN RD RADIO: 9B UNITS: A38, PE311</description>
       <guid isPermaLink="false">2026-12-20 13:14:00</guid>
       <pubDate>Sun, 20 Dec 2026 13:14:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 12:19 pm</title>
-      <description>600 BLOCK W ADAMS CIR, BELLE COURT APTS - 600 BLOCK W ADAMS CIR RADIO: 9C UNITS: E162, Q11</description>
-      <guid isPermaLink="false">2026-12-20 12:19:00</guid>
-      <pubDate>Sun, 20 Dec 2026 12:19:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
