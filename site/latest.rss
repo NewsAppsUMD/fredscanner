@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 00:42:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:02:27 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - ENTRAPMENT: 7:51 pm</title>
+      <description>1600 BLOCK WAYNESBORO PIKE UNITS: TW6</description>
+      <guid isPermaLink="false">2026-12-23 19:51:00</guid>
+      <pubDate>Wed, 23 Dec 2026 19:51:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - ENTRAPMENT: 7:51 pm</title>
+      <description>1600 BLOCK WAYNESBORO PIKE UNITS: ALS30</description>
+      <guid isPermaLink="false">2026-12-23 19:51:00</guid>
+      <pubDate>Wed, 23 Dec 2026 19:51:00 -0500</pubDate>
+    </item>
     <item>
       <title>BUILDING FIRE: 7:19 pm</title>
       <description>600 BLOCK WINDVIEW WAY, RESERVE AT BALLENGER - 600 BLOCK WINDVIEW WAY UNITS: PE311, E31, E23, E501, E291, R3, TW1, T4, A318, ALS31, BC902, BC903, SAF901</description>
@@ -294,18 +306,6 @@
       <description>200 BLOCK MADISON ST, BLDG:1, CARVER APTS BUILDING 1 RADIO: 9D UNITS: E31, PE23, PE311, E501, E331, R2, T4, TW1, A38, ALS4, BC901, BC902, SAF900</description>
       <guid isPermaLink="false">2026-12-21 05:38:00</guid>
       <pubDate>Mon, 21 Dec 2026 05:38:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>SERVICE CALL: 11:59 pm</title>
-      <description>FIRST BLOCK OF STEINER WAY RADIO: 9C UNITS: T4</description>
-      <guid isPermaLink="false">2026-12-20 23:59:00</guid>
-      <pubDate>Sun, 20 Dec 2026 23:59:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 9:53 pm</title>
-      <description>900 BLOCK W PATRICK ST, POTOMIC EDISON SUBSTATION - W PATRICK ST UNITS: A19, T4</description>
-      <guid isPermaLink="false">2026-12-20 21:53:00</guid>
-      <pubDate>Sun, 20 Dec 2026 21:53:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
