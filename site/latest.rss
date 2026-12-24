@@ -6,7 +6,37 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 15:02:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:31:13 +0000</lastBuildDate>
+    <item>
+      <title>STRANDED IN FLOODWATER: 10:29 am</title>
+      <description>MUMMA FORD RD / MONOCACY RIVER RADIO: 9C UNITS: E132</description>
+      <guid isPermaLink="false">2026-12-24 10:29:00</guid>
+      <pubDate>Thu, 24 Dec 2026 10:29:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>GAS ODOR INSIDE: 10:23 am</title>
+      <description>200 BLOCK WINTER BROOK CT RADIO: 9C UNITS: E111</description>
+      <guid isPermaLink="false">2026-12-24 10:23:00</guid>
+      <pubDate>Thu, 24 Dec 2026 10:23:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>STRANDED IN FLOODWATER: 10:22 am</title>
+      <description>MUMMA FORD RD / MONOCACY RIVER RADIO: 9C UNITS: E132, BT29, A68</description>
+      <guid isPermaLink="false">2026-12-24 10:22:00</guid>
+      <pubDate>Thu, 24 Dec 2026 10:22:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>GAS ODOR INSIDE: 10:15 am</title>
+      <description>200 BLOCK WINTER BROOK CT RADIO: 9C UNITS: R24</description>
+      <guid isPermaLink="false">2026-12-24 10:15:00</guid>
+      <pubDate>Thu, 24 Dec 2026 10:15:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>GAS ODOR INSIDE: 10:10 am</title>
+      <description>200 BLOCK WINTER BROOK CT RADIO: 9C UNITS: E162, E91, Q11</description>
+      <guid isPermaLink="false">2026-12-24 10:10:00</guid>
+      <pubDate>Thu, 24 Dec 2026 10:10:00 -0500</pubDate>
+    </item>
     <item>
       <title>FLOODING CONDITION: 9:50 am</title>
       <description>8200 BLOCK ROCKY RIDGE RD, BLDG:A, GRACEHAM MORAVIAN CHURCH RADIO: 9C UNITS: PE102</description>
@@ -276,36 +306,6 @@
       <description>2400 BLOCK MONOCACY BLVD, WALMART - MONOCACY BLVD RADIO: 9D UNITS: A28, ALS29, E111, EMS902, A249</description>
       <guid isPermaLink="false">2026-12-22 18:13:00</guid>
       <pubDate>Tue, 22 Dec 2026 18:13:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - ALS: 4:09 pm</title>
-      <description>I70WB / 40MM, I70WB / 40MM RADIO: 9B UNITS: E82, RE74, A89, ALS8, EMS902</description>
-      <guid isPermaLink="false">2026-12-22 16:09:00</guid>
-      <pubDate>Tue, 22 Dec 2026 16:09:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 2:42 pm</title>
-      <description>5300 BLOCK SPECTRUM DR, GARNER HOTEL FREDERICK SOUTHEAST BY IHG RADIO: 9B UNITS: PE311, T4</description>
-      <guid isPermaLink="false">2026-12-22 14:42:00</guid>
-      <pubDate>Tue, 22 Dec 2026 14:42:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>CHECK UP AFTER ACCIDENT - POLICE ON SCENE: 1:45 pm</title>
-      <description>RT15SB / 14MM, RT15SB / 14MM RADIO: 9B UNITS: A28, PE23</description>
-      <guid isPermaLink="false">2026-12-22 13:45:00</guid>
-      <pubDate>Tue, 22 Dec 2026 13:45:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>CHECK UP AFTER ACCIDENT - POLICE ON SCENE: 1:27 pm</title>
-      <description>5400 BLOCK URBANA PIKE, WAWA - URBANA PIKE RADIO: 9B UNITS: A239, R2</description>
-      <guid isPermaLink="false">2026-12-22 13:27:00</guid>
-      <pubDate>Tue, 22 Dec 2026 13:27:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 1:19 pm</title>
-      <description>20000 BLOCK N270 X18 TO X22 HWY N270U RT121 - RT109 RADIO: 7A1 UNITS: E231</description>
-      <guid isPermaLink="false">2026-12-22 13:19:00</guid>
-      <pubDate>Tue, 22 Dec 2026 13:19:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
