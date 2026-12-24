@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 22:02:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:31:27 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 5:09 pm</title>
+      <description>100 BLOCK E PATRICK ST RADIO: 9C UNITS: E31, T4</description>
+      <guid isPermaLink="false">2026-12-24 17:09:00</guid>
+      <pubDate>Thu, 24 Dec 2026 17:09:00 -0500</pubDate>
+    </item>
     <item>
       <title>CHECK UP AFTER ACCIDENT - POLICE ON SCENE: 4:19 pm</title>
       <description>BUCKEYSTOWN PIKE / SPECTRUM DR RADIO: 9B UNITS: A318, PE311</description>
@@ -300,12 +306,6 @@
       <description>100 BLOCK W MAIN ST RADIO: 9C UNITS: E132, E221</description>
       <guid isPermaLink="false">2026-12-24 00:06:00</guid>
       <pubDate>Thu, 24 Dec 2026 00:06:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>APPLIANCE MALFUNCTION: 12:01 am</title>
-      <description>100 BLOCK W MAIN ST RADIO: 9C UNITS: PE102, E132, R10, E221</description>
-      <guid isPermaLink="false">2026-12-24 00:01:00</guid>
-      <pubDate>Thu, 24 Dec 2026 00:01:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
