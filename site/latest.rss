@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 10:02:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:32:36 +0000</lastBuildDate>
+    <item>
+      <title>ELEVATOR MALFUNCTION: 5:29 am</title>
+      <description>400 BLOCK W SEVENTH ST, FHH RADIO: 9C UNITS: R2</description>
+      <guid isPermaLink="false">2026-12-24 05:29:00</guid>
+      <pubDate>Thu, 24 Dec 2026 05:29:00 -0500</pubDate>
+    </item>
     <item>
       <title>FLOODING CONDITION: 4:37 am</title>
       <description>13700 BLOCK PRYOR RD RADIO: 9C UNITS: PE102</description>
@@ -300,12 +306,6 @@
       <description>700 BLOCK JOUSTING WAY UNITS: E152, PE251, TT23</description>
       <guid isPermaLink="false">2026-12-21 21:14:00</guid>
       <pubDate>Mon, 21 Dec 2026 21:14:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>PEDESTRIAN STRUCK - ALS: 8:17 pm</title>
-      <description>W MAIN ST / WILLOW ST RADIO: 9D UNITS: A78, ALS8, E73, EMS901</description>
-      <guid isPermaLink="false">2026-12-21 20:17:00</guid>
-      <pubDate>Mon, 21 Dec 2026 20:17:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
