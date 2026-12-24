@@ -6,7 +6,25 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 20:31:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:02:05 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - HIGH MECHANISM - ALS: 3:42 pm</title>
+      <description>6200 BLOCK GREEN VALLEY RD RADIO: 9D UNITS: PE251, A179</description>
+      <guid isPermaLink="false">2026-12-24 15:42:00</guid>
+      <pubDate>Thu, 24 Dec 2026 15:42:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - ALS: 3:41 pm</title>
+      <description>LOWES LN / URBANA PIKE RADIO: 9B UNITS: ALS31, EMS901</description>
+      <guid isPermaLink="false">2026-12-24 15:41:00</guid>
+      <pubDate>Thu, 24 Dec 2026 15:41:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - HIGH MECHANISM - ALS: 3:35 pm</title>
+      <description>6200 BLOCK GREEN VALLEY RD RADIO: 9D UNITS: E152, E153, RE171, A158, ALS17, BC902, EMS901</description>
+      <guid isPermaLink="false">2026-12-24 15:35:00</guid>
+      <pubDate>Thu, 24 Dec 2026 15:35:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - ALS: 3:28 pm</title>
       <description>I270SB / RT80, I270SB / RT80 RADIO: 9D UNITS: E231, PE251, R2, A239, A318, ALS23, EMS901, TT23</description>
@@ -288,24 +306,6 @@
       <description>MYERSVILLE RD / HARMONY RD, I70WB / HARMONY RD RADIO: 9B UNITS: A89</description>
       <guid isPermaLink="false">2026-12-23 23:27:00</guid>
       <pubDate>Wed, 23 Dec 2026 23:27:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 11:17 pm</title>
-      <description>MYERSVILLE RD / HARMONY RD, I70WB / HARMONY RD RADIO: 9B UNITS: A89, E82</description>
-      <guid isPermaLink="false">2026-12-23 23:17:00</guid>
-      <pubDate>Wed, 23 Dec 2026 23:17:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>TRANSFORMER FIRE: 10:57 pm</title>
-      <description>10900 BLOCK HORSESHOE DR RADIO: 9C UNITS: BR175</description>
-      <guid isPermaLink="false">2026-12-23 22:57:00</guid>
-      <pubDate>Wed, 23 Dec 2026 22:57:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - ROLLOVER: 10:46 pm</title>
-      <description>I70WB / 44MM, I70WB / 44MM RADIO: 9D UNITS: E121, E73, R8, A129, A89, ALS8, BC903, EMS901</description>
-      <guid isPermaLink="false">2026-12-23 22:46:00</guid>
-      <pubDate>Wed, 23 Dec 2026 22:46:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
