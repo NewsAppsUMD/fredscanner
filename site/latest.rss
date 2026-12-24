@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 23 Dec 2026 23:31:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:06:18 +0000</lastBuildDate>
+    <item>
+      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 6:53 pm</title>
+      <description>5600 BLOCK DROUGHT SPRING CT RADIO: 9C UNITS: E11</description>
+      <guid isPermaLink="false">2026-12-23 18:53:00</guid>
+      <pubDate>Wed, 23 Dec 2026 18:53:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 6:31 pm</title>
+      <description>I270SB / MONOCACY RIVER, I270SB / MONOCACY RIVER RADIO: 9B UNITS: PE311, E231, R3, A318, A239</description>
+      <guid isPermaLink="false">2026-12-23 18:31:00</guid>
+      <pubDate>Wed, 23 Dec 2026 18:31:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - BLS: 6:28 pm</title>
       <description>BURKITTSVILLE RD / PICNIC WOODS RD RADIO: 9B UNITS: A78, E73</description>
@@ -294,18 +306,6 @@
       <description>400 BLOCK W SEVENTH ST, FHH RADIO: 9C UNITS: R2, PE23</description>
       <guid isPermaLink="false">2026-12-20 19:51:00</guid>
       <pubDate>Sun, 20 Dec 2026 19:51:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 7:12 pm</title>
-      <description>100 BLOCK OVERCREEK CT, OVERLOOK EAST APTS - 100 BLOCK OVERCREEK CT RADIO: 9C UNITS: E31, T4</description>
-      <guid isPermaLink="false">2026-12-20 19:12:00</guid>
-      <pubDate>Sun, 20 Dec 2026 19:12:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 1:15 pm</title>
-      <description>5900 BLOCK OLD NATIONAL PIKE RADIO: 9C UNITS: E11, T4</description>
-      <guid isPermaLink="false">2026-12-20 13:15:00</guid>
-      <pubDate>Sun, 20 Dec 2026 13:15:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
