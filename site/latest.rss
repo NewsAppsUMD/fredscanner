@@ -6,7 +6,25 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 24 Dec 2026 17:02:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:31:35 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 12:10 pm</title>
+      <description>5800 BLOCK CARROLL BOYER RD, STONE MANOR INN RADIO: 9C UNITS: E201, T5</description>
+      <guid isPermaLink="false">2026-12-24 12:10:00</guid>
+      <pubDate>Thu, 24 Dec 2026 12:10:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>WIRES DOWN OR ARCING: 12:03 pm</title>
+      <description>8600 BLOCK GAMBRILL PARK RD, NORTH FREDERICK OVERLOOK - GAMBRILL STATE PARK RADIO: 9C UNITS: E121</description>
+      <guid isPermaLink="false">2026-12-24 12:03:00</guid>
+      <pubDate>Thu, 24 Dec 2026 12:03:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 12:01 pm</title>
+      <description>RT85 / I270, RT85 / I270 RADIO: 9B UNITS: A319</description>
+      <guid isPermaLink="false">2026-12-24 12:01:00</guid>
+      <pubDate>Thu, 24 Dec 2026 12:01:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - BLS: 11:48 am</title>
       <description>RT85 / I270, RT85 / I270 RADIO: 9B UNITS: A318, PE311</description>
@@ -288,24 +306,6 @@
       <description>I270SB / MONOCACY RIVER, I270SB / MONOCACY RIVER RADIO: 9B UNITS: PE311, E231, R3, A318, A239</description>
       <guid isPermaLink="false">2026-12-23 18:31:00</guid>
       <pubDate>Wed, 23 Dec 2026 18:31:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 6:28 pm</title>
-      <description>BURKITTSVILLE RD / PICNIC WOODS RD RADIO: 9B UNITS: A78, E73</description>
-      <guid isPermaLink="false">2026-12-23 18:28:00</guid>
-      <pubDate>Wed, 23 Dec 2026 18:28:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>CHECK UP AFTER ACCIDENT - POLICE ON SCENE: 4:11 pm</title>
-      <description>RT77 / STOTTLEMEYER RD, RT77 / STOTTLEMEYER RD RADIO: 9B UNITS: A309</description>
-      <guid isPermaLink="false">2026-12-23 16:11:00</guid>
-      <pubDate>Wed, 23 Dec 2026 16:11:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>UNIT TRANSFER TO OTHER STATION: 2:26 pm</title>
-      <description>FIRST BLOCK OF N CHURCH ST, STATION 30 UNITS: A37</description>
-      <guid isPermaLink="false">2026-12-23 14:26:00</guid>
-      <pubDate>Wed, 23 Dec 2026 14:26:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
