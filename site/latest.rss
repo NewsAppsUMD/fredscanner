@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 14:31:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:02:22 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 9:39 am</title>
+      <description>40900 BLOCK TAYLORSTOWN MEADOWS PL RADIO: 6B UNITS: E281</description>
+      <guid isPermaLink="false">2026-12-25 09:39:00</guid>
+      <pubDate>Fri, 25 Dec 2026 09:39:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE FIRE REPORTED OUT: 8:33 am</title>
       <description>1300 BLOCK VILLAGE GREEN WAY UNITS: E52</description>
@@ -300,12 +306,6 @@
       <description>6300 BLOCK DICKERSON RD RADIO: 9B UNITS: A149, R14</description>
       <guid isPermaLink="false">2026-12-24 07:21:00</guid>
       <pubDate>Thu, 24 Dec 2026 07:21:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 6:33 am</title>
-      <description>100 BLOCK E ALL SAINTS ST, FPD HQ'S RADIO: 9C UNITS: E31</description>
-      <guid isPermaLink="false">2026-12-24 06:33:00</guid>
-      <pubDate>Thu, 24 Dec 2026 06:33:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
