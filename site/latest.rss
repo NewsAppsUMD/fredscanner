@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 21:02:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:31:20 +0000</lastBuildDate>
+    <item>
+      <title>BUILDING FIRE: 4:06 pm</title>
+      <description>14500 BLOCK BLUFF CT UNITS: K10, TW6</description>
+      <guid isPermaLink="false">2026-12-26 16:06:00</guid>
+      <pubDate>Sat, 26 Dec 2026 16:06:00 -0500</pubDate>
+    </item>
     <item>
       <title>GAS ODOR OUTSIDE: 3:49 pm</title>
       <description>1700 BLOCK SCHIFFERSTADT BLVD, THOMAS JOHNSON MIDDLE SCHOOL RADIO: 9C UNITS: E31</description>
@@ -300,12 +306,6 @@
       <description>KEMPTOWN RD / FINGERBOARD RD RADIO: 7A1 UNITS: PE251, A259</description>
       <guid isPermaLink="false">2026-12-24 18:36:00</guid>
       <pubDate>Thu, 24 Dec 2026 18:36:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>WIRES DOWN OR ARCING: 6:24 pm</title>
-      <description>13800 BLOCK JOHN CLINE RD RADIO: 9C UNITS: BR216</description>
-      <guid isPermaLink="false">2026-12-24 18:24:00</guid>
-      <pubDate>Thu, 24 Dec 2026 18:24:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
