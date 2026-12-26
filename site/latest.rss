@@ -6,7 +6,37 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 17:02:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:31:21 +0000</lastBuildDate>
+    <item>
+      <title>SMALL BUILDING FIRE: 12:20 pm</title>
+      <description>8200 BLOCK OLD KILN RD RADIO: 9D UNITS: TW6</description>
+      <guid isPermaLink="false">2026-12-26 12:20:00</guid>
+      <pubDate>Sat, 26 Dec 2026 12:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 12:16 pm</title>
+      <description>I70WB / 35MM RADIO: PS1 UNITS: A89</description>
+      <guid isPermaLink="false">2026-12-26 12:16:00</guid>
+      <pubDate>Sat, 26 Dec 2026 12:16:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>SMALL BUILDING FIRE: 12:15 pm</title>
+      <description>8200 BLOCK OLD KILN RD UNITS: PE102, E61, R10, EK64, A309, K10</description>
+      <guid isPermaLink="false">2026-12-26 12:15:00</guid>
+      <pubDate>Sat, 26 Dec 2026 12:15:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>OUTSIDE FIRE: 12:08 pm</title>
+      <description>RT15NB / DEVILBISS BRIDGE RD, RT15NB / DEVILBISS BRIDGE RD RADIO: 9C UNITS: E111</description>
+      <guid isPermaLink="false">2026-12-26 12:08:00</guid>
+      <pubDate>Sat, 26 Dec 2026 12:08:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>OUTSIDE FIRE: 12:06 pm</title>
+      <description>RT15NB / DEVILBISS BRIDGE RD, RT15NB / DEVILBISS BRIDGE RD RADIO: 9C UNITS: BR16, BR35, K1</description>
+      <guid isPermaLink="false">2026-12-26 12:06:00</guid>
+      <pubDate>Sat, 26 Dec 2026 12:06:00 -0500</pubDate>
+    </item>
     <item>
       <title>OUTSIDE FIRE: 11:59 am</title>
       <description>RT15NB / DEVILBISS BRIDGE RD, RT15NB / DEVILBISS BRIDGE RD RADIO: 9C UNITS: BR226</description>
@@ -276,36 +306,6 @@
       <description>6200 BLOCK GREEN VALLEY RD RADIO: 9D UNITS: PE251, A179</description>
       <guid isPermaLink="false">2026-12-24 15:42:00</guid>
       <pubDate>Thu, 24 Dec 2026 15:42:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - ALS: 3:41 pm</title>
-      <description>LOWES LN / URBANA PIKE RADIO: 9B UNITS: ALS31, EMS901</description>
-      <guid isPermaLink="false">2026-12-24 15:41:00</guid>
-      <pubDate>Thu, 24 Dec 2026 15:41:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - HIGH MECHANISM - ALS: 3:35 pm</title>
-      <description>6200 BLOCK GREEN VALLEY RD RADIO: 9D UNITS: E152, E153, RE171, A158, ALS17, BC902, EMS901</description>
-      <guid isPermaLink="false">2026-12-24 15:35:00</guid>
-      <pubDate>Thu, 24 Dec 2026 15:35:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - ALS: 3:28 pm</title>
-      <description>I270SB / RT80, I270SB / RT80 RADIO: 9D UNITS: E231, PE251, R2, A239, A318, ALS23, EMS901, TT23</description>
-      <guid isPermaLink="false">2026-12-24 15:28:00</guid>
-      <pubDate>Thu, 24 Dec 2026 15:28:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 3:26 pm</title>
-      <description>LOWES LN / URBANA PIKE RADIO: 9B UNITS: A37</description>
-      <guid isPermaLink="false">2026-12-24 15:26:00</guid>
-      <pubDate>Thu, 24 Dec 2026 15:26:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 3:17 pm</title>
-      <description>LOWES LN / URBANA PIKE RADIO: 9B UNITS: A38, E31</description>
-      <guid isPermaLink="false">2026-12-24 15:17:00</guid>
-      <pubDate>Thu, 24 Dec 2026 15:17:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
