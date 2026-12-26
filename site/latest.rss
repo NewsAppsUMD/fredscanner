@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 23:31:42 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:06:14 +0000</lastBuildDate>
+    <item>
+      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 7:02 pm</title>
+      <description>2700 BLOCK BLUEGRASS WAY RADIO: 9C UNITS: E11</description>
+      <guid isPermaLink="false">2026-12-25 19:02:00</guid>
+      <pubDate>Fri, 25 Dec 2026 19:02:00 -0500</pubDate>
+    </item>
     <item>
       <title>ELEVATOR MALFUNCTION: 5:29 pm</title>
       <description>1900 BLOCK ROSEMONT AVE, CITIZENS CARE &amp; REHAB RADIO: 9C UNITS: TW1</description>
@@ -300,12 +306,6 @@
       <description>10700 BLOCK OLD FREDERICK RD RADIO: 9D UNITS: E162, R24, A229, ALS29, E221, EMS902</description>
       <guid isPermaLink="false">2026-12-24 11:24:00</guid>
       <pubDate>Thu, 24 Dec 2026 11:24:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>WOODS FIRE: 11:12 am</title>
-      <description>6100 BLOCK MOUNT PHILLIP RD RADIO: 9C UNITS: E121, EK204, BR205</description>
-      <guid isPermaLink="false">2026-12-24 11:12:00</guid>
-      <pubDate>Thu, 24 Dec 2026 11:12:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
