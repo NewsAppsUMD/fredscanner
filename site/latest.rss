@@ -6,7 +6,43 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 10:02:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 10:31:25 +0000</lastBuildDate>
+    <item>
+      <title>UNIT TRANSFER TO OTHER STATION: 5:19 am</title>
+      <description>FIRST BLOCK OF THIRD ST, STATION 16 UNITS: A37, E152</description>
+      <guid isPermaLink="false">2026-12-27 05:19:00</guid>
+      <pubDate>Sun, 27 Dec 2026 05:19:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>HOUSE FIRE - ENTRAPMENT: 5:15 am</title>
+      <description>11100 BLOCK DUBLIN RD RADIO: 9D UNITS: A179, A309, ALS30, ALS29</description>
+      <guid isPermaLink="false">2026-12-27 05:15:00</guid>
+      <pubDate>Sun, 27 Dec 2026 05:15:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>HOUSE FIRE - ENTRAPMENT: 5:12 am</title>
+      <description>11100 BLOCK DUBLIN RD RADIO: 9D UNITS: E31, A247, EMS901, W16</description>
+      <guid isPermaLink="false">2026-12-27 05:12:00</guid>
+      <pubDate>Sun, 27 Dec 2026 05:12:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>HOUSE FIRE - ENTRAPMENT: 5:08 am</title>
+      <description>11100 BLOCK DUBLIN RD RADIO: 9D UNITS: PE23, E11, E501, R10, K17, K1</description>
+      <guid isPermaLink="false">2026-12-27 05:08:00</guid>
+      <pubDate>Sun, 27 Dec 2026 05:08:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>HOUSE FIRE - ENTRAPMENT: 5:03 am</title>
+      <description>11100 BLOCK DUBLIN RD RADIO: 9D UNITS: E162, E91, E111, E132, PE102, E291, R24, Q11, RE171, K9, EK224, EK134, A169, A229, ALS17, E221, BC902, BC901, SAF901, EMS902</description>
+      <guid isPermaLink="false">2026-12-27 05:03:00</guid>
+      <pubDate>Sun, 27 Dec 2026 05:03:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>HOUSE FIRE - ENTRAPMENT: 5:03 am</title>
+      <description>11100 BLOCK DUBLIN RD UNITS: A169, A229, E111, E132, E162, E221, E291, E91, EK134, EK224, EMS902, K9, Q11, RE171, ALS17, R24, PE102, SAF901, BC901, BC902</description>
+      <guid isPermaLink="false">2026-12-27 05:03:00</guid>
+      <pubDate>Sun, 27 Dec 2026 05:03:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - ENTRAPMENT: 3:12 am</title>
       <description>RT77 / HUNTING CREEK, RT77 / HUNTING CREEK RADIO: 9D UNITS: E61</description>
@@ -270,42 +306,6 @@
       <description>2100 BLOCK CHESTNUT LN RADIO: 9C UNITS: E11</description>
       <guid isPermaLink="false">2026-12-25 13:57:00</guid>
       <pubDate>Fri, 25 Dec 2026 13:57:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 1:13 pm</title>
-      <description>3200 BLOCK DIGITAL DR RADIO: 9C UNITS: E141, TW1</description>
-      <guid isPermaLink="false">2026-12-25 13:13:00</guid>
-      <pubDate>Fri, 25 Dec 2026 13:13:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 12:50 pm</title>
-      <description>600 BLOCK W ADAMS CIR, BELLE COURT APTS - 600 BLOCK W ADAMS CIR RADIO: 9C UNITS: E162, Q11</description>
-      <guid isPermaLink="false">2026-12-25 12:50:00</guid>
-      <pubDate>Fri, 25 Dec 2026 12:50:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - ALS: 12:05 pm</title>
-      <description>S MARKET ST / NEW DESIGN RD RADIO: 9B UNITS: A318, ALS4</description>
-      <guid isPermaLink="false">2026-12-25 12:05:00</guid>
-      <pubDate>Fri, 25 Dec 2026 12:05:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 12:01 pm</title>
-      <description>S MARKET ST / NEW DESIGN RD RADIO: 9B UNITS: A37, R3</description>
-      <guid isPermaLink="false">2026-12-25 12:01:00</guid>
-      <pubDate>Fri, 25 Dec 2026 12:01:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 11:48 am</title>
-      <description>ROCKY RIDGE RD / HOOVERS MILL RD RADIO: 9B UNITS: A309, R10</description>
-      <guid isPermaLink="false">2026-12-25 11:48:00</guid>
-      <pubDate>Fri, 25 Dec 2026 11:48:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 10:49 am</title>
-      <description>6300 BLOCK POSEY ST UNITS: E11</description>
-      <guid isPermaLink="false">2026-12-25 10:49:00</guid>
-      <pubDate>Fri, 25 Dec 2026 10:49:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
