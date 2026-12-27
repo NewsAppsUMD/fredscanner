@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 16:31:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 17:02:11 +0000</lastBuildDate>
+    <item>
+      <title>HOUSE FIRE: 11:48 am</title>
+      <description>13300 BLOCK WOLFSVILLE RD RADIO: 9C UNITS: A89, EMS901, W21</description>
+      <guid isPermaLink="false">2026-12-27 11:48:00</guid>
+      <pubDate>Sun, 27 Dec 2026 11:48:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>HOUSE FIRE: 11:44 am</title>
+      <description>13300 BLOCK WOLFSVILLE RD RADIO: 9C UNITS: PE102, R10, E212, E511, BC901, BC902</description>
+      <guid isPermaLink="false">2026-12-27 11:44:00</guid>
+      <pubDate>Sun, 27 Dec 2026 11:44:00 -0500</pubDate>
+    </item>
     <item>
       <title>CHIMNEY FIRE: 11:21 am</title>
       <description>13300 BLOCK WOLFSVILLE RD RADIO: 9C UNITS: E82, K21, E212</description>
@@ -294,18 +306,6 @@
       <description>2700 BLOCK BLUEGRASS WAY RADIO: 9C UNITS: E11</description>
       <guid isPermaLink="false">2026-12-25 19:02:00</guid>
       <pubDate>Fri, 25 Dec 2026 19:02:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>ELEVATOR MALFUNCTION: 5:29 pm</title>
-      <description>1900 BLOCK ROSEMONT AVE, CITIZENS CARE &amp; REHAB RADIO: 9C UNITS: TW1</description>
-      <guid isPermaLink="false">2026-12-25 17:29:00</guid>
-      <pubDate>Fri, 25 Dec 2026 17:29:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 5:06 pm</title>
-      <description>8900 BLOCK REMINGTON PL RADIO: 9C UNITS: E331</description>
-      <guid isPermaLink="false">2026-12-25 17:06:00</guid>
-      <pubDate>Fri, 25 Dec 2026 17:06:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
