@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 16:02:17 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 16:31:26 +0000</lastBuildDate>
+    <item>
+      <title>CHIMNEY FIRE: 11:21 am</title>
+      <description>13300 BLOCK WOLFSVILLE RD RADIO: 9C UNITS: E82, K21, E212</description>
+      <guid isPermaLink="false">2026-12-27 11:21:00</guid>
+      <pubDate>Sun, 27 Dec 2026 11:21:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>FLOODING CONDITION: 11:17 am</title>
+      <description>100 BLOCK E H ST RADIO: 9C UNITS: E52</description>
+      <guid isPermaLink="false">2026-12-27 11:17:00</guid>
+      <pubDate>Sun, 27 Dec 2026 11:17:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - BLS: 8:51 am</title>
       <description>N MARKET ST / E THIRTEENTH ST RADIO: 9B UNITS: A28, PE23</description>
@@ -294,18 +306,6 @@
       <description>8900 BLOCK REMINGTON PL RADIO: 9C UNITS: E331</description>
       <guid isPermaLink="false">2026-12-25 17:06:00</guid>
       <pubDate>Fri, 25 Dec 2026 17:06:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>WATER RESCUE: 3:26 pm</title>
-      <description>MICHAELS MILL RD / BUCKEYSTOWN PIKE RADIO: 9D UNITS: PE311, E201, R14, R20, TR29, BT28, BT28B, A149, A318, ALS31, UAV912, BC901, SAF901, EMS901</description>
-      <guid isPermaLink="false">2026-12-25 15:26:00</guid>
-      <pubDate>Fri, 25 Dec 2026 15:26:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>MISCELLANEOUS RESCUE: 2:52 pm</title>
-      <description>C&amp;O CANAL TOWPATH / RT15 @ POTOMAC RIVER BRDGE HWY RADIO: 9D UNITS: U14</description>
-      <guid isPermaLink="false">2026-12-25 14:52:00</guid>
-      <pubDate>Fri, 25 Dec 2026 14:52:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
