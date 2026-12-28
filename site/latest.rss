@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 22:02:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:31:23 +0000</lastBuildDate>
+    <item>
+      <title>INVESTIGATION: 5:13 pm</title>
+      <description>PRICES DISTILLERY RD / GREEN VALLEY RD RADIO: 9C UNITS: E251</description>
+      <guid isPermaLink="false">2026-12-28 17:13:00</guid>
+      <pubDate>Mon, 28 Dec 2026 17:13:00 -0500</pubDate>
+    </item>
     <item>
       <title>WIRES DOWN OR ARCING: 4:49 pm</title>
       <description>MONARCH RD / BUTTERFLY LN RADIO: 9C UNITS: E121</description>
@@ -300,12 +306,6 @@
       <description>GLISSANS MILL RD / DOLLYHYDE RD RADIO: 9C UNITS: BR176</description>
       <guid isPermaLink="false">2026-12-28 06:22:00</guid>
       <pubDate>Mon, 28 Dec 2026 06:22:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>UNIT TRANSFER TO OTHER STATION: 4:50 am</title>
-      <description>11100 BLOCK HESSONG BRIDGE RD, STATION 22 UNITS: E73</description>
-      <guid isPermaLink="false">2026-12-28 04:50:00</guid>
-      <pubDate>Mon, 28 Dec 2026 04:50:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
