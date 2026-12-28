@@ -6,7 +6,37 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 20:02:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:31:46 +0000</lastBuildDate>
+    <item>
+      <title>WIRES DOWN OR ARCING: 3:30 pm</title>
+      <description>5600 BLOCK DOUBS RD, IFO RADIO: 9C UNITS: BR145</description>
+      <guid isPermaLink="false">2026-12-28 15:30:00</guid>
+      <pubDate>Mon, 28 Dec 2026 15:30:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>WIRES DOWN OR ARCING: 3:24 pm</title>
+      <description>PUTMAN RD / MOUNTAINDALE RD RADIO: 9C UNITS: BR226</description>
+      <guid isPermaLink="false">2026-12-28 15:24:00</guid>
+      <pubDate>Mon, 28 Dec 2026 15:24:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 3:18 pm</title>
+      <description>9500 BLOCK OLD NATIONAL PIKE, TREE TREKKERS RADIO: 9C UNITS: E331, T4</description>
+      <guid isPermaLink="false">2026-12-28 15:18:00</guid>
+      <pubDate>Mon, 28 Dec 2026 15:18:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>WIRES DOWN OR ARCING: 3:18 pm</title>
+      <description>5100 BLOCK FOXVILLE GDNS UNITS: BR216, E212</description>
+      <guid isPermaLink="false">2026-12-28 15:18:00</guid>
+      <pubDate>Mon, 28 Dec 2026 15:18:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>WIRES DOWN OR ARCING: 3:13 pm</title>
+      <description>5600 BLOCK STONE RD RADIO: 9B UNITS: E121</description>
+      <guid isPermaLink="false">2026-12-28 15:13:00</guid>
+      <pubDate>Mon, 28 Dec 2026 15:13:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - BLS: 2:48 pm</title>
       <description>2400 BLOCK MONOCACY BLVD, WALMART - MONOCACY BLVD RADIO: 9B UNITS: A247, E111</description>
@@ -276,36 +306,6 @@
       <description>MASSER RD / WILLIS LN RADIO: 9D UNITS: E221</description>
       <guid isPermaLink="false">2026-12-27 22:59:00</guid>
       <pubDate>Sun, 27 Dec 2026 22:59:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - ROLLOVER: 10:53 pm</title>
-      <description>MASSER RD / WILLIS LN RADIO: 9D UNITS: E291, R24, A229, ALS29, E221, BC902, EMS902</description>
-      <guid isPermaLink="false">2026-12-27 22:53:00</guid>
-      <pubDate>Sun, 27 Dec 2026 22:53:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE FIRE: 9:52 pm</title>
-      <description>I270NB / PARK MILLS RD, I270NB / PARK MILLS RD RADIO: 9C UNITS: E231, PE311</description>
-      <guid isPermaLink="false">2026-12-27 21:52:00</guid>
-      <pubDate>Sun, 27 Dec 2026 21:52:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 7:47 pm</title>
-      <description>2900 BLOCK PRICES DISTILLERY RD, GREEN VALLEY ANIMAL HOSPITAL RADIO: 9B UNITS: A259, PE251</description>
-      <guid isPermaLink="false">2026-12-27 19:47:00</guid>
-      <pubDate>Sun, 27 Dec 2026 19:47:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 5:59 pm</title>
-      <description>RT15SB / W PATRICK ST(RT40), RT15SB / W PATRICK ST RADIO: 9B UNITS: E11, PE311, R3, A19, A38</description>
-      <guid isPermaLink="false">2026-12-27 17:59:00</guid>
-      <pubDate>Sun, 27 Dec 2026 17:59:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 5:56 pm</title>
-      <description>100 BLOCK S CARROLL ST, JEB LLC RADIO: 9C UNITS: E31, T4</description>
-      <guid isPermaLink="false">2026-12-27 17:56:00</guid>
-      <pubDate>Sun, 27 Dec 2026 17:56:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
