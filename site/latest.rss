@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 12:35:06 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:02:32 +0000</lastBuildDate>
+    <item>
+      <title>WIRES DOWN OR ARCING: 7:59 am</title>
+      <description>10600 BLOCK DORCUS RD RADIO: 9C UNITS: E162</description>
+      <guid isPermaLink="false">2026-12-28 07:59:00</guid>
+      <pubDate>Mon, 28 Dec 2026 07:59:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 7:36 am</title>
+      <description>7100 BLOCK FERN CT, MIDDLETOWN UNITED METHODIST CHURCH RADIO: 9C UNITS: E73, TW1</description>
+      <guid isPermaLink="false">2026-12-28 07:36:00</guid>
+      <pubDate>Mon, 28 Dec 2026 07:36:00 -0500</pubDate>
+    </item>
     <item>
       <title>WIRES DOWN OR ARCING: 7:29 am</title>
       <description>11200 BLOCK ALTON RD RADIO: 9C UNITS: BR175</description>
@@ -294,18 +306,6 @@
       <description>RT77 / HUNTING CREEK, RT77 / HUNTING CREEK RADIO: 9D UNITS: PE102, R10, A309, ALS30, BC902, EMS902</description>
       <guid isPermaLink="false">2026-12-27 03:07:00</guid>
       <pubDate>Sun, 27 Dec 2026 03:07:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>CHIMNEY FIRE: 12:51 am</title>
-      <description>1700 BLOCK N MARKET ST, CUGINO FORNO RADIO: 9C UNITS: PE23, E11, T4, A28</description>
-      <guid isPermaLink="false">2026-12-27 00:51:00</guid>
-      <pubDate>Sun, 27 Dec 2026 00:51:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 12:50 am</title>
-      <description>W PATRICK ST / N MARKET ST RADIO: 9B UNITS: A38, R3</description>
-      <guid isPermaLink="false">2026-12-27 00:50:00</guid>
-      <pubDate>Sun, 27 Dec 2026 00:50:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
