@@ -6,7 +6,37 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 09:03:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:33:17 +0000</lastBuildDate>
+    <item>
+      <title>HOUSE FIRE - ENTRAPMENT-TTF HOUSE FIRE - ENTRAPMENT: 4:31 am</title>
+      <description>15800 BLOCK SAINT ANTHONY RD RADIO: 9D UNITS: ACE11, K9, K1, W10</description>
+      <guid isPermaLink="false">2026-12-28 04:31:00</guid>
+      <pubDate>Mon, 28 Dec 2026 04:31:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>HOUSE FIRE - ENTRAPMENT: 4:27 am</title>
+      <description>15800 BLOCK SAINT ANTHONY RD RADIO: 9D UNITS: E111, A229, EMS901, W6</description>
+      <guid isPermaLink="false">2026-12-28 04:27:00</guid>
+      <pubDate>Mon, 28 Dec 2026 04:27:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>HOUSE FIRE - ENTRAPMENT: 4:22 am</title>
+      <description>15800 BLOCK SAINT ANTHONY RD RADIO: 9D UNITS: E162, ACE21, E291, EK224</description>
+      <guid isPermaLink="false">2026-12-28 04:22:00</guid>
+      <pubDate>Mon, 28 Dec 2026 04:22:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>HOUSE FIRE - ENTRAPMENT: 4:19 am</title>
+      <description>15800 BLOCK SAINT ANTHONY RD RADIO: 9D UNITS: A309, EMS902</description>
+      <guid isPermaLink="false">2026-12-28 04:19:00</guid>
+      <pubDate>Mon, 28 Dec 2026 04:19:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>HOUSE FIRE: 4:15 am</title>
+      <description>15800 BLOCK SAINT ANTHONY RD RADIO: 9D UNITS: E61, PE102, E132, E91, R10, TW6, EK64, EK134, A68, ALS30, ACE23, E221, K10, BC902, BC901, SAF901</description>
+      <guid isPermaLink="false">2026-12-28 04:15:00</guid>
+      <pubDate>Mon, 28 Dec 2026 04:15:00 -0500</pubDate>
+    </item>
     <item>
       <title>COMMERCIAL FIRE ALARM: 1:15 am</title>
       <description>600 BLOCK W ADAMS CIR, BELLE COURT APTS - 600 BLOCK W ADAMS CIR RADIO: 9C UNITS: E91</description>
@@ -276,36 +306,6 @@
       <description>14600 BLOCK CARS MILL RD, STATION HC013 - GLENWOOD UNITS: E153</description>
       <guid isPermaLink="false">2026-12-26 19:14:00</guid>
       <pubDate>Sat, 26 Dec 2026 19:14:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 6:23 pm</title>
-      <description>800 BLOCK STRATFORD WAY RADIO: 9C UNITS: PE23, T4</description>
-      <guid isPermaLink="false">2026-12-26 18:23:00</guid>
-      <pubDate>Sat, 26 Dec 2026 18:23:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 6:16 pm</title>
-      <description>1800 BLOCK SEBASTIAN BLVD RADIO: 9C UNITS: E111</description>
-      <guid isPermaLink="false">2026-12-26 18:16:00</guid>
-      <pubDate>Sat, 26 Dec 2026 18:16:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>BUILDING FIRE: 4:06 pm</title>
-      <description>14500 BLOCK BLUFF CT UNITS: K10, TW6</description>
-      <guid isPermaLink="false">2026-12-26 16:06:00</guid>
-      <pubDate>Sat, 26 Dec 2026 16:06:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>GAS ODOR OUTSIDE: 3:49 pm</title>
-      <description>1700 BLOCK SCHIFFERSTADT BLVD, THOMAS JOHNSON MIDDLE SCHOOL RADIO: 9C UNITS: E31</description>
-      <guid isPermaLink="false">2026-12-26 15:49:00</guid>
-      <pubDate>Sat, 26 Dec 2026 15:49:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 2:37 pm</title>
-      <description>11200 BLOCK COUNTRY CLUB RD RADIO: 9C UNITS: E152</description>
-      <guid isPermaLink="false">2026-12-26 14:37:00</guid>
-      <pubDate>Sat, 26 Dec 2026 14:37:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
