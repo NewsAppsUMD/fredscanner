@@ -6,7 +6,37 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 19:31:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:02:18 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 2:48 pm</title>
+      <description>2400 BLOCK MONOCACY BLVD, WALMART - MONOCACY BLVD RADIO: 9B UNITS: A247, E111</description>
+      <guid isPermaLink="false">2026-12-28 14:48:00</guid>
+      <pubDate>Mon, 28 Dec 2026 14:48:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>WIRES DOWN OR ARCING: 1:36 pm</title>
+      <description>REICHS FORD RD / REELS MILL RD RADIO: 9C UNITS: E31</description>
+      <guid isPermaLink="false">2026-12-28 13:36:00</guid>
+      <pubDate>Mon, 28 Dec 2026 13:36:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 1:35 pm</title>
+      <description>141(118) BLK S MAIN ST UNITS: A89, R8</description>
+      <guid isPermaLink="false">2026-12-28 13:35:00</guid>
+      <pubDate>Mon, 28 Dec 2026 13:35:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>WIRES DOWN OR ARCING: 1:34 pm</title>
+      <description>REICHS FORD RD / REELS MILL RD RADIO: 9C UNITS: E331</description>
+      <guid isPermaLink="false">2026-12-28 13:34:00</guid>
+      <pubDate>Mon, 28 Dec 2026 13:34:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>ELEVATOR MALFUNCTION: 1:01 pm</title>
+      <description>400 BLOCK W SEVENTH ST, FHH RADIO: 9C UNITS: R2</description>
+      <guid isPermaLink="false">2026-12-28 13:01:00</guid>
+      <pubDate>Mon, 28 Dec 2026 13:01:00 -0500</pubDate>
+    </item>
     <item>
       <title>ELECTRICAL HAZARD INSIDE: 12:39 pm</title>
       <description>100 BLOCK W FOURTH ST RADIO: 9C UNITS: E31, PE23, R3</description>
@@ -276,36 +306,6 @@
       <description>100 BLOCK S CARROLL ST, JEB LLC RADIO: 9C UNITS: E31, T4</description>
       <guid isPermaLink="false">2026-12-27 17:56:00</guid>
       <pubDate>Sun, 27 Dec 2026 17:56:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>TRANSFORMER FIRE: 5:36 pm</title>
-      <description>FIFTH AVE / E POTOMAC ST RADIO: 9C UNITS: BR55</description>
-      <guid isPermaLink="false">2026-12-27 17:36:00</guid>
-      <pubDate>Sun, 27 Dec 2026 17:36:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 5:30 pm</title>
-      <description>2100 BLOCK WAYNESBORO PIKE RADIO: ACOPS4 UNITS: TW6</description>
-      <guid isPermaLink="false">2026-12-27 17:30:00</guid>
-      <pubDate>Sun, 27 Dec 2026 17:30:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>PEDESTRIAN STRUCK - ALS: 4:25 pm</title>
-      <description>3800 BLOCK CARRIAGE HILL DR RADIO: 9B UNITS: A239, ALS23, EMS901, TT23</description>
-      <guid isPermaLink="false">2026-12-27 16:25:00</guid>
-      <pubDate>Sun, 27 Dec 2026 16:25:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 1:31 pm</title>
-      <description>500 BLOCK W SOUTH ST, THE JUNCTION APARTMENTS - 500 BLOCK W SOUTH ST RADIO: 9C UNITS: E31, T4</description>
-      <guid isPermaLink="false">2026-12-27 13:31:00</guid>
-      <pubDate>Sun, 27 Dec 2026 13:31:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>SERVICE CALL: 1:29 pm</title>
-      <description>300 BLOCK BALLENGER CENTER DR RADIO: 9C UNITS: PE311</description>
-      <guid isPermaLink="false">2026-12-27 13:29:00</guid>
-      <pubDate>Sun, 27 Dec 2026 13:29:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
