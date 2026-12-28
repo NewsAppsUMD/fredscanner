@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 05:32:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:05:42 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 12:45 am</title>
+      <description>7100 BLOCK GEOFFREY WAY, GILBANE BUILDING CO RADIO: 9C UNITS: PE311, T4</description>
+      <guid isPermaLink="false">2026-12-28 00:45:00</guid>
+      <pubDate>Mon, 28 Dec 2026 00:45:00 -0500</pubDate>
+    </item>
     <item>
       <title>FLOODING CONDITION: 12:02 am</title>
       <description>100 BLOCK E SOUTH ST RADIO: 9C UNITS: E31</description>
@@ -300,12 +306,6 @@
       <description>8200 BLOCK OLD KILN RD RADIO: 9D UNITS: TW6</description>
       <guid isPermaLink="false">2026-12-26 12:20:00</guid>
       <pubDate>Sat, 26 Dec 2026 12:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 12:16 pm</title>
-      <description>I70WB / 35MM RADIO: PS1 UNITS: A89</description>
-      <guid isPermaLink="false">2026-12-26 12:16:00</guid>
-      <pubDate>Sat, 26 Dec 2026 12:16:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
