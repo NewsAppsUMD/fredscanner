@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 02:07:24 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:43:59 +0000</lastBuildDate>
+    <item>
+      <title>CHIMNEY FIRE: 9:39 pm</title>
+      <description>9300 BLOCK GAMBRILL PARK RD RADIO: 9C UNITS: E121, E82, TW1, K7, A129</description>
+      <guid isPermaLink="false">2026-12-28 21:39:00</guid>
+      <pubDate>Mon, 28 Dec 2026 21:39:00 -0500</pubDate>
+    </item>
     <item>
       <title>WIRES DOWN OR ARCING: 7:53 pm</title>
       <description>5200 BLOCK WIGVILLE RD RADIO: 9C UNITS: BR106</description>
@@ -300,12 +306,6 @@
       <description>CATOCTIN HOLLOW RD / WIGVILLE RD RADIO: 9C UNITS: BR106</description>
       <guid isPermaLink="false">2026-12-28 08:16:00</guid>
       <pubDate>Mon, 28 Dec 2026 08:16:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>HOUSE FIRE - ENTRAPMENT-TTF HOUSE FIRE - ENTRAPMENT: 8:12 am</title>
-      <description>15800 BLOCK SAINT ANTHONY RD RADIO: 9D UNITS: PE102</description>
-      <guid isPermaLink="false">2026-12-28 08:12:00</guid>
-      <pubDate>Mon, 28 Dec 2026 08:12:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
