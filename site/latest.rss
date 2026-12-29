@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 21:02:19 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:31:22 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 4:20 pm</title>
+      <description>11900 BLOCK MAIN ST, SEVEN ELEVEN - LIBERTYTOWN RADIO: 9B UNITS: A179, E172</description>
+      <guid isPermaLink="false">2026-12-29 16:20:00</guid>
+      <pubDate>Tue, 29 Dec 2026 16:20:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - BLS: 3:26 pm</title>
       <description>10300 BLOCK FOX MEADOW CIR RADIO: 9B UNITS: A158, E152</description>
@@ -300,12 +306,6 @@
       <description>CUNNINGHAM FALLS PARK RD / RT15, CUNNINGHAM FALLS PARK RD / RT15 RADIO: 9B UNITS: BR106</description>
       <guid isPermaLink="false">2026-12-28 11:23:00</guid>
       <pubDate>Mon, 28 Dec 2026 11:23:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>WIRES DOWN OR ARCING: 11:02 am</title>
-      <description>16000 BLOCK SAINT ANTHONY RD RADIO: 9C UNITS: E61</description>
-      <guid isPermaLink="false">2026-12-28 11:02:00</guid>
-      <pubDate>Mon, 28 Dec 2026 11:02:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
