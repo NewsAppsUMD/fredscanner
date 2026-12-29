@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 03:04:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:41:04 +0000</lastBuildDate>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 10:33 pm</title>
+      <description>500 BLOCK COFFMAN CHAPEL DR, HOOD COLLEGE - NEW RESIDENCE HALL RADIO: 9C UNITS: PE23, T4</description>
+      <guid isPermaLink="false">2026-12-28 22:33:00</guid>
+      <pubDate>Mon, 28 Dec 2026 22:33:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>FLOODING CONDITION: 10:25 pm</title>
+      <description>6800 BLOCK DICKERSON RD, BLDG:B RADIO: 9C UNITS: R14</description>
+      <guid isPermaLink="false">2026-12-28 22:25:00</guid>
+      <pubDate>Mon, 28 Dec 2026 22:25:00 -0500</pubDate>
+    </item>
     <item>
       <title>CHIMNEY FIRE: 9:39 pm</title>
       <description>9300 BLOCK GAMBRILL PARK RD RADIO: 9C UNITS: E121, E82, TW1, K7, A129</description>
@@ -294,18 +306,6 @@
       <description>4900 BLOCK OLD SWIMMING POOL RD RADIO: 9C UNITS: BR75</description>
       <guid isPermaLink="false">2026-12-28 08:32:00</guid>
       <pubDate>Mon, 28 Dec 2026 08:32:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>WIRES DOWN OR ARCING: 8:28 am</title>
-      <description>ANNANDALE RD / UNIVERSITY WAY, MOUNT SAINT MARYS UNIVERSITY RADIO: 9C UNITS: BR65</description>
-      <guid isPermaLink="false">2026-12-28 08:28:00</guid>
-      <pubDate>Mon, 28 Dec 2026 08:28:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>WIRES DOWN OR ARCING: 8:16 am</title>
-      <description>CATOCTIN HOLLOW RD / WIGVILLE RD RADIO: 9C UNITS: BR106</description>
-      <guid isPermaLink="false">2026-12-28 08:16:00</guid>
-      <pubDate>Mon, 28 Dec 2026 08:16:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
