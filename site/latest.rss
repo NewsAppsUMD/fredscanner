@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 21:31:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 22:02:09 +0000</lastBuildDate>
+    <item>
+      <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 4:52 pm</title>
+      <description>9100 BLOCK LIBERTY KNOLLS CT RADIO: 9C UNITS: E172</description>
+      <guid isPermaLink="false">2026-12-30 16:52:00</guid>
+      <pubDate>Wed, 30 Dec 2026 16:52:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - BLS: 4:09 pm</title>
       <description>RT77 / CUNNINGHAM FALLS PARKING AREA, RT77 / CUNNINGHAM FALLS PARKING AREA RADIO: 9B UNITS: A307, E102</description>
@@ -300,12 +306,6 @@
       <description>MONARCH RD / BUTTERFLY LN RADIO: 9C UNITS: E121</description>
       <guid isPermaLink="false">2026-12-28 16:49:00</guid>
       <pubDate>Mon, 28 Dec 2026 16:49:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - EJECTION: 4:35 pm</title>
-      <description>GLISSANS MILL RD / GREEN VALLEY RD RADIO: 9D UNITS: A259</description>
-      <guid isPermaLink="false">2026-12-28 16:35:00</guid>
-      <pubDate>Mon, 28 Dec 2026 16:35:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
