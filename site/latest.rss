@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 02:32:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:02:32 +0000</lastBuildDate>
+    <item>
+      <title>GAS LEAK INSIDE: 9:34 pm</title>
+      <description>4100 BLOCK BRUSHFIELD DR RADIO: 9C UNITS: E231, E251, TT23</description>
+      <guid isPermaLink="false">2026-12-29 21:34:00</guid>
+      <pubDate>Tue, 29 Dec 2026 21:34:00 -0500</pubDate>
+    </item>
     <item>
       <title>UNIT TRANSFER TO OTHER STATION: 7:54 pm</title>
       <description>5500 BLOCK NEW DESIGN RD, STATION 31 UNITS: A196</description>
@@ -300,12 +306,6 @@
       <description>REICHS FORD RD / REELS MILL RD RADIO: 9C UNITS: E31</description>
       <guid isPermaLink="false">2026-12-28 13:36:00</guid>
       <pubDate>Mon, 28 Dec 2026 13:36:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 1:35 pm</title>
-      <description>141(118) BLK S MAIN ST UNITS: A89, R8</description>
-      <guid isPermaLink="false">2026-12-28 13:35:00</guid>
-      <pubDate>Mon, 28 Dec 2026 13:35:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
