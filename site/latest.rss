@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 13:02:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:31:15 +0000</lastBuildDate>
+    <item>
+      <title>BARN FIRE: 8:14 am</title>
+      <description>6100 BLOCK CLEVELANDTOWN RD UNITS: E82, E73</description>
+      <guid isPermaLink="false">2026-12-31 08:14:00</guid>
+      <pubDate>Thu, 31 Dec 2026 08:14:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - BLS: 7:49 am</title>
       <description>11000 BLOCK PLEASANT WALK RD RADIO: 9B UNITS: A89, E82</description>
@@ -300,12 +306,6 @@
       <description>5200 BLOCK WIGVILLE RD RADIO: 9C UNITS: BR216</description>
       <guid isPermaLink="false">2026-12-28 19:46:00</guid>
       <pubDate>Mon, 28 Dec 2026 19:46:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>VEHICLE ACCIDENT - BLS: 7:35 pm</title>
-      <description>9700 BLOCK HAMBURG RD, IAO RADIO: 9B UNITS: A18, E291</description>
-      <guid isPermaLink="false">2026-12-28 19:35:00</guid>
-      <pubDate>Mon, 28 Dec 2026 19:35:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
