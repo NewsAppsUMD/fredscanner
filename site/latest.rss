@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 11:31:25 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:03:29 +0000</lastBuildDate>
+    <item>
+      <title>ELEVATOR MALFUNCTION: 6:40 am</title>
+      <description>400 BLOCK W SEVENTH ST, FHH RADIO: 9C UNITS: R2</description>
+      <guid isPermaLink="false">2026-12-31 06:40:00</guid>
+      <pubDate>Thu, 31 Dec 2026 06:40:00 -0500</pubDate>
+    </item>
     <item>
       <title>COMMERCIAL FIRE ALARM: 1:22 am</title>
       <description>FIRST BLOCK OF STADIUM DR, NYMEO FIELD AT HARRY GROVE STADIUM RADIO: 9C UNITS: E31, T4</description>
@@ -300,12 +306,6 @@
       <description>MONOCACY BLVD / S MARKET ST RADIO: 9D UNITS: A38, ALS31, E31, EMS902</description>
       <guid isPermaLink="false">2026-12-28 19:25:00</guid>
       <pubDate>Mon, 28 Dec 2026 19:25:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>WIRES DOWN OR ARCING: 6:30 pm</title>
-      <description>RT806 / KELLYS STORE RD, RT806 / KELLYS STORE RD RADIO: 9C UNITS: PE102</description>
-      <guid isPermaLink="false">2026-12-28 18:30:00</guid>
-      <pubDate>Mon, 28 Dec 2026 18:30:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
