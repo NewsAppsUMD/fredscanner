@@ -6,7 +6,19 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 00:06:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:41:04 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 7:28 pm</title>
+      <description>GREEN VALLEY RD / OLD NEW MARKET RD RADIO: 9B UNITS: A158, E152</description>
+      <guid isPermaLink="false">2026-12-30 19:28:00</guid>
+      <pubDate>Wed, 30 Dec 2026 19:28:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 7:24 pm</title>
+      <description>URBANA PIKE / BLACKBERRY DR RADIO: 9B UNITS: A239, TT23</description>
+      <guid isPermaLink="false">2026-12-30 19:24:00</guid>
+      <pubDate>Wed, 30 Dec 2026 19:24:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - ALS: 6:29 pm</title>
       <description>RT15SB / W PATRICK ST, RT15SB / W PATRICK ST RADIO: 9D UNITS: E11, R3, A18, ALS4, EMS902</description>
@@ -294,18 +306,6 @@
       <description>500 BLOCK S MARKET ST RADIO: 9B UNITS: A38, E31</description>
       <guid isPermaLink="false">2026-12-28 17:55:00</guid>
       <pubDate>Mon, 28 Dec 2026 17:55:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>SERVICE CALL: 5:49 pm</title>
-      <description>1400 BLOCK GROUSE CT RADIO: 9C UNITS: E11</description>
-      <guid isPermaLink="false">2026-12-28 17:49:00</guid>
-      <pubDate>Mon, 28 Dec 2026 17:49:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>INVESTIGATION: 5:13 pm</title>
-      <description>PRICES DISTILLERY RD / GREEN VALLEY RD RADIO: 9C UNITS: E251</description>
-      <guid isPermaLink="false">2026-12-28 17:13:00</guid>
-      <pubDate>Mon, 28 Dec 2026 17:13:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
