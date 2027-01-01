@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 05:02:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:31:35 +0000</lastBuildDate>
+    <item>
+      <title>BUILDING FIRE: 12:19 am</title>
+      <description>900 BLOCK W SEVENTH ST, TACO BELL - COLLEGE PARK PLAZA UNITS: PE23, E501, E31, E11, E291, R3, T4, A28, ALS2, BC903, BC902, SAF901</description>
+      <guid isPermaLink="false">2027-01-01 00:19:00</guid>
+      <pubDate>Fri, 01 Jan 2027 00:19:00 -0500</pubDate>
+    </item>
     <item>
       <title>HOUSE FIRE: 10:22 pm</title>
       <description>9500 BLOCK MAIN ST RADIO: 7A8 UNITS: PE251</description>
@@ -300,12 +306,6 @@
       <description>FIRST BLOCK OF NORTH PL, FREDERICK HEALTH AND REHABILITATION CENTER RADIO: 9D UNITS: E291, Q11, A18, EMS901, W3</description>
       <guid isPermaLink="false">2026-12-29 19:30:00</guid>
       <pubDate>Tue, 29 Dec 2026 19:30:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>BUILDING FIRE - ENTRAPMENT: 7:26 pm</title>
-      <description>FIRST BLOCK OF NORTH PL, FREDERICK HEALTH AND REHABILITATION CENTER RADIO: 9D UNITS: A37</description>
-      <guid isPermaLink="false">2026-12-29 19:26:00</guid>
-      <pubDate>Tue, 29 Dec 2026 19:26:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
