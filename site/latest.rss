@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 03:03:03 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:33:31 +0000</lastBuildDate>
+    <item>
+      <title>HOUSE FIRE: 10:22 pm</title>
+      <description>9500 BLOCK MAIN ST RADIO: 7A8 UNITS: PE251</description>
+      <guid isPermaLink="false">2026-12-31 22:22:00</guid>
+      <pubDate>Thu, 31 Dec 2026 22:22:00 -0500</pubDate>
+    </item>
     <item>
       <title>ELECTRICAL HAZARD INSIDE: 9:51 pm</title>
       <description>2400 BLOCK MERCHANT ST, VILLAGE CENTER APARTMENTS - WORMANS MILL RADIO: 9C UNITS: E111</description>
@@ -300,12 +306,6 @@
       <description>FIRST BLOCK OF NORTH PL, FREDERICK HEALTH AND REHABILITATION CENTER RADIO: 9D UNITS: A37</description>
       <guid isPermaLink="false">2026-12-29 19:26:00</guid>
       <pubDate>Tue, 29 Dec 2026 19:26:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>BUILDING FIRE: 7:25 pm</title>
-      <description>FIRST BLOCK OF NORTH PL, FREDERICK HEALTH AND REHABILITATION CENTER RADIO: 9D UNITS: E31, E11, PE23, E501, PE311, R3, T4, A38, ALS4, BC902, BC901, SAF901</description>
-      <guid isPermaLink="false">2026-12-29 19:25:00</guid>
-      <pubDate>Tue, 29 Dec 2026 19:25:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
