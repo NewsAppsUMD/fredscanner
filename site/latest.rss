@@ -6,7 +6,25 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 18:02:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:31:28 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - ROLLOVER: 1:25 pm</title>
+      <description>BAUGHMANS LN / ROCK CREEK DR RADIO: 9D UNITS: A28</description>
+      <guid isPermaLink="false">2027-01-01 13:25:00</guid>
+      <pubDate>Fri, 01 Jan 2027 13:25:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - ROLLOVER: 1:22 pm</title>
+      <description>BAUGHMANS LN / ROCK CREEK DR RADIO: 9D UNITS: E11, R2, A18, ALS4, BC902, EMS901</description>
+      <guid isPermaLink="false">2027-01-01 13:22:00</guid>
+      <pubDate>Fri, 01 Jan 2027 13:22:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>COMMERCIAL FIRE ALARM: 1:06 pm</title>
+      <description>1300 BLOCK HUGHES FORD RD, REHAB TO PERFORM RADIO: 9C UNITS: E31</description>
+      <guid isPermaLink="false">2027-01-01 13:06:00</guid>
+      <pubDate>Fri, 01 Jan 2027 13:06:00 -0500</pubDate>
+    </item>
     <item>
       <title>VEHICLE ACCIDENT - BLS: 12:38 pm</title>
       <description>100 BLOCK WILLOWDALE DR, WILLOWDALE CROSSING APTS - 100 BLOCK WILLOWDALE DR RADIO: 9B UNITS: A18, E11</description>
@@ -288,24 +306,6 @@
       <description>RT77 / CUNNINGHAM FALLS PARKING AREA, RT77 / CUNNINGHAM FALLS PARKING AREA RADIO: 9B UNITS: A307, E102</description>
       <guid isPermaLink="false">2026-12-30 16:09:00</guid>
       <pubDate>Wed, 30 Dec 2026 16:09:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>COMMERCIAL FIRE ALARM: 3:49 pm</title>
-      <description>100 BLOCK THOMAS JOHNSON DR RADIO: 9C UNITS: PE23</description>
-      <guid isPermaLink="false">2026-12-30 15:49:00</guid>
-      <pubDate>Wed, 30 Dec 2026 15:49:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>CHECK UP AFTER ACCIDENT - POLICE ON SCENE: 3:42 pm</title>
-      <description>I70WB / EXIT 49 (RT40A), I70WB / EXIT 49 RADIO: 9B UNITS: ALS31</description>
-      <guid isPermaLink="false">2026-12-30 15:42:00</guid>
-      <pubDate>Wed, 30 Dec 2026 15:42:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>CHECK UP AFTER ACCIDENT - POLICE ON SCENE: 3:40 pm</title>
-      <description>I70WB / EXIT 49 (RT40A), I70WB / EXIT 49 RADIO: 9B UNITS: A38, E121</description>
-      <guid isPermaLink="false">2026-12-30 15:40:00</guid>
-      <pubDate>Wed, 30 Dec 2026 15:40:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
