@@ -6,7 +6,25 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 14:02:25 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:02:38 +0000</lastBuildDate>
+    <item>
+      <title>WIRES DOWN OR ARCING: 9:20 am</title>
+      <description>17500 BLOCK RIFFLE RD RADIO: 9C UNITS: BR65</description>
+      <guid isPermaLink="false">2027-01-01 09:20:00</guid>
+      <pubDate>Fri, 01 Jan 2027 09:20:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>GAS LEAK OUTSIDE: 9:14 am</title>
+      <description>FIRST BLOCK OF EISENTOWN DR RADIO: 6B UNITS: T5</description>
+      <guid isPermaLink="false">2027-01-01 09:14:00</guid>
+      <pubDate>Fri, 01 Jan 2027 09:14:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>FLOODING CONDITION: 9:07 am</title>
+      <description>7000 BLOCK EYLERS VALLEY FLINT RD RADIO: 9C UNITS: PE102</description>
+      <guid isPermaLink="false">2027-01-01 09:07:00</guid>
+      <pubDate>Fri, 01 Jan 2027 09:07:00 -0500</pubDate>
+    </item>
     <item>
       <title>COMMERCIAL FIRE ALARM: 7:58 am</title>
       <description>2200 BLOCK BEAR DEN RD, PARK PLACE III - WORMANS MILL RADIO: 9C UNITS: E291, Q11</description>
@@ -288,24 +306,6 @@
       <description>10400 BLOCK LIBERTY RD UNITS: E91, A169, EMS902, W17</description>
       <guid isPermaLink="false">2026-12-30 10:22:00</guid>
       <pubDate>Wed, 30 Dec 2026 10:22:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>HOUSE FIRE: 10:20 am</title>
-      <description>10400 BLOCK LIBERTY RD UNITS: E111, R24, K17, K9</description>
-      <guid isPermaLink="false">2026-12-30 10:20:00</guid>
-      <pubDate>Wed, 30 Dec 2026 10:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>HOUSE FIRE: 10:20 am</title>
-      <description>10400 BLOCK LIBERTY RD UNITS: E501, R3, EK224, EK134</description>
-      <guid isPermaLink="false">2026-12-30 10:20:00</guid>
-      <pubDate>Wed, 30 Dec 2026 10:20:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>HOUSE FIRE: 10:15 am</title>
-      <description>10400 BLOCK LIBERTY RD UNITS: E172, E111, E162, E291, PE23, E11, R24, Q11, K17, K1, K9, A179, ALS17, BC902, BC901, SAF901</description>
-      <guid isPermaLink="false">2026-12-30 10:15:00</guid>
-      <pubDate>Wed, 30 Dec 2026 10:15:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
