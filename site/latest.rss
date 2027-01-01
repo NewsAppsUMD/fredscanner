@@ -6,7 +6,25 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 17:31:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:02:46 +0000</lastBuildDate>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 12:38 pm</title>
+      <description>100 BLOCK WILLOWDALE DR, WILLOWDALE CROSSING APTS - 100 BLOCK WILLOWDALE DR RADIO: 9B UNITS: A18, E11</description>
+      <guid isPermaLink="false">2027-01-01 12:38:00</guid>
+      <pubDate>Fri, 01 Jan 2027 12:38:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - BLS: 12:37 pm</title>
+      <description>20000 BLOCK N270 X18 TO X22 HWY N270U RT121 - RT109 RADIO: 7A1 UNITS: E231, A239</description>
+      <guid isPermaLink="false">2027-01-01 12:37:00</guid>
+      <pubDate>Fri, 01 Jan 2027 12:37:00 -0500</pubDate>
+    </item>
+    <item>
+      <title>VEHICLE ACCIDENT - ALS: 12:32 pm</title>
+      <description>9800 BLOCK LIBERTY RD, CROWN STATION RADIO: 9D UNITS: E111, R24, A247, ALS17, EMS902</description>
+      <guid isPermaLink="false">2027-01-01 12:32:00</guid>
+      <pubDate>Fri, 01 Jan 2027 12:32:00 -0500</pubDate>
+    </item>
     <item>
       <title>INVESTIGATION: 12:25 pm</title>
       <description>PENN SHOP RD / FINGERBOARD RD RADIO: 9C UNITS: PE251</description>
@@ -288,24 +306,6 @@
       <description>I70WB / EXIT 49 (RT40A), I70WB / EXIT 49 RADIO: 9B UNITS: A38, E121</description>
       <guid isPermaLink="false">2026-12-30 15:40:00</guid>
       <pubDate>Wed, 30 Dec 2026 15:40:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>ELECTRICAL HAZARD - INVESTIGATION: 1:23 pm</title>
-      <description>FIRST BLOCK OF W PATRICK ST, FRANCIS SCOTT KEY APTS RADIO: 9C UNITS: E23</description>
-      <guid isPermaLink="false">2026-12-30 13:23:00</guid>
-      <pubDate>Wed, 30 Dec 2026 13:23:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>UNIT TRANSFER TO OTHER STATION: 10:46 am</title>
-      <description>12000 BLOCK SOUTH ST, STATION 17 UNITS: A38</description>
-      <guid isPermaLink="false">2026-12-30 10:46:00</guid>
-      <pubDate>Wed, 30 Dec 2026 10:46:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>UNIT TRANSFER TO OTHER STATION: 10:42 am</title>
-      <description>12000 BLOCK SOUTH ST, STATION 17 UNITS: EK64</description>
-      <guid isPermaLink="false">2026-12-30 10:42:00</guid>
-      <pubDate>Wed, 30 Dec 2026 10:42:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
