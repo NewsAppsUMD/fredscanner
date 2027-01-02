@@ -6,7 +6,13 @@
     <description>An unofficial feed created by Derek Willis.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 02 Jan 2027 07:02:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:31:23 +0000</lastBuildDate>
+    <item>
+      <title>GAS ODOR INSIDE: 2:01 am</title>
+      <description>3600 BLOCK SPRING HOLLOW LN RADIO: 9C UNITS: E231, PE251, TT23</description>
+      <guid isPermaLink="false">2027-01-02 02:01:00</guid>
+      <pubDate>Sat, 02 Jan 2027 02:01:00 -0500</pubDate>
+    </item>
     <item>
       <title>RESIDENTIAL FIRE ALARM (SINGLE FAMILY RESD/ MOBILE HOME): 12:46 am</title>
       <description>5600 BLOCK TALLYN HUNT PL RADIO: 9C UNITS: E331</description>
@@ -300,12 +306,6 @@
       <description>15000 BLOCK N FRANKLINVILLE RD, CATOCTIN MOUNTAIN ORCHARD - 15000 BLOCK N FRANKLINVILLE RD RADIO: 9C UNITS: PE102, E61, TW6, EK64, A229, K10, A309</description>
       <guid isPermaLink="false">2026-12-31 16:09:00</guid>
       <pubDate>Thu, 31 Dec 2026 16:09:00 -0500</pubDate>
-    </item>
-    <item>
-      <title>UNIT TRANSFER TO OTHER STATION: 2:16 pm</title>
-      <description>100 BLOCK EASTERN BLVD N, STATION WC075 - COMMUNITY RESCUE SERVICE 75 UNITS: A309</description>
-      <guid isPermaLink="false">2026-12-31 14:16:00</guid>
-      <pubDate>Thu, 31 Dec 2026 14:16:00 -0500</pubDate>
     </item>
   </channel>
 </rss>
